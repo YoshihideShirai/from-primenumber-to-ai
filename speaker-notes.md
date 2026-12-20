@@ -62,7 +62,7 @@ Technical detail: the explicit formula holds for real $x>1$ away from prime powe
 
 Trivial zeros occur at the negative even integers. Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
 
-## 9. Number theory across mathematical disciplines (2 min)
+## 9. Number theory across mathematical disciplines (3 min)
 
 Speaking cues:
 
@@ -77,13 +77,8 @@ The arrows show how a question about elementary objects motivates the use of mor
 
 The OpenAI preprint series explicitly names arithmetic tensor geometry; the relationship to absolute mathematics is a topic for discussion, not a confirmed mathematical implication. See references.md.
 
-## 10. More than a century of research (1 min)
 
-"The same question has inspired many approaches. Some use complex analysis, others use geometry or spectral theory. There are also striking connections with random matrices. Some related problems over finite fields can be solved using geometry. This is how one question can lead to developments in other areas."
-
-For a listener familiar with linear algebra, explain that spectral theory studies eigenvalues of operators and random matrix theory investigates statistical behavior of eigenvalues. These are connections and research directions, not automatically proofs of the classical hypothesis.
-
-## 11. My connection to this story (2 min)
+## 10. My connection to this story (2 min)
 
 Speaking cues:
 
@@ -101,7 +96,7 @@ Personalization prompts (complete with the presenter before the lesson):
 
 Do not invent an institution, thesis, supervisor or research result.
 
-## 12. AI enters mathematical research (2 min)
+## 11. AI enters mathematical research (2 min)
 
 "The recent news brings a completely new perspective to this history. Levent Alpöge announced an AI-assisted proof of the Riemann hypothesis in November 2026, working with Claude. The author also reported formalizing the argument. The Clay Mathematics Institute has recognized the announcement and is monitoring the review."
 
@@ -109,13 +104,13 @@ Do not invent an institution, thesis, supervisor or research result.
 
 The OpenAI preprint series identifies arithmetic tensor geometry as a research direction. Before the final version, check the exact theorem, hypotheses, how the geometric techniques enter the proof, and whether a formal proof covers the whole claim. Do not infer that this approach uses absolute mathematics merely because both connect arithmetic with geometry. Do not attribute Alpöge's announcement to OpenAI.
 
-## 13. Another mystery: the values of zeta (1 min)
+## 12. Another mystery: the values of zeta (1 min)
 
 "We can compute zeta of three to many decimal places, but that does not tell us whether it is a rational number. Apéry proved that it is irrational. A transcendental number is one that cannot satisfy any nonzero polynomial equation with rational coefficients. For example, pi is transcendental."
 
 The even positive zeta values are rational multiples of positive powers of pi. Keep any claimed new odd-zeta result separate from established background until verified.
 
-## 14. Lean: checking a mathematical proof (2 min)
+## 13. Lean: checking a mathematical proof (2 min)
 
 "AI can generate plausible but incorrect arguments. A proof assistant like Lean lets us write precise mathematical statements and check proofs by computer. This example says that adding two natural numbers gives the same result in either order. Lean uses an existing theorem to check it."
 
@@ -123,7 +118,7 @@ The even positive zeta values are rational multiples of positive powers of pi. K
 
 For any recent research project, distinguish a formalized theorem, its dependencies, the scope of verification, and human review.
 
-## 15. Discussion (10 min) and English feedback (5 min)
+## 14. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to ask questions first. If there is time, discuss these:
 
