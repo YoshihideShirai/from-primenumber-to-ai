@@ -68,6 +68,8 @@ style: |
   section.zeta-zeros { padding-top: 42px; padding-bottom: 42px; }
   section.zeta-zeros h1 { margin-bottom: 10px; }
   section.zeta-zeros p { margin: 7px 0; font-size: 28px; }
+  section.riemann-hypothesis h1 { margin-bottom: 10px; }
+  section.riemann-hypothesis p { margin: 10px 0; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -180,19 +182,15 @@ $\rho=\beta+i\gamma,\quad x^\rho=x^\beta e^{i\gamma\log x}$ (oscillations in $\l
 
 ---
 
+<!-- _class: riemann-hypothesis -->
+
 # The Riemann hypothesis
 
-Non-trivial zeros
+Non-trivial zeros: $\zeta(s)=0\quad\Longrightarrow\quad\operatorname{Re}(s)=\frac12$
 
-$$
-\zeta(s)=0
-\quad\Longrightarrow\quad
-\operatorname{Re}(s)=\frac12
-$$
+![w:1120 Critical strip, critical line and first three conjugate pairs of non-trivial zeta zeros](assets/riemann-critical-line.svg)
 
-- Critical line
-- Prime-counting error
-
+<!-- The displayed dots are the first three numerically known conjugate pairs of non-trivial zeros, not a proof of the hypothesis. The real and imaginary axes use different scales. -->
 ---
 
 <!-- _class: foundation cross-field -->
