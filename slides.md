@@ -41,6 +41,7 @@ style: |
   section.foundation p:last-of-type { background: #183b50; color: #fbfaf6; border: 0; padding: 16px 8px; }
   section.foundation p:last-of-type strong { color: #fbfaf6; }
   section.foundation p:not(:has(> strong)) { color: #236e71; font-size: 40px; }
+  section.algebra-only table { width: 36%; align-self: center; margin-left: auto; margin-right: auto; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -55,23 +56,21 @@ Yoshihide Shirai
 
 ---
 
-<!-- _class: foundation -->
+<!-- _class: foundation algebra-only -->
 
 # Integers at the foundation of mathematics
 
-| Algebra | Analysis | Geometry |
-|:---:|:---:|:---:|
-| Rings and fields | Gauss: prime counting | Absolute mathematics (my research) |
-| Algebraic number theory | Riemann: complex analysis | Arithmetic tensor geometry (OpenAI preprint) |
-| ↑ | ↑ | ↑ |
+| Algebra |
+|:---:|
+| Algebraic structures |
+| Rings and fields |
+| ↑ |
 
-**Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
+**Number theory**
 
 ↑
 
 **Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
-
-<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
 
 ---
 
@@ -168,6 +167,26 @@ $$
 
 - Critical line
 - Prime-counting error
+
+---
+
+<!-- _class: foundation -->
+
+# Number theory across mathematical disciplines
+
+| Algebra | Analysis | Geometry |
+|:---:|:---:|:---:|
+| Rings and fields | Gauss: prime counting | Absolute mathematics (my research) |
+| Algebraic number theory | Riemann: complex analysis | Arithmetic tensor geometry (OpenAI preprint) |
+| ↑ | ↑ | ↑ |
+
+**Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
+
+↑
+
+**Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
+
+<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
 
 ---
 
