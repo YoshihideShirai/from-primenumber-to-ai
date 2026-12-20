@@ -90,6 +90,10 @@ style: |
   section.lean-workflow h1 { margin-bottom: 12px; }
   section.lean-workflow p { margin: 5px 0 12px; }
   section.lean-workflow pre { margin: 0; font-size: 28px; }
+  section.rattle-verification { padding-top: 45px; padding-bottom: 45px; }
+  section.rattle-verification h1 { margin-bottom: 14px; }
+  section.rattle-verification p { margin: 10px 0; font-size: 28px; }
+  section.rattle-verification p:last-of-type { font-size: 23px; color: #647781; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -318,6 +322,22 @@ example (a b : Nat) : a + b = b + a :=
 ~~~
 
 <!-- Conceptual AI-assisted formalization loop, not a claim that a particular published proof was verified. Lean checks the formal proof relative to its declared axioms and dependencies. Inspect admitted proofs such as sorry and verify that the statement is the intended theorem. -->
+---
+
+<!-- _class: rattle-verification -->
+
+# Rattle: from proofs to software
+
+Anthropic research preview (December 2026)
+
+![w:1120 Rattle source code and contracts, trusted front end, MIR proof obligations checked by AnTT, and verified backend producing executable bytes](assets/rattle-verification.svg)
+
+**AnTT:** translated Lean proof of generalized RH checked (reported, not peer-reviewed).
+
+*Research preview, not for production use. Guarantees depend on assumptions.*
+
+<!-- Rattle's backend theorem applies to the formal MIR semantics and executable of programs without foreign code, with environmental assumptions. The source-to-MIR frontend is trusted for correctness; AnTT is not Lean and is currently unverified. Anthropic reports checking a translated Lean proof of GRH, which has not been peer-reviewed. --> 
+
 ---
 
 # Discussion
