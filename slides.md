@@ -156,7 +156,7 @@ An integer greater than 1 with exactly two positive divisors.
 
 <!-- _class: gauss -->
 
-# Gauss: prime distribution
+# Gauss (around age 15): prime distribution
 
 $
 \pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty)

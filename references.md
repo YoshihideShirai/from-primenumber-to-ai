@@ -14,7 +14,13 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 
 - Ricardo Pérez-Marco, [Notes on the Riemann Hypothesis, §2.6](https://webusers.imj-prg.fr/~ricardo.perez-marco/publications/articles/riemann.pdf), equations (2.4)–(2.5). Explains Riemann's weighted prime-power counting staircase, its Mellin transform, and the Fourier–Laplace interpretation in the logarithmic variable. See slide 6.
 
-The prime count examples on slide 4 are exact counts for primes not exceeding 100 and 1,000. The prime number theorem describes relative accuracy.
+### Gauss's early observation (slide 4)
+
+- Carl Friedrich Gauss, letter to Johann Franz Encke (1849), [English translation, p. 34](https://math.nyu.edu/~tschinke/teaching/Fall10/nt10-2/nt-02.pdf#page=34). Gauss recalls beginning his investigation in 1792 or 1793, counting primes and conjecturing a mean density inversely proportional to the logarithm. His proposed approximation was the logarithmic integral.
+- Mathematical Association of America, [The Origin of the Prime Number Theorem](https://old.maa.org/node/1732760). Historical context for Gauss's recollection and the conjecture.
+- MacTutor, University of St Andrews, [Carl Friedrich Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/). Birth date: 30 April 1777. The recollected years imply an age of around 15; they do not establish an exact date or age.
+
+The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic equivalent $x/\log x$. Gauss's logarithmic-integral approximation is historically more precise. The prime number theorem, proved in 1896, describes relative accuracy.
 
 - Nobushige Kurokawa and Masato Wakayama, [Extremal Values of Double and Triple Trigonometric Functions](https://doi.org/10.2206/kyushujm.58.141), Kyushu Journal of Mathematics 58 (2004), 141–166. Relates extremal values of the triple sine function to $\zeta(3)$. See slide 9.
 

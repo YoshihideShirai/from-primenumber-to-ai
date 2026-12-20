@@ -156,7 +156,7 @@ Yoshihide Shirai
 
 <!-- _class: gauss -->
 
-# ガウス：素数分布
+# ガウス（15歳頃）：素数分布
 
 $
 \pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty)
