@@ -184,7 +184,7 @@ $$
 
 | Algebra | Analysis | Geometry |
 |:---:|:---:|:---:|
-| Rings and fields | Euler product | Absolute mathematics (my research) |
+| Rings and fields | Euler product | Kurokawa: Absolute mathematics (my research) |
 | Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
 | | Riemann: complex analysis | Mochizuki: IUT theory |
 | | Kurokawa: multiple trigonometric functions | |
