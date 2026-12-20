@@ -193,15 +193,6 @@ $$
 
 ---
 
-# The history of research
-
-- Complex and Fourier analysis
-- Algebraic geometry
-- Spectral theory
-- Random matrix theory
-
----
-
 # My university studies
 
 - Mathematics
