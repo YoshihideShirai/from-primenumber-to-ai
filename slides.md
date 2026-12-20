@@ -276,23 +276,6 @@ $
 
 ---
 
-# Zeta values
-
-$$
-\zeta(2)=\frac{\pi^2}{6}\quad\text{(transcendental)}
-$$
-
-$$
-\zeta(3)=1.2020569\ldots\quad\text{(irrational)}
-$$
-
-- Irrationality vs. transcendence
-- Other odd zeta values
-
-<!-- TODO: Add exact recent results after reviewing the primary paper. -->
-
----
-
 # Lean: formal verification
 
 - Theorem statement
