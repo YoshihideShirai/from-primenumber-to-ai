@@ -94,6 +94,9 @@ style: |
   section.rattle-verification h1 { margin-bottom: 14px; }
   section.rattle-verification p { margin: 10px 0; font-size: 28px; }
   section.rattle-verification p:last-of-type { font-size: 23px; color: #647781; }
+  section.elementary-limits { padding-top: 45px; padding-bottom: 45px; }
+  section.elementary-limits h1 { margin-bottom: 20px; }
+  section.elementary-limits h2 { color: #b55a24; width: 68%; align-self: center; text-align: center; border-bottom: 3px dashed #b55a24; padding-bottom: 12px; margin: 0 auto 18px; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -105,24 +108,6 @@ style: |
 ## Humanity's quest to understand numbers
 
 Yoshihide Shirai
-
----
-
-<!-- _class: foundation algebra-only -->
-
-# Integers at the foundation of mathematics
-
-| Algebra |
-|:---:|
-| Algebraic structures |
-| Rings and fields |
-| ↑ |
-
-**Number theory**
-
-↑
-
-**Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
 
 ---
 
@@ -142,6 +127,26 @@ An integer greater than 1 with exactly two positive divisors.
 | 81 | 82 | **83** | 84 | 85 | 86 | 87 | 88 | **89** | 90 | 91 | 92 | 93 | 94 | 95 | 96 | **97** | 98 | 99 | 100 |
 
 <!-- Integers 1–100 in consecutive rows of 20. Prime numbers are highlighted. -->
+
+---
+
+<!-- _class: foundation algebra-only elementary-limits -->
+
+# Integers at the foundation of mathematics
+
+## Limits of elementary methods
+
+| Algebra |
+|:---:|
+| Algebraic structures |
+| Rings and fields |
+| ↑ |
+
+**Number theory**
+
+↑
+
+**Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
 
 ---
 
