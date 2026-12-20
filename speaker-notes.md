@@ -70,6 +70,7 @@ Speaking cues:
 - Reveal the expanded diagram and ask: "Why did a problem about prime numbers lead mathematicians into so many different fields?"
 - Three mathematical perspectives: algebra (structure), analysis (functions and limits), geometry (spaces).
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
+- Kurokawa: multiple trigonometric functions generalize classical trigonometric functions; particular values of multiple sine functions relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
 - Geometry: absolute mathematics (my research area); recent OpenAI preprints on arithmetic tensor geometry.
 
 The arrows show how a question about elementary objects motivates the use of more abstract mathematical tools. They do not rank the disciplines by importance or claim that all mathematics is formally constructed from the integers. Prime factorization concerns multiplication; prime numbers do not explain all questions about addition and subtraction.
