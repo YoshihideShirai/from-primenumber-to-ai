@@ -24,7 +24,7 @@ Ask: "Can you see a simple pattern in the list of primes?"
 
 "Rather than trying to predict individual primes, Gauss considered how many primes there are below a given limit. This is a powerful change of perspective. The approximation becomes better in relative terms as x grows. It does not mean the absolute difference becomes smaller."
 
-The table gives exact counts and rounded values of x divided by the natural logarithm of x. Gauss investigated approximations including the logarithmic integral. Hadamard and de la Vallée Poussin proved the prime number theorem in 1896.
+The slide gives two exact prime counts and the asymptotic formula. Gauss investigated approximations including the logarithmic integral. Hadamard and de la Vallée Poussin proved the prime number theorem in 1896.
 
 ## 5. Euler: a bridge from integers to analysis (2 min)
 
@@ -32,7 +32,7 @@ The table gives exact counts and rounded values of x divided by the natural loga
 
 Read zeta as the name of the Greek letter and read the product as "the product over all primes." Keep the region of convergence visible.
 
-## 6. Riemann: a new way of looking at primes (2 min)
+## 6. Riemann: a new way of looking at primes (1 min)
 
 "Riemann took the idea much further by using a complex variable. He extended the function and looked at where it becomes zero. This allows us to study a discrete problem using continuous mathematical tools."
 
@@ -40,19 +40,30 @@ Read zeta as the name of the Greek letter and read the product as "the product o
 
 The analogy is conceptual. A more technical follow-up can explain the theta function, Poisson summation, and the functional equation. Do not say that the Riemann hypothesis is simply a Fourier transform.
 
-## 7. The Riemann hypothesis (2 min)
+## 7. Prime distribution and zeta zeros (1 min)
+
+Speaking cues:
+
+- Weighted prime count: each prime power contributes the logarithm of its underlying prime.
+- Main term: $x$ (the smooth trend). Non-trivial zeros: oscillations around the trend.
+- For a zero $\rho=\beta+i\gamma$, the real part controls the scale $x^\beta$, and the imaginary part gives an oscillation in $\log x$. This is a connection to the idea of frequencies in Fourier analysis.
+- Under the Riemann hypothesis, all non-trivial zeros have real part one half.
+
+Technical detail: the explicit formula holds for real $x>1$ away from prime powers. At a prime power the left-hand side is replaced by the average of the two one-sided limits. Sum over non-trivial zeros with multiplicities, using a symmetric cutoff in the absolute imaginary part. The function is a weighted count of prime powers, not the unweighted prime count $\pi(x)$. See the explicit formula reference in references.md.
+
+## 8. The Riemann hypothesis (2 min)
 
 "Imagine plotting complex numbers on a plane. The hypothesis states that all the non-trivial zeros are on a vertical line whose real coordinate is one half. The locations of the zeros are related to how much the actual prime count differs from our approximation."
 
 Trivial zeros occur at the negative even integers. Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
 
-## 8. More than a century of research (3 min)
+## 9. More than a century of research (3 min)
 
 "The same question has inspired many approaches. Some use complex analysis, others use geometry or spectral theory. There are also striking connections with random matrices. Some related problems over finite fields can be solved using geometry. This is how one question can lead to developments in other areas."
 
 For a listener familiar with linear algebra, explain that spectral theory studies eigenvalues of operators and random matrix theory investigates statistical behavior of eigenvalues. These are connections and research directions, not automatically proofs of the classical hypothesis.
 
-## 9. My connection to this story (2 min)
+## 10. My connection to this story (2 min)
 
 "When I studied mathematics at university, I was interested in mathematical approaches related to the Riemann hypothesis. This is why the recent advances feel especially important to me."
 
@@ -65,7 +76,7 @@ Personalization prompts (complete with the presenter before the lesson):
 
 Do not invent an institution, thesis, supervisor or research result.
 
-## 10. AI enters mathematical research (2 min)
+## 11. AI enters mathematical research (2 min)
 
 "The recent news brings a completely new perspective to this history. Levent Alpöge announced an AI-assisted proof of the Riemann hypothesis in November 2026, working with Claude. The author also reported formalizing the argument. The Clay Mathematics Institute has recognized the announcement and is monitoring the review."
 
@@ -73,13 +84,13 @@ Do not invent an institution, thesis, supervisor or research result.
 
 Before the final version, replace the second paragraph with a precise account of the OpenAI paper. Check the statement of the theorem, hypotheses, proof method, any use of arithmetic tensor geometry, and whether a formal proof covers the whole claim. Do not attribute Alpöge's announcement to OpenAI.
 
-## 11. Another mystery: the values of zeta (1 min)
+## 12. Another mystery: the values of zeta (1 min)
 
 "We can compute zeta of three to many decimal places, but that does not tell us whether it is a rational number. Apéry proved that it is irrational. A transcendental number is one that cannot satisfy any nonzero polynomial equation with rational coefficients. For example, pi is transcendental."
 
 The even positive zeta values are rational multiples of positive powers of pi. Keep any claimed new odd-zeta result separate from established background until verified.
 
-## 12. Lean: checking a mathematical proof (2 min)
+## 13. Lean: checking a mathematical proof (2 min)
 
 "AI can generate plausible but incorrect arguments. A proof assistant like Lean lets us write precise mathematical statements and check proofs by computer. This example says that adding two natural numbers gives the same result in either order. Lean uses an existing theorem to check it."
 
@@ -87,7 +98,7 @@ The even positive zeta values are rational multiples of positive powers of pi. K
 
 For any recent research project, distinguish a formalized theorem, its dependencies, the scope of verification, and human review.
 
-## 13. Discussion (10 min) and English feedback (5 min)
+## 14. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to ask questions first. If there is time, discuss these:
 
