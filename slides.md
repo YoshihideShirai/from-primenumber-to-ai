@@ -357,8 +357,11 @@ Anthropic research preview (December 2026)
 
 # Discussion
 
-- AI and mathematical creativity
-- Trust and understanding
-- The future of mathematics
+- What surprised you most about the mathematics?
+- Can AI discover genuinely new mathematical ideas?
+- When would you trust a machine-checked proof?
+- How could formal verification change AI-generated software?
 
 ## English feedback
+
+Clarity, vocabulary, natural phrasing
