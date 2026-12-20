@@ -42,7 +42,10 @@ style: |
   section.foundation p:last-of-type strong { color: #fbfaf6; }
   section.foundation p:not(:has(> strong)) { color: #236e71; font-size: 40px; }
   section.algebra-only table { width: 36%; align-self: center; margin-left: auto; margin-right: auto; }
-  section.foundation.cross-field td { padding: 5px 10px; }
+  section.foundation.cross-field { padding-top: 48px; padding-bottom: 48px; }
+  section.foundation.cross-field h1 { margin-bottom: 20px; }
+  section.foundation.cross-field th { padding: 10px 8px; }
+  section.foundation.cross-field td { padding: 3px 10px; }
   section.foundation.cross-field tr:last-child td { padding: 0; }
   section::after { color: #647781; font-size: 19px; }
 ---
@@ -178,9 +181,10 @@ $$
 
 | Algebra | Analysis | Geometry |
 |:---:|:---:|:---:|
-| Rings and fields | Gauss: prime counting | Absolute mathematics (my research) |
-| Algebraic number theory | Riemann: complex analysis | Arithmetic tensor geometry (OpenAI preprint) |
-| | Kurokawa: multiple trigonometric functions | Mochizuki: IUT theory |
+| Rings and fields | Euler product | Absolute mathematics (my research) |
+| Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
+| | Riemann: complex analysis | Mochizuki: IUT theory |
+| | Kurokawa: multiple trigonometric functions | |
 | ↑ | ↑ | ↑ |
 
 **Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
