@@ -73,7 +73,7 @@ Speaking cues:
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
 - Kurokawa: multiple trigonometric functions generalize classical trigonometric functions; particular values of multiple sine functions relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
 - Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 11 and references.md.
-- Geometry: absolute mathematics (my research area); recent OpenAI preprints on arithmetic tensor geometry.
+- Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. Reveal the personal connection on the next slide.
 - Mochizuki: IUT (inter-universal Teichmüller theory), a geometric approach to the ABC conjecture and the relationship between addition and prime factorization. The proposed proof remains disputed. Do not present IUT as a proof of the Riemann hypothesis (see references.md).
 
 The arrows show how a question about elementary objects motivates the use of more abstract mathematical tools. They do not rank the disciplines by importance or claim that all mathematics is formally constructed from the integers. Prime factorization concerns multiplication; prime numbers do not explain all questions about addition and subtraction.
@@ -81,11 +81,12 @@ The arrows show how a question about elementary objects motivates the use of mor
 The OpenAI preprint series explicitly names arithmetic tensor geometry; the relationship to absolute mathematics is a topic for discussion, not a confirmed mathematical implication. See references.md.
 
 
-## 10. My connection to this story (2 min)
+## 10. My university studies (2 min)
 
 Speaking cues:
 
-- Absolute mathematics, geometric approaches to arithmetic, the Riemann hypothesis.
+- Point to the highlighted item on the same diagram: Kurokawa's absolute mathematics, my research area.
+- Explain the motivation: geometric approaches to arithmetic and the Riemann hypothesis.
 - The connection between my research interests and the recent AI-assisted work.
 
 Absolute mathematics uses approaches inspired by the field with one element, often connecting number theory, geometry and zeta functions. Confirm the exact aspect of absolute mathematics studied by the presenter before adding specifics.
