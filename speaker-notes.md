@@ -44,13 +44,18 @@ The solid staircase gives the exact number of primes less than or equal to x. Th
 
 Read zeta as the name of the Greek letter and read the product as "the product over all primes." Keep the region of convergence visible.
 
-## 6. Riemann: a new way of looking at primes (1 min)
+## 6. Riemann: prime distribution as a signal (1 min)
 
-"Riemann took the idea much further by using a complex variable. He extended the function and looked at where it becomes zero. This allows us to study a discrete problem using continuous mathematical tools."
+Speaking cues:
 
-"You may know Fourier analysis, which transforms a signal into its frequencies. In a similar spirit, mathematicians can change the representation of a problem to reveal its structure."
+- Think of the prime-counting staircase as a signal. Can we study its irregular variation using tools for analyzing waves?
+- Riemann actually used a related weighted prime-power staircase $J(x)=\sum_{p^k\le x}1/k$. Its Mellin transform is $\log\zeta(s)/s$ for $\operatorname{Re}(s)>1$ (the logarithm defined by the Euler product).
+- Set $u=\log x$. Then $x^{-s}=e^{-\sigma u}e^{-itu}$. The integral becomes the Fourier transform of the exponentially weighted signal $J(e^u)e^{-\sigma u}$ for $u\ge0$, extended by zero for $u<0$. Fourier inversion recovers the staircase at continuity points, with the midpoint convention at jumps.
+- The center plot gives examples of oscillatory Fourier kernels. It is illustrative, not a plot of the zeta function or an exact spectrum.
+- Riemann used complex analysis and analytic continuation of zeta to connect the zeros with fluctuations in prime distribution. The next slide uses the related Chebyshev function $\psi(x)$, whose prime-power weights are $\log p$ rather than $1/k$.
+- The signal-processing viewpoint is a modern way to explain the mathematics, not a claim about Riemann's private historical motivation.
 
-The analogy is conceptual. A more technical follow-up can explain the theta function, Poisson summation, and the functional equation. Do not say that the Riemann hypothesis is simply a Fourier transform.
+Ask: "Does this remind you of Fourier analysis for a signal?"
 
 ## 7. Prime distribution and zeta zeros (1 min)
 
