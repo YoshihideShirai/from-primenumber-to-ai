@@ -17,12 +17,13 @@ For the first deployment, open **Settings → Pages → Build and deployment**, 
 | Minutes | Slides | Activity |
 |---|---|---|
 | 0–2 | 1 | Introduction |
-| 2–7 | 2–3 | Integers and prime numbers |
-| 7–15 | 4–8 | Gauss, Euler and Riemann |
-| 15–20 | 9–10 | Connections across disciplines and personal experience |
-| 20–25 | 11–13 | AI research, zeta values and Lean |
-| 25–35 | 14 | Questions and discussion |
-| 35–40 | 14 | English feedback |
+| 2–6 | 2–3 | Integers and prime numbers |
+| 6–14 | 4–8 | Gauss, Euler and Riemann |
+| 14–18 | 9–10 | Connections across disciplines and personal experience |
+| 18–20 | 11 | Prime numbers as geometric points |
+| 20–25 | 12–14 | AI research, zeta values and Lean |
+| 25–35 | 15 | Questions and discussion |
+| 35–40 | 15 | English feedback |
 
 The listener is encouraged to interrupt with questions. Shorten the mathematical details if the discussion takes longer than expected.
 
