@@ -97,6 +97,10 @@ style: |
   section.elementary-limits { padding-top: 45px; padding-bottom: 45px; }
   section.elementary-limits h1 { margin-bottom: 20px; }
   section.elementary-limits h2 { color: #b55a24; width: 68%; align-self: center; text-align: center; border-bottom: 3px dashed #b55a24; padding-bottom: 12px; margin: 0 auto 18px; }
+  section.riemann-transform { padding-top: 42px; padding-bottom: 42px; }
+  section.riemann-transform h1 { margin-bottom: 8px; }
+  section.riemann-transform h2 { margin: 8px 0; font-size: 32px; }
+  section.riemann-transform p { margin: 8px 0; font-size: 29px; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -177,17 +181,23 @@ $$
 
 ---
 
+<!-- _class: riemann-transform -->
+
 # Riemann (1859)
 
-$$
-s=\sigma+it
-$$
+## Prime distribution as a signal
 
-- Complex analysis
-- Analytic continuation
-- Fourier analysis
-- Zeros of the zeta function
+![w:1120 Prime-power staircase analyzed with Fourier kernels in logarithmic coordinates, leading to the complex zeta function and its zeros](assets/riemann-transform.svg)
 
+$J(x)=\sum_{p^k\le x}\frac1k,\qquad s=\sigma+it,\quad \sigma>1$
+
+$
+\frac{\log\zeta(s)}{s}
+=\int_1^\infty J(x)x^{-s}\frac{dx}{x},
+\qquad x^{-s}=x^{-\sigma}\underbrace{e^{-it\log x}}_{\text{Fourier kernel}}
+$
+
+<!-- Riemann's 1859 formula uses the prime-power counting function J(x), not the Chebyshev function psi(x) on slide 7. The log of zeta here is the branch given by its Euler-product series for Re(s)>1. With u=log x the integral is the Fourier transform of J(e^u)e^{-sigma u} on u>=0. The displayed sinusoidal kernels are illustrative, not measured zeta data. The signal interpretation is a modern analogy; Riemann actually invoked Fourier inversion. -->
 ---
 
 <!-- _class: zeta-zeros -->
