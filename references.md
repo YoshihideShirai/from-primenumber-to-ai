@@ -32,13 +32,19 @@ The prime count examples on slide 4 are exact counts for primes not exceeding 10
 
 - **Levent Alpöge**, [author's announcement](https://alpo.ge/remark.pdf), November 2026. The author reports discovering a proof of the Riemann hypothesis with Claude and formalizing the arguments.
 - **Clay Mathematics Institute**, [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/), 4 December 2026. CMI acknowledges the announcement and emphasizes the continuing process of rigorous human understanding. This is not a statement of prize acceptance.
-- **OpenAI**, [mathematics repository](https://github.com/openai/math), and the [Schanuel's conjecture preprint (11 December 2026)](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf). The repository and paper landing page are identified. The full paper contents were not verified in this draft; do not yet claim a specific result or a Lean verification.
+- **OpenAI**, [mathematics repository](https://github.com/openai/math), 11 December 2026: author-provided preprint summaries describe the following claims (see slide 12). These sources establish what was announced, not independent validation.
+  - [Algebraic independence of odd zeta values](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/README.md). Claims algebraic independence of pi and all odd zeta values at integers at least 3; this implies their transcendence and irrationality. The summary cites the monodromy orbit theorem for periods.
+  - [Schanuel's conjecture](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md). States the conjecture and gives concrete examples of algebraic independence.
+  - [The extended Riemann hypothesis for Dedekind zeta functions](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md). Claims the critical-line property for every number field, including the rational numbers.
+  - [Lean comparator challenge for Schanuel's conjecture](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/Schanuel.lean). The displayed challenge contains `sorry`; a challenge statement is not a completed checked proof. The full proof and any separate verification have not been audited here.
 
 ### Verification checklist for the next revision
 
-- [ ] Record the exact theorem statement from the OpenAI paper, including assumptions.
+- [x] Record stated conclusions from the OpenAI preprint summaries.
+- [ ] Audit the full manuscripts and exact hypotheses.
 - [ ] Summarize its method in accessible English, with a precise reference for each technical term.
-- [ ] Determine which irrationality or transcendence statements actually follow.
+- [x] Identify the immediate claimed consequence for odd zeta values: transcendence, hence irrationality.
+- [ ] Verify the underlying proofs and dependencies.
 - [ ] Locate any formal proof repository and exact revision. Check theorem statements, imports, dependencies, axioms, admitted lemmas and reproducible build instructions.
 - [ ] Record independent review status for each result.
 
