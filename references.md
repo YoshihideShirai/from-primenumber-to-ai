@@ -14,6 +14,11 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 
 The prime count examples on slide 4 are exact counts for primes not exceeding 100 and 1,000. The prime number theorem describes relative accuracy.
 
+## Geometric approaches to arithmetic
+
+- Nobushige Kurokawa, Hiroyuki Ochiai and Masato Wakayama, [Absolute Derivations and Zeta Functions](https://ems.press/content/book-chapter-files/27329), Documenta Mathematica, Extra Volume Kato (2003), pp. 565–584. Background on absolute mathematics, the field with one element, arithmetic rings and zeta functions.
+- OpenAI, [Arithmetic tensor geometry (11 December 2026), preprint summary](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md). Establishes the geometric research direction named in the diagram on slide 2; it does not establish independent acceptance of the mathematical claims or a direct relationship with absolute mathematics.
+
 ## Recent research: distinguish the two announcements
 
 - **Levent Alpöge**, [author's announcement](https://alpo.ge/remark.pdf), November 2026. The author reports discovering a proof of the Riemann hypothesis with Claude and formalizing the arguments.
