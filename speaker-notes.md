@@ -139,7 +139,7 @@ Speaking cues:
 
 Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
 
-## 13. Lean: checking a mathematical proof (2 min)
+## 13. Lean: checking a mathematical proof (1 min)
 
 Speaking cues:
 
@@ -152,7 +152,20 @@ Speaking cues:
 
 Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
 
-## 14. Discussion (10 min) and English feedback (5 min)
+## 14. Rattle: from proofs to software (1 min)
+
+Speaking cues:
+
+- In the previous slide, AI and Lean were used to discuss mathematical proofs. Can the same idea carry over to AI-generated software?
+- Anthropic's December 2026 research preview Rattle uses Rust-like code with function contracts (requires and ensures) in AnTT, a separate proof assistant.
+- The front end translates code to MIR (mid-level intermediate representation) and is trusted for correctness. AnTT checks proof obligations over MIR; verified backend theorems connect those semantics to the executable bytes running under a formal x86-64 Linux model for programs without foreign code, subject to assumptions.
+- The official repository reports a further link to mathematics: an existing Lean proof of the generalized Riemann hypothesis was translated to AnTT and checked. The authors note that the proof has not been peer-reviewed. This report does not establish independent acceptance.
+- The research preview is not security-audited or suitable for production, and the project lists known gaps. Formal proofs are only as useful as their specifications, model and trusted base.
+- Relate this to my work as a software engineer: specifying correctness before asking AI to implement a program.
+
+Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
+
+## 15. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to ask questions first. If there is time, discuss these:
 
@@ -162,6 +175,7 @@ Invite the teacher to ask questions first. If there is time, discuss these:
 | Does the hypothesis tell us exactly where the next prime is? | It gives information about the error in prime-counting estimates, rather than a simple formula for the next prime. |
 | Can AI replace mathematicians? | I think AI may help discover ideas, but selecting meaningful problems and understanding results are still important. |
 | Is a checked proof always the right proof? | A checker verifies a formal statement under its assumptions. We must make sure it expresses the intended mathematical claim. |
+| Could AI-generated software be safer with formal proofs? | A proof can establish stated properties under a model and assumptions; it cannot replace good specifications or eliminate all trusted components. |
 
 Useful phrases:
 
