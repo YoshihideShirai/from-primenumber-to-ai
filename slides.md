@@ -50,6 +50,7 @@ style: |
   section.foundation.cross-field p:has(> strong) { padding: 9px 8px; }
   section.foundation.cross-field p:last-of-type { padding: 12px 8px; }
   section.foundation.cross-field tr:last-child td { padding: 0; }
+  section.foundation.research-focus tbody tr:first-child td:last-child { background: #fff0cb; box-shadow: inset 0 0 0 3px #b55a24; font-weight: bold; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -184,7 +185,7 @@ $$
 
 | Algebra | Analysis | Geometry |
 |:---:|:---:|:---:|
-| Rings and fields | Euler product | Kurokawa: Absolute mathematics (my research) |
+| Rings and fields | Euler product | Kurokawa: Absolute mathematics |
 | Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
 | | Riemann: complex analysis | Mochizuki: IUT theory |
 | | Kurokawa: multiple trigonometric functions | |
@@ -201,12 +202,27 @@ $$
 
 ---
 
+<!-- _class: foundation cross-field research-focus -->
+
 # My university studies
 
-- Mathematics
-- Riemann hypothesis
-- Absolute mathematics
-- Geometric approaches to arithmetic
+| Algebra | Analysis | Geometry |
+|:---:|:---:|:---:|
+| Rings and fields | Euler product | Kurokawa: Absolute mathematics |
+| Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
+| | Riemann: complex analysis | Mochizuki: IUT theory |
+| | Kurokawa: multiple trigonometric functions | |
+| | Claude/Alpöge: RH proof claim | |
+| ↑ | ↑ | ↑ |
+
+**Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
+
+↑
+
+**Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
+
+<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
+
 
 <!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
 
