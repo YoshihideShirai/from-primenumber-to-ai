@@ -12,6 +12,8 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 
 6. Andreas Strömbergsson, [Analytic Number Theory lecture notes, §13, Theorem 13.1 and Remark 13.1](https://www2.math.uu.se/~ast10761/analtalt08/www_notes.pdf#page=200). Von Mangoldt's explicit formula, the midpoint convention at prime powers and symmetric summation over zeros. See slide 7.
 
+- Ricardo Pérez-Marco, [Notes on the Riemann Hypothesis, §2.6](https://webusers.imj-prg.fr/~ricardo.perez-marco/publications/articles/riemann.pdf), equations (2.4)–(2.5). Explains Riemann's weighted prime-power counting staircase, its Mellin transform, and the Fourier–Laplace interpretation in the logarithmic variable. See slide 6.
+
 The prime count examples on slide 4 are exact counts for primes not exceeding 100 and 1,000. The prime number theorem describes relative accuracy.
 
 - Nobushige Kurokawa and Masato Wakayama, [Extremal Values of Double and Triple Trigonometric Functions](https://doi.org/10.2206/kyushujm.58.141), Kyushu Journal of Mathematics 58 (2004), 141–166. Relates extremal values of the triple sine function to $\zeta(3)$. See slide 9.
