@@ -8,18 +8,7 @@ Use the cues to speak naturally, rather than reading them word for word. Invite 
 
 Ask: "What have you heard about AI solving mathematical problems?"
 
-## 2. Integers at the foundation of mathematics (2 min)
-
-Speaking cues:
-
-- Integers and elementary arithmetic: a fundamental starting point.
-- Addition, subtraction, multiplication, divisibility.
-- Algebra: structure, rings and fields.
-- Number theory: fundamental questions about integers.
-
-At this stage focus only on algebra and number theory. Introduce the other mathematical perspectives after stating the Riemann hypothesis. Prime factorization concerns multiplication; prime numbers do not explain all questions about addition and subtraction.
-
-## 3. Prime numbers (2 min)
+## 2. Prime numbers (2 min)
 
 Speaking cues:
 
@@ -28,6 +17,20 @@ Speaking cues:
 - Simple definition, complex distribution. Primes have patterns, but the spacing is irregular.
 
 Ask: "Can you see a simple pattern in the gaps between prime numbers?"
+
+## 3. Integers at the foundation of mathematics (2 min)
+
+Speaking cues:
+
+- The previous slide showed an elementary definition but an irregular distribution.
+- Integers and basic arithmetic are among the most fundamental mathematical objects. Number theory studies their properties, and algebra offers tools for understanding their structure.
+- Many deep questions about prime distribution resisted direct elementary approaches. The dashed boundary represents the difficulty of moving beyond the familiar arithmetic and algebraic viewpoint.
+- This is not a claim that earlier number theory made no progress or that elementary methods can never prove deep results. The motivating question is why new ways of looking at the problem became valuable.
+- Transition: Gauss changed the perspective from the location of individual primes to the number of primes below a given limit.
+
+At this stage focus only on algebra and number theory. Introduce the other mathematical perspectives after stating the Riemann hypothesis.
+
+Ask: "What if we stopped trying to find individual primes and looked at their overall distribution instead?"
 
 ## 4. Gauss: from individual primes to patterns (2 min)
 
@@ -76,7 +79,7 @@ Trivial zeros occur at the negative even integers (outside the figure). Distingu
 
 Speaking cues:
 
-- Return to the integers from slide 2: simple objects, deep questions.
+- Return to the integers from slide 3: simple objects, deep questions.
 - Reveal the expanded diagram and ask: "Why did a problem about prime numbers lead mathematicians into so many different fields?"
 - Three mathematical perspectives: algebra (structure), analysis (functions and limits), geometry (spaces).
 - Euler product: links the sum over positive integers to the product over primes (see slide 5 and references.md).
