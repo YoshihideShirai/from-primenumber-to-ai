@@ -85,11 +85,11 @@ The OpenAI preprint series explicitly names arithmetic tensor geometry; the rela
 
 Speaking cues:
 
-- Point to the highlighted item on the same diagram: Kurokawa's absolute mathematics, my research area.
+- Point to the three highlighted items on the same diagram: Riemann's complex analysis, Kurokawa's multiple trigonometric functions, and Kurokawa's absolute mathematics. These relate to my research area.
 - Explain the motivation: geometric approaches to arithmetic and the Riemann hypothesis.
 - The connection between my research interests and the recent AI-assisted work.
 
-Absolute mathematics uses approaches inspired by the field with one element, often connecting number theory, geometry and zeta functions. Confirm the exact aspect of absolute mathematics studied by the presenter before adding specifics.
+Absolute mathematics uses approaches inspired by the field with one element, often connecting number theory, geometry and zeta functions. Confirm the exact topics and methods studied by the presenter before adding specifics.
 
 Personalization prompts (complete with the presenter before the lesson):
 
