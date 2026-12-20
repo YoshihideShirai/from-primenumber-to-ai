@@ -77,6 +77,15 @@ style: |
   section.geometry-motivation th { background: #183b50; color: #fbfaf6; padding: 9px 5px; border: 0; font-size: 24px; }
   section.geometry-motivation td { background: #e8efed; border: 0; padding: 8px 5px; }
   section.geometry-motivation p { text-align: center; margin: 10px 0 0; font-size: 30px; }
+  section.ai-results { padding-top: 44px; padding-bottom: 44px; }
+  section.ai-results h1 { margin-bottom: 13px; }
+  section.ai-results h2 { font-size: 32px; margin: 12px 0 5px; }
+  section.ai-results p { margin: 5px 0; font-size: 28px; }
+  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 25px; }
+  section.ai-results th { background: #183b50; color: #fbfaf6; }
+  section.ai-results th:first-child { width: 29%; }
+  section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; }
+  section.ai-results p:last-of-type { font-size: 23px; color: #647781; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -270,21 +279,27 @@ Non-trivial zeros: $\zeta(s)=0\quad\Longrightarrow\quad\operatorname{Re}(s)=\fra
 <!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
 ---
 
+<!-- _class: ai-results -->
+
 # AI and mathematical research
 
-## Riemann hypothesis (November 2026)
+## Alpöge + Claude (20 November 2026)
 
-- Levent Alpöge and Claude
-- Proof announcement, review ongoing
+**Riemann hypothesis**: proof and formal verification reported
 
-## OpenAI (December 2026)
+Generalized Riemann hypothesis: extension claimed
 
-- Arithmetic tensor geometry
-- Schanuel's conjecture preprint
-- Claims and verification: to be reviewed
+## OpenAI (11 December 2026, preprints)
 
-<!-- TODO: Add verified details of the OpenAI approach. -->
+| Problem | Reported mathematical result |
+|:---|:---|
+| Odd zeta values | $\zeta(5)$ transcendental; $\pi,\zeta(3),\zeta(5),\ldots$ algebraically independent |
+| Schanuel's conjecture | $e,\pi,\log\pi,e^\pi,\pi^e$ algebraically independent |
+| Extended Riemann hypothesis | $\zeta_K(s)=0,\ 0<\operatorname{Re}(s)<1\Rightarrow\operatorname{Re}(s)=\frac12$ for every number field $K$ |
 
+*Announcements and preprint claims, not independently confirmed here.*
+
+<!-- Odd zeta value independence would imply transcendence (and hence irrationality) of each odd zeta value. The Schanuel examples are consequences claimed in the paper; the extended RH claim is separate from the Alpöge/Claude announcement. See references.md for sources and review status. -->
 ---
 
 # Lean: formal verification
