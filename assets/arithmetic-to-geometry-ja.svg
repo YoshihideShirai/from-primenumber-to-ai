@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="175" viewBox="0 0 1120 175" role="img" aria-labelledby="title desc">
+<title id="title">素数に対応する点とアフィン直線の積</title>
+<desc id="desc">左は閉点としての素数。右は独立した2つの座標軸からアフィン平面を構成する。</desc>
+<g font-family="Arial, Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif" fill="#183b50">
+<rect x="27" y="12" width="505" height="132" rx="26" fill="#e8efed" stroke="#236e71" stroke-width="2" stroke-dasharray="8 6"/>
+<g fill="#236e71">
+<circle cx="65" cy="66" r="8"/><circle cx="140" cy="66" r="8"/><circle cx="215" cy="66" r="8"/><circle cx="290" cy="66" r="8"/><circle cx="365" cy="66" r="8"/><circle cx="440" cy="66" r="8"/>
+</g>
+<g text-anchor="middle" font-size="23">
+<text x="65" y="103">2</text><text x="140" y="103">3</text><text x="215" y="103">5</text><text x="290" y="103">7</text><text x="365" y="103">11</text><text x="440" y="103">13</text><text x="502" y="72">…</text>
+</g>
+<text x="279" y="170" text-anchor="middle" font-size="21">閉点</text>
+<line x1="560" y1="7" x2="560" y2="169" stroke="#d2dddd"/>
+<g stroke="#236e71" stroke-width="3" fill="none">
+<path d="M 592 79 H 708 m-9 -6 l9 6 -9 6"/>
+<path d="M 791 136 V 20 m-6 9 l6 -9 6 9"/>
+</g>
+<g font-size="22" text-anchor="middle">
+<text x="641" y="170">1次元</text><text x="782" y="170">1次元</text><text x="997" y="170">2次元</text>
+<text x="746" y="86" font-size="30">×</text><text x="853" y="86" font-size="30">=</text>
+<text x="710" y="69" font-style="italic">x</text><text x="805" y="23" font-style="italic">y</text>
+</g>
+<rect x="915" y="12" width="183" height="132" fill="#e8efed"/>
+<g stroke="#a9c8c4" stroke-width="1">
+<path d="M 915 34 H 1098 M 915 56 H 1098 M 915 78 H 1098 M 915 100 H 1098 M 915 122 H 1098 M 945 12 V 144 M 976 12 V 144 M 1007 12 V 144 M 1037 12 V 144 M 1068 12 V 144"/>
+</g>
+<g stroke="#236e71" stroke-width="3" fill="none"><path d="M 906 78 H 1108 m-8 -6 l8 6 -8 6 M 1007 151 V 3 m-6 8 l6 -8 6 8"/></g>
+<g font-size="20" font-style="italic"><text x="1091" y="70">x</text><text x="1019" y="18">y</text></g>
+</g>
+</svg>

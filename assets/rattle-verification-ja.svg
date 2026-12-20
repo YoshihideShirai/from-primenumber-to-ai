@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="315" viewBox="0 0 1120 315" role="img" aria-labelledby="title desc">
+<title id="title">Rattleの証明検証パイプライン</title>
+<desc id="desc">Rust風のソースコードと契約を信頼するフロントエンドでMIRへ変換。AnTTがMIRの証明義務を検証。検証済みバックエンドは所定の前提の下でMIRの意味論をx86-64 Linux実行ファイルに保存する。</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#236e71"/></marker><marker id="trusted" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#b55a24"/></marker></defs>
+<g font-family="Arial, Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif" fill="#183b50">
+  <rect x="8" y="67" width="278" height="125" rx="8" fill="#e8efed" stroke="#236e71" stroke-width="2"/>
+  <rect x="420" y="67" width="270" height="125" rx="8" fill="#183b50"/>
+  <rect x="824" y="67" width="288" height="125" rx="8" fill="#236e71"/>
+  <g text-anchor="middle" font-size="25" font-weight="bold"><text x="147" y="105">Rattleソース</text><text x="555" y="105" fill="#fbfaf6">MIR</text><text x="968" y="105" fill="#fbfaf6">x86-64 実行ファイル</text></g>
+  <g text-anchor="middle" font-size="22"><text x="147" y="139">Rust風のコード</text><text x="147" y="169">requires / ensures</text><text x="555" y="139" fill="#fbfaf6">形式意味論</text><text x="555" y="169" fill="#fbfaf6">証明義務</text><text x="968" y="139" fill="#fbfaf6">機械語バイト列</text><text x="968" y="169" fill="#fbfaf6">Linux</text></g>
+  <path d="M292 129 H410" stroke="#b55a24" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#trusted)"/>
+  <path d="M696 129 H814" stroke="#236e71" stroke-width="4" marker-end="url(#arr)"/>
+  <g text-anchor="middle" font-size="19" font-weight="bold"><text x="353" y="35" fill="#b55a24">信頼する</text><text x="353" y="56" fill="#b55a24">フロントエンド</text><text x="757" y="35" fill="#236e71">検証済み</text><text x="757" y="56" fill="#236e71">バックエンド</text></g>
+  <rect x="382" y="235" width="346" height="70" rx="7" fill="#e8efed" stroke="#236e71" stroke-width="2"/>
+  <path d="M555 230 V199" stroke="#236e71" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="555" y="264" text-anchor="middle" font-size="25" font-weight="bold">AnTT 証明支援系</text>
+  <text x="555" y="291" text-anchor="middle" font-size="20">証明義務を検証</text>
+  <text x="147" y="223" text-anchor="middle" font-size="21" font-weight="bold" fill="#236e71">AI支援開発</text>
+</g>
+</svg>

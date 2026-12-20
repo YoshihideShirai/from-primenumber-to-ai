@@ -26,9 +26,13 @@ jobs:
         run: |
           mkdir -p dist
           npx --yes @marp-team/marp-cli@4.5.1 slides.md --output dist/index.html
+          npx --yes @marp-team/marp-cli@4.5.1 slides.ja.md --output dist/ja.html
           mkdir -p dist/assets
           cp assets/*.svg dist/assets/
           test -s dist/index.html
+          test -s dist/ja.html
+          test -s dist/assets/gauss-prime-count-ja.svg
+          test -s dist/assets/zeta-zero-oscillations-ja.svg
           test -s dist/assets/gauss-prime-count.svg
           test -s dist/assets/zeta-zero-oscillations.svg
           # Fingerprint SVG URLs so browsers/CDNs never reuse an older chart.
@@ -37,17 +41,17 @@ jobs:
           const path = require('node:path');
           const crypto = require('node:crypto');
           const assets = 'dist/assets';
-          const index = 'dist/index.html';
-          let html = fs.readFileSync(index, 'utf8');
+          const pages = ['dist/index.html', 'dist/ja.html'];
+          const htmls = Object.fromEntries(pages.map(p => [p, fs.readFileSync(p, 'utf8')]));
           for (const name of fs.readdirSync(assets)) {
             if (!name.endsWith('.svg')) continue;
             const data = fs.readFileSync(path.join(assets, name));
             const hash = crypto.createHash('sha256').update(data).digest('hex').slice(0, 16);
             const versioned = name.slice(0, -4) + '-' + hash + '.svg';
             fs.writeFileSync(path.join(assets, versioned), data);
-            html = html.replaceAll('assets/' + name, 'assets/' + versioned);
+            for (const page of pages) htmls[page] = htmls[page].replaceAll('assets/' + name, 'assets/' + versioned);
           }
-          fs.writeFileSync(index, html);
+          for (const page of pages) fs.writeFileSync(page, htmls[page]);
           NODE
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4

@@ -1,0 +1,367 @@
+---
+marp: true
+theme: default
+size: 16:9
+paginate: true
+style: |
+  section {
+    font-family: Arial, "Noto Sans CJK JP", "Yu Gothic", Meiryo, sans-serif;
+    background: #fbfaf6;
+    color: #202e3a;
+    padding: 66px 80px;
+    font-size: 36px;
+    line-height: 1.4;
+  }
+  h1 {
+    color: #183b50;
+    font-size: 47px;
+    margin-bottom: 42px;
+  }
+  h2 { color: #236e71; font-size: 34px; }
+  strong { color: #236e71; }
+  blockquote {
+    border-left: 5px solid #236e71;
+    color: #183b50;
+    font-size: 32px;
+    padding-left: 24px;
+  }
+  table { font-size: 28px; }
+  code { font-size: 0.84em; }
+  section.cover { background: #183b50; color: #fbfaf6; }
+  section.cover h1 { color: #fbfaf6; font-size: 64px; }
+  section.cover h2 { color: #a9ded5; font-weight: normal; }
+  section.cover p { color: #e1e9eb; }
+  section.foundation h1 { margin-bottom: 28px; }
+  section.foundation table { display: table; width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 12px 0; margin: 0 0 4px; text-align: center; font-size: 26px; }
+  section.foundation th { background: #183b50; color: #fbfaf6; border: 0; font-size: 34px; padding: 12px 8px; }
+  section.foundation td { background: #e8efed; border: 0; padding: 10px 10px; vertical-align: middle; line-height: 1.2; }
+  section.foundation tr:last-child td { background: transparent; color: #236e71; font-size: 40px; padding: 0; }
+  section.foundation p { text-align: center; margin: 0; line-height: 1.2; }
+  section.foundation p:has(> strong) { background: #e8efed; border: 2px solid #236e71; padding: 12px 8px; font-size: 30px; }
+  section.foundation p:last-of-type { background: #183b50; color: #fbfaf6; border: 0; padding: 16px 8px; }
+  section.foundation p:last-of-type strong { color: #fbfaf6; }
+  section.foundation p:not(:has(> strong)) { color: #236e71; font-size: 40px; }
+  section.algebra-only table { width: 36%; align-self: center; margin-left: auto; margin-right: auto; }
+  section.foundation.cross-field { padding-top: 36px; padding-bottom: 36px; }
+  section.foundation.cross-field h1 { margin-bottom: 20px; }
+  section.foundation.cross-field table { font-size: 24px; }
+  section.foundation.cross-field th { padding: 8px 8px; }
+  section.foundation.cross-field td { padding: 3px 10px; line-height: 1.15; }
+  section.foundation.cross-field p:has(> strong) { padding: 9px 8px; }
+  section.foundation.cross-field p:last-of-type { padding: 12px 8px; }
+  section.foundation.cross-field tr:last-child td { padding: 0; }
+  section.foundation.research-focus tbody tr:first-child td:last-child,
+  section.foundation.research-focus tbody tr:nth-child(3) td:nth-child(2),
+  section.foundation.research-focus tbody tr:nth-child(4) td:nth-child(2) { background: #fff0cb; box-shadow: inset 0 0 0 3px #b55a24; font-weight: bold; }
+  section.prime-geometry h1 { margin-bottom: 24px; }
+  section.prime-geometry table { display: table; width: 100%; table-layout: fixed; font-size: 28px; border-collapse: separate; border-spacing: 8px 0; }
+  section.prime-geometry th { background: #183b50; color: #fbfaf6; border: 0; padding: 8px; }
+  section.prime-geometry td { background: #e8efed; border: 0; padding: 5px 8px; }
+  section.prime-distribution h1 { margin-bottom: 20px; }
+  section.prime-distribution h2 { margin: 18px 0 12px; }
+  section.prime-distribution table { display: table; width: 100%; table-layout: fixed; border-collapse: collapse; margin: 10px 0 0; }
+  section.prime-distribution table tr { background: transparent; }
+  section.prime-distribution th, section.prime-distribution td { background: transparent; border: 0; text-align: center; vertical-align: middle; padding: 9px 0; font-size: 25px; color: #7c8a91; font-weight: normal; }
+  section.prime-distribution table strong { display: inline-flex; align-items: center; justify-content: center; width: 43px; height: 43px; border-radius: 50%; background: #236e71; color: #fbfaf6; }
+  section.gauss h1 { margin-bottom: 12px; }
+  section.gauss p { margin: 8px 0; }
+  section.zeta-zeros { padding-top: 42px; padding-bottom: 42px; }
+  section.zeta-zeros h1 { margin-bottom: 10px; }
+  section.zeta-zeros p { margin: 5px 0; font-size: 28px; }
+  section.riemann-hypothesis h1 { margin-bottom: 10px; }
+  section.riemann-hypothesis p { margin: 10px 0; }
+  section.geometry-motivation { padding-top: 42px; padding-bottom: 42px; }
+  section.geometry-motivation h1 { margin-bottom: 16px; }
+  section.geometry-motivation h2 { margin: 10px 0 8px; font-size: 30px; color: #236e71; }
+  section.geometry-motivation table { display: table; width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 12px 0; margin: 0; font-size: 25px; text-align: center; }
+  section.geometry-motivation th { background: #183b50; color: #fbfaf6; padding: 9px 5px; border: 0; font-size: 22px; }
+  section.geometry-motivation td { background: #e8efed; border: 0; padding: 8px 5px; }
+  section.geometry-motivation p { text-align: center; margin: 10px 0 0; font-size: 30px; }
+  section.ai-results { padding-top: 44px; padding-bottom: 44px; }
+  section.ai-results h1 { margin-bottom: 13px; }
+  section.ai-results h2 { font-size: 32px; margin: 12px 0 5px; }
+  section.ai-results p { margin: 5px 0; font-size: 28px; }
+  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 25px; }
+  section.ai-results th { background: #183b50; color: #fbfaf6; }
+  section.ai-results th:first-child { width: 29%; }
+  section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; }
+  section.ai-results p:last-of-type { font-size: 23px; color: #647781; }
+  section.lean-workflow { padding-top: 45px; padding-bottom: 45px; }
+  section.lean-workflow h1 { margin-bottom: 12px; }
+  section.lean-workflow p { margin: 5px 0 12px; }
+  section.lean-workflow pre { margin: 0; font-size: 28px; }
+  section.rattle-verification { padding-top: 45px; padding-bottom: 45px; }
+  section.rattle-verification h1 { margin-bottom: 14px; }
+  section.rattle-verification p { margin: 10px 0; font-size: 28px; }
+  section.rattle-verification p:last-of-type { font-size: 23px; color: #647781; }
+  section.elementary-limits { padding-top: 45px; padding-bottom: 45px; }
+  section.elementary-limits h1 { margin-bottom: 20px; }
+  section.elementary-limits h2 { color: #b55a24; width: 68%; align-self: center; text-align: center; border-bottom: 3px dashed #b55a24; padding-bottom: 12px; margin: 0 auto 18px; }
+  section.riemann-transform { padding-top: 42px; padding-bottom: 42px; }
+  section.riemann-transform h1 { margin-bottom: 8px; }
+  section.riemann-transform h2 { margin: 8px 0; font-size: 32px; }
+  section.riemann-transform p { margin: 8px 0; font-size: 29px; }
+  section::after { color: #647781; font-size: 19px; }
+---
+
+<!-- _class: cover -->
+<!-- _paginate: false -->
+
+# 素数から人工知能へ
+
+## 人類は数の謎にどう挑んできたか
+
+Yoshihide Shirai
+
+---
+
+<!-- _class: prime-distribution -->
+
+# 素数
+
+1より大きく、正の約数がちょうど2個の整数。
+
+## 単純な定義、複雑な分布
+
+| 1 | **2** | **3** | 4 | **5** | 6 | **7** | 8 | 9 | 10 | **11** | 12 | **13** | 14 | 15 | 16 | **17** | 18 | **19** | 20 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 21 | 22 | **23** | 24 | 25 | 26 | 27 | 28 | **29** | 30 | **31** | 32 | 33 | 34 | 35 | 36 | **37** | 38 | 39 | 40 |
+| **41** | 42 | **43** | 44 | 45 | 46 | **47** | 48 | 49 | 50 | 51 | 52 | **53** | 54 | 55 | 56 | 57 | 58 | **59** | 60 |
+| **61** | 62 | 63 | 64 | 65 | 66 | **67** | 68 | 69 | 70 | **71** | 72 | **73** | 74 | 75 | 76 | 77 | 78 | **79** | 80 |
+| 81 | 82 | **83** | 84 | 85 | 86 | 87 | 88 | **89** | 90 | 91 | 92 | 93 | 94 | 95 | 96 | **97** | 98 | 99 | 100 |
+
+<!-- Integers 1–100 in consecutive rows of 20. Prime numbers are highlighted. -->
+
+---
+
+<!-- _class: foundation algebra-only elementary-limits -->
+
+# 数学の基礎にある整数
+
+## 初等的手法の限界
+
+| 代数 |
+|:---:|
+| 代数的構造 |
+| 環と体 |
+| ↑ |
+
+**数論**
+
+↑
+
+**整数：初等算術** $\quad \ldots,-2,-1,0,1,2,\ldots$
+
+---
+
+<!-- _class: gauss -->
+
+# ガウス：素数分布
+
+$
+\pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty)
+$
+
+![w:1120 0から100までの素数の個数と近似](assets/gauss-prime-count-ja.svg)
+
+---
+
+# オイラー：解析学への橋渡し
+
+## オイラー積
+
+$$
+\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}
+=\prod_{p\ \text{素数}}\frac{1}{1-p^{-s}}
+$$
+
+$$
+\operatorname{Re}(s)>1
+$$
+
+---
+
+<!-- _class: riemann-transform -->
+
+# リーマン（1859年）
+
+## 素数分布を信号として捉える
+
+![w:1120 素数冪の階段関数からフーリエ解析を通してゼータ関数と零点へ](assets/riemann-transform-ja.svg)
+
+$J(x)=\sum_{p^k\le x}\frac1k,\qquad s=\sigma+it,\quad \sigma>1$
+
+$
+\frac{\log\zeta(s)}{s}
+=\int_1^\infty J(x)x^{-s}\frac{dx}{x},
+\qquad x^{-s}=x^{-\sigma}\underbrace{e^{-it\log x}}_{\text{フーリエ核}}
+$
+
+<!-- Riemann's 1859 formula uses the prime-power counting function J(x), not the Chebyshev function psi(x) on slide 7. The log of zeta here is the branch given by its Euler-product series for Re(s)>1. With u=log x the integral is the Fourier transform of J(e^u)e^{-sigma u} on u>=0. The displayed sinusoidal kernels are illustrative, not measured zeta data. The signal interpretation is a modern analogy; Riemann actually invoked Fourier inversion. -->
+---
+
+<!-- _class: zeta-zeros -->
+
+# 素数分布とゼータ関数の零点
+
+重み付き素数計数： $\psi(x)=\sum_{p^k\le x}\log p$
+
+$
+\psi(x)=
+\underbrace{x-\log(2\pi)-\frac12\log(1-x^{-2})}_{A(x)}
++\underbrace{\left(-\sum_{\rho}\frac{x^\rho}{\rho}\right)}_{B(x)}
+\quad (x>1,\ x\ne p^k)
+$
+
+![w:1120 滑らかな項と零点に由来する振動の和が、実際の重み付き素数計数を近似する](assets/zeta-zero-oscillations-ja.svg)
+
+$\rho=\beta+i\gamma,\quad x^\rho=x^\beta e^{i\gamma\log x}$ （$\log x$ 上の振動）
+
+<!-- Explicit formula for x > 1 away from prime powers. A(x) contains all the terms independent of the non-trivial zeros. B(x) is the full sum over zeros, taken symmetrically with multiplicity. B_20(x) uses the first 20 conjugate pairs only; A+B_20 approximates the actual count. The middle chart uses a separate vertical scale. At jumps the count shown is right-continuous; the explicit formula gives the midpoint. -->
+
+---
+
+<!-- _class: riemann-hypothesis -->
+
+# リーマン予想
+
+非自明零点： $\zeta(s)=0\quad\Longrightarrow\quad\operatorname{Re}(s)=\frac12$
+
+![w:1120 臨界帯、臨界線、非自明零点の最初の共役3組](assets/riemann-critical-line-ja.svg)
+
+<!-- The displayed dots are the first three numerically known conjugate pairs of non-trivial zeros, not a proof of the hypothesis. The real and imaginary axes use different scales. -->
+---
+
+<!-- _class: foundation cross-field -->
+
+# 数論と数学の諸分野
+
+| 代数 | 解析 | 幾何 |
+|:---:|:---:|:---:|
+| 環と体 | オイラー積 | 黒川：絶対数学 |
+| 代数的整数論 | ガウス：素数計数 | 数論的テンソル幾何学（OpenAIプレプリント） |
+| | リーマン：複素解析 | 望月：IUT理論 |
+| | 黒川：多重正弦関数 | |
+| | Claude/Alpöge：RH証明主張 | |
+| ↑ | ↑ | ↑ |
+
+**数論：素数** $\quad 2,3,5,7,11,\ldots$
+
+↑
+
+**整数：初等算術** $\quad \ldots,-2,-1,0,1,2,\ldots$
+
+<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
+
+---
+
+<!-- _class: foundation cross-field research-focus -->
+
+# 大学時代の研究
+
+| 代数 | 解析 | 幾何 |
+|:---:|:---:|:---:|
+| 環と体 | オイラー積 | 黒川：絶対数学 |
+| 代数的整数論 | ガウス：素数計数 | 数論的テンソル幾何学（OpenAIプレプリント） |
+| | リーマン：複素解析 | 望月：IUT理論 |
+| | 黒川：多重正弦関数 | |
+| | Claude/Alpöge：RH証明主張 | |
+| ↑ | ↑ | ↑ |
+
+**数論：素数** $\quad 2,3,5,7,11,\ldots$
+
+↑
+
+**整数：初等算術** $\quad \ldots,-2,-1,0,1,2,\ldots$
+
+<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
+
+
+<!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
+
+---
+
+<!-- _class: geometry-motivation -->
+
+# 算術から幾何学へ
+
+| 素数を点として捉える | テンソル積 |
+|:---:|:---:|
+| $p\leftrightarrow (p)\in\operatorname{Spec}\mathbb Z$ | $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$ |
+
+![w:1120 閉点としての素数と、2本の直線の積としての平面](assets/arithmetic-to-geometry-ja.svg)
+
+## 幾何学的視点の拡張
+
+| 黒川：絶対数学 | OpenAI：数論的テンソル幾何学（プレプリント） |
+|:---:|:---:|
+| 一元体 ($\mathbb F_1$) | 共有テンソル添字の幾何学的コスト |
+
+**幾何学で数の構造を解明できるか？**
+
+<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
+---
+
+<!-- _class: ai-results -->
+
+# AIと数学研究
+
+## Alpöge + Claude（2026年11月20日）
+
+**リーマン予想**：証明・形式検証を報告
+
+一般リーマン予想への拡張を主張
+
+## OpenAI（2026年12月11日、プレプリント）
+
+| 問題 | 報告された数学的成果 |
+|:---|:---|
+| 奇数ゼータ値 | $\zeta(5)$ は超越数；$\pi,\zeta(3),\zeta(5),\ldots$ は代数的独立 |
+| シャンエル予想 | $e,\pi,\log\pi,e^\pi,\pi^e$ は代数的独立 |
+| 拡張リーマン予想 | $\zeta_K(s)=0,\ 0<\operatorname{Re}(s)<1\Rightarrow\operatorname{Re}(s)=\frac12$（任意の数体 $K$） |
+
+*発表・プレプリントにおける主張。本資料では独立検証未確認。*
+
+<!-- Odd zeta value independence would imply transcendence (and hence irrationality) of each odd zeta value. The Schanuel examples are consequences claimed in the paper; the extended RH claim is separate from the Alpöge/Claude announcement. See references.md for sources and review status. -->
+---
+
+<!-- _class: lean-workflow -->
+
+# Lean：形式検証
+
+![w:1120 AIが形式証明を提案し、Leanが検証。エラーはAIに戻し、人間が命題と前提を確認する](assets/ai-lean-workflow-ja.svg)
+
+~~~lean
+example (a b : Nat) : a + b = b + a :=
+  Nat.add_comm a b
+~~~
+
+<!-- Conceptual AI-assisted formalization loop, not a claim that a particular published proof was verified. Lean checks the formal proof relative to its declared axioms and dependencies. Inspect admitted proofs such as sorry and verify that the statement is the intended theorem. -->
+---
+
+<!-- _class: rattle-verification -->
+
+# Rattle：証明からソフトウェアへ
+
+Anthropicの研究プレビュー（2026年12月）
+
+![w:1120 Rattleのソースと契約、信頼するフロントエンド、AnTTによるMIRの証明義務の検証、検証済みバックエンドによる実行ファイルの生成](assets/rattle-verification-ja.svg)
+
+**AnTT：** 一般リーマン予想のLean証明を変換・検証したとの報告（査読未了）。
+
+*研究プレビュー。本番利用非推奨。保証は前提条件に依存。*
+
+<!-- Rattle's backend theorem applies to the formal MIR semantics and executable of programs without foreign code, with environmental assumptions. The source-to-MIR frontend is trusted for correctness; AnTT is not Lean and is currently unverified. Anthropic reports checking a translated Lean proof of GRH, which has not been peer-reviewed. --> 
+
+---
+
+# ディスカッション
+
+- 数学について、最も驚いたことは何ですか？
+- AIは真に新しい数学的アイデアを発見できるでしょうか？
+- どのような場合に機械検証された証明を信頼できますか？
+- 形式検証はAIが生成するソフトウェアをどう変えるでしょうか？
+
+## 英語のフィードバック
+
+説明の明瞭さ、語彙、自然な表現

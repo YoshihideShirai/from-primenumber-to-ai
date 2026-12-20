@@ -6,9 +6,10 @@ This is an **initial working draft** for a 40-minute one-to-one English lesson. 
 
 ## Online slides
 
-[Open the rendered slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
+- [English slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
+- [日本語版スライド](https://yoshihideshirai.github.io/from-primenumber-to-ai/ja.html)
 
-GitHub Actions builds the Marp HTML presentation, including rendered mathematics, and deploys it to GitHub Pages on pushes to `main`. Only the generated presentation is deployed.
+GitHub Actions builds both Marp HTML presentations, including rendered mathematics, and deploys it to GitHub Pages on pushes to `main`. Only the generated presentations and their assets are deployed.
 
 For the first deployment, open **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source, and run **Deploy Marp slides to GitHub Pages** from the Actions tab if needed.
 
@@ -30,6 +31,7 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 ## Files
 
 - [slides.md](slides.md): English Marp slides.
+- [slides.ja.md](slides.ja.md): Japanese Marp slides with localized diagrams.
 - [speaker-notes.md](speaker-notes.md): speaking cues, timing, vocabulary and suggested questions.
 - [references.md](references.md): sources, verification notes and research to complete.
 
@@ -37,7 +39,7 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 
 1. Open this repository in VS Code.
 2. Install the recommended **Marp for VS Code** extension.
-3. Open `slides.md` and select **Open Preview to the Side** from the command palette.
+3. Open `slides.md` or `slides.ja.md` and select **Open Preview to the Side** from the command palette.
 4. Use the Marp export command to create a PDF if needed.
 
 The slides use the built-in Default theme, local CSS in the front matter, and Marp math syntax. No external images or fonts are required.
@@ -48,6 +50,7 @@ With Node.js and npm installed:
 
 ```sh
 npx @marp-team/marp-cli slides.md -o slides.html
+npx @marp-team/marp-cli slides.ja.md -o slides.ja.html
 npx @marp-team/marp-cli slides.md --pdf
 ```
 
