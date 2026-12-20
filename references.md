@@ -5,10 +5,10 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 ## Classical background
 
 1. **NIST Digital Library of Mathematical Functions**, Chapter 25, [§25.2 Definition and Expansions](https://dlmf.nist.gov/25.2). Definition of the zeta function, analytic continuation and Euler product. See slides 5–8.
-2. **Clay Mathematics Institute**, [Riemann Hypothesis](https://www.claymath.org/millennium/Riemann-Hypothesis/). Prime distribution, statement of the hypothesis and links to Riemann's 1859 manuscript and Bombieri's official problem description. See slides 4, 6–9.
+2. **Clay Mathematics Institute**, [Riemann Hypothesis](https://www.claymath.org/millennium/Riemann-Hypothesis/). Prime distribution, statement of the hypothesis and links to Riemann's 1859 manuscript and Bombieri's official problem description. See slides 4, 6–10.
 3. Bernhard Riemann (1859), *Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse*. Original paper, available through the Clay reference above.
 4. Tom M. Apostol (1976), *Introduction to Analytic Number Theory*, Springer. Suggested background reading for prime factorization and prime counting.
-5. NIST DLMF, [§25.6 Integer Arguments](https://dlmf.nist.gov/25.6). Standard formulas for positive even zeta values. Roger Apéry (1979), *Irrationalité de ζ(2) et ζ(3)*, Astérisque 61, pp. 11–13. See slide 12.
+5. NIST DLMF, [§25.6 Integer Arguments](https://dlmf.nist.gov/25.6). Standard formulas for positive even zeta values. Roger Apéry (1979), *Irrationalité de ζ(2) et ζ(3)*, Astérisque 61, pp. 11–13. See slide 13.
 
 6. Andreas Strömbergsson, [Analytic Number Theory lecture notes, §13, Theorem 13.1 and Remark 13.1](https://www2.math.uu.se/~ast10761/analtalt08/www_notes.pdf#page=200). Von Mangoldt's explicit formula, the midpoint convention at prime powers and symmetric summation over zeros. See slide 7.
 
@@ -17,7 +17,7 @@ The prime count examples on slide 4 are exact counts for primes not exceeding 10
 ## Geometric approaches to arithmetic
 
 - Nobushige Kurokawa, Hiroyuki Ochiai and Masato Wakayama, [Absolute Derivations and Zeta Functions](https://ems.press/content/book-chapter-files/27329), Documenta Mathematica, Extra Volume Kato (2003), pp. 565–584. Background on absolute mathematics, the field with one element, arithmetic rings and zeta functions.
-- OpenAI, [Arithmetic tensor geometry (11 December 2026), preprint summary](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md). Establishes the geometric research direction named in the diagram on slide 2; it does not establish independent acceptance of the mathematical claims or a direct relationship with absolute mathematics.
+- OpenAI, [Arithmetic tensor geometry (11 December 2026), preprint summary](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md). Establishes the geometric research direction named in the diagram on slide 9; it does not establish independent acceptance of the mathematical claims or a direct relationship with absolute mathematics.
 
 ## Recent research: distinguish the two announcements
 
