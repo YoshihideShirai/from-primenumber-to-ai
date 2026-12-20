@@ -227,9 +227,12 @@ $\rho=\beta+i\gamma,\quad x^\rho=x^\beta e^{i\gamma\log x}$ (oscillations in $\l
 
 Non-trivial zeros: $\zeta(s)=0\quad\Longrightarrow\quad\operatorname{Re}(s)=\frac12$
 
-![w:1120 Critical strip, critical line and first three conjugate pairs of non-trivial zeta zeros](assets/riemann-critical-line.svg)
+![w:1120 Critical line and actual prime-counting error with conditional RH bounds](assets/riemann-hypothesis.svg)
 
-<!-- The displayed dots are the first three numerically known conjugate pairs of non-trivial zeros, not a proof of the hypothesis. The real and imaginary axes use different scales. -->
+If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\ge2657)$
+
+<!-- The left panel shows only three known conjugate pairs. The right shows the exact prime count at sampled integers (2657, then 2700 to 100000 in steps of 100) minus the numerical logarithmic integral Li(x), defined by the principal-value integral from 0 to x. The dashed bounds are conditional on RH (Schoenfeld 1976, Corollary 1). This finite illustration is not a proof. -->
+
 ---
 
 <!-- _class: foundation cross-field -->

@@ -24,6 +24,8 @@ The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic
 
 - Nobushige Kurokawa and Masato Wakayama, [Extremal Values of Double and Triple Trigonometric Functions](https://doi.org/10.2206/kyushujm.58.141), Kyushu Journal of Mathematics 58 (2004), 141–166. Relates extremal values of the triple sine function to $\zeta(3)$. See slide 9.
 
+- Lowell Schoenfeld (1976), *Sharper bounds for the Chebyshev functions θ(x) and ψ(x). II*, Mathematics of Computation 30, pp. 337–360, Corollary 1 (6.18). The conditional bound $|\pi(x)-\operatorname{Li}(x)|<\sqrt{x}\log x/(8\pi)$ for $x\ge2657$ uses the principal-value logarithmic integral from 0 to $x$; see also [Improving bounds on prime counting functions by partial verification of the Riemann hypothesis](https://link.springer.com/article/10.1007/s11139-022-00616-x), equation (1.1). Slide 8 plots sampled sieve counts minus numerical $\operatorname{Li}(x)$ and compares them with the bound, rather than simulated fluctuations.
+
 ## Geometric approaches to arithmetic
 
 - The Stacks Project, [Lemma 26.17.2 (Tag 01JQ)](https://stacks.math.columbia.edu/tag/01JQ). The fibre product of affine schemes over a common affine base corresponds to a tensor product of their coordinate rings. The two affine lines in slide 11 give the example $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$.

@@ -227,9 +227,12 @@ $\rho=\beta+i\gamma,\quad x^\rho=x^\beta e^{i\gamma\log x}$ （$\log x$ 上の�
 
 非自明零点： $\zeta(s)=0\quad\Longrightarrow\quad\operatorname{Re}(s)=\frac12$
 
-![w:1120 臨界帯、臨界線、非自明零点の最初の共役3組](assets/riemann-critical-line-ja.svg)
+![w:1120 臨界線と、素数計数の実際の誤差およびリーマン予想の下での上下限](assets/riemann-hypothesis-ja.svg)
 
-<!-- The displayed dots are the first three numerically known conjugate pairs of non-trivial zeros, not a proof of the hypothesis. The real and imaginary axes use different scales. -->
+RHが成り立つなら： $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\ge2657)$
+
+<!-- The left panel shows only three known conjugate pairs. The right shows the exact prime count at sampled integers (2657, then 2700 to 100000 in steps of 100) minus the numerical logarithmic integral Li(x), defined by the principal-value integral from 0 to x. The dashed bounds are conditional on RH (Schoenfeld 1976, Corollary 1). This finite illustration is not a proof. -->
+
 ---
 
 <!-- _class: foundation cross-field -->

@@ -80,6 +80,10 @@ Technical detail: the explicit formula holds for real $x>1$ away from prime powe
 
 Point to the shaded critical strip $0<\operatorname{Re}(s)<1$ and the highlighted critical line $\operatorname{Re}(s)=1/2$. The dots show the first three numerically known conjugate pairs of non-trivial zeros; the real and imaginary axes have different scales for readability. The hypothesis concerns all non-trivial zeros, not just the six plotted points.
 
+Point to the right panel: the solid curve is $\pi(x)-\operatorname{Li}(x)$, where $\operatorname{Li}(x)$ is the logarithmic integral (principal value from 0 to $x$), the more accurate Gauss approximation. The dashed curves show the explicit conditional bound $\pm\sqrt{x}\log x/(8\pi)$ for $x\ge2657$ (Schoenfeld 1976, Corollary 1). Actual prime counts were computed with a sieve and compared with numerical values of $\operatorname{Li}(x)$ at $2657$ and every 100 integers from 2700 to 100000. The shaded area represents the permitted error if RH holds, not a statistical confidence interval.
+
+Speaking cue: Gauss estimated the count; Riemann connected fluctuations to zeros; RH guarantees how large the error can be. On the critical line, the scale of each zero term is $x^{1/2}$ (slide 7); controlling the full sum gives the prime-counting error bound, including the logarithmic factor. Finite numerical checks do not prove RH. RH does not tell us the location of every individual prime.
+
 Trivial zeros occur at the negative even integers (outside the figure). Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
 
 ## 9. Number theory across mathematical disciplines (2 min)
