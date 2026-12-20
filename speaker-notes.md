@@ -110,19 +110,20 @@ Personalization prompts (complete with the presenter before the lesson):
 
 Do not invent an institution, thesis, supervisor or research result.
 
-## 11. Prime numbers as geometric points (2 min)
+## 11. From arithmetic to geometry (2 min)
 
 Speaking cues:
 
-- Algebraic geometry treats a commutative ring as the ring of functions on a space called its spectrum. Its points are prime ideals.
-- In $\operatorname{Spec}\mathbb Z$, each prime $p$ gives a closed point $(p)$ with residue field $\mathbb F_p=\mathbb Z/p\mathbb Z$. The ideal $(0)$ is the generic point, not a closed point.
-- Return to Euler's product on slide 5: for a scheme $X$ of finite type over $\operatorname{Spec}\mathbb Z$, multiply over closed points instead of prime numbers, using the size of each residue field $k(x)$. When $X=\operatorname{Spec}\mathbb Z$, this is exactly the Riemann zeta function. The Euler product converges absolutely for $\operatorname{Re}(s)>\dim X$.
-- Weil proved the analogue of the Riemann hypothesis for smooth projective geometrically connected curves over a finite field. The geometric tools used there inspire attempts to understand the integer case. The analogy alone does not prove the classical hypothesis.
-- Absolute mathematics explores a related research direction through the field with one element. Keep the established scheme-theoretic correspondence separate from conjectural extensions.
+- Motivation: use geometric ideas to understand arithmetic. What if prime numbers could be treated as points in a space?
+- Left: in classical algebraic geometry, the spectrum of the integers has a closed point $(p)$ for each prime $p$. The drawing is schematic and omits the generic point $(0)$; it does not depict the actual topology.
+- Right: two independent polynomial variables give a simple example of a tensor product. The coordinate rings of two affine lines over $\mathbb R$ combine to give the coordinate ring of the affine plane. In algebraic geometry, a tensor product of coordinate rings over the common base corresponds to a product of affine spaces. This example is classical algebra, not the new OpenAI construction.
+- Kurokawa: absolute mathematics explores $\mathbb F_1$, the hypothetical or formal "field with one element," as a deeper foundation for arithmetic geometry and zeta functions.
+- OpenAI: its December 11 preprint studies tensors whose indices are placed at plane points. Sharing an index is assigned a geometric cost related to the convex hull of the points, and the costs add under tensor products. This connects geometric bounds with arithmetic approximation at different places of a number field.
+- These are distinct research directions sharing a broad motivation. Do not claim that OpenAI's construction follows from Kurokawa's theory or from the displayed polynomial-ring identity. The exact mathematical claims and review status of the recent preprints require separate verification.
 
-Ask: "What if prime numbers were points in a geometric space rather than just numbers?"
+Optional follow-up: Weil's theorem on the Riemann hypothesis for curves over finite fields illustrates why mathematicians look for geometric approaches to arithmetic. See references.md.
 
-See references.md for the spectrum, geometric zeta functions, and Weil's theorem.
+Ask: "Can geometry reveal the structure of numbers?"
 
 ## 12. AI enters mathematical research (3 min)
 
