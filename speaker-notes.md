@@ -19,7 +19,7 @@ Speaking cues:
 
 At this stage focus only on algebra and number theory. Introduce the other mathematical perspectives after stating the Riemann hypothesis. Prime factorization concerns multiplication; prime numbers do not explain all questions about addition and subtraction.
 
-## 3. Prime numbers are the building blocks (3 min)
+## 3. Prime numbers are the building blocks (2 min)
 
 "Prime numbers are like building blocks. For example, sixty can be written as two squared times three times five. No other set of primes gives the same factorization, apart from changing the order. The definition of a prime is simple, but the gaps between primes vary in a complicated way."
 
@@ -62,7 +62,7 @@ Technical detail: the explicit formula holds for real $x>1$ away from prime powe
 
 Trivial zeros occur at the negative even integers. Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
 
-## 9. Number theory across mathematical disciplines (3 min)
+## 9. Number theory across mathematical disciplines (2 min)
 
 Speaking cues:
 
@@ -72,7 +72,7 @@ Speaking cues:
 - Euler product: links the sum over positive integers to the product over primes (see slide 5 and references.md).
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
 - Kurokawa: multiple sine functions generalize the classical sine function; particular values relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
-- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 11 and references.md.
+- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 12 and references.md.
 - Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. Reveal the personal connection on the next slide.
 - Mochizuki: IUT (inter-universal Teichmüller theory), a geometric approach to the ABC conjecture and the relationship between addition and prime factorization. The proposed proof remains disputed. Do not present IUT as a proof of the Riemann hypothesis (see references.md).
 
@@ -100,7 +100,21 @@ Personalization prompts (complete with the presenter before the lesson):
 
 Do not invent an institution, thesis, supervisor or research result.
 
-## 11. AI enters mathematical research (2 min)
+## 11. Prime numbers as geometric points (2 min)
+
+Speaking cues:
+
+- Algebraic geometry treats a commutative ring as the ring of functions on a space called its spectrum. Its points are prime ideals.
+- In $\operatorname{Spec}\mathbb Z$, each prime $p$ gives a closed point $(p)$ with residue field $\mathbb F_p=\mathbb Z/p\mathbb Z$. The ideal $(0)$ is the generic point, not a closed point.
+- Return to Euler's product on slide 5: for a scheme $X$ of finite type over $\operatorname{Spec}\mathbb Z$, multiply over closed points instead of prime numbers, using the size of each residue field $k(x)$. When $X=\operatorname{Spec}\mathbb Z$, this is exactly the Riemann zeta function. The Euler product converges absolutely for $\operatorname{Re}(s)>\dim X$.
+- Weil proved the analogue of the Riemann hypothesis for smooth projective geometrically connected curves over a finite field. The geometric tools used there inspire attempts to understand the integer case. The analogy alone does not prove the classical hypothesis.
+- Absolute mathematics explores a related research direction through the field with one element. Keep the established scheme-theoretic correspondence separate from conjectural extensions.
+
+Ask: "What if prime numbers were points in a geometric space rather than just numbers?"
+
+See references.md for the spectrum, geometric zeta functions, and Weil's theorem.
+
+## 12. AI enters mathematical research (2 min)
 
 "The recent news brings a completely new perspective to this history. Levent Alpöge announced an AI-assisted proof of the Riemann hypothesis in November 2026, working with Claude. The author also reported formalizing the argument. The Clay Mathematics Institute has recognized the announcement and is monitoring the review."
 
@@ -108,13 +122,13 @@ Do not invent an institution, thesis, supervisor or research result.
 
 The OpenAI preprint series identifies arithmetic tensor geometry as a research direction. Before the final version, check the exact theorem, hypotheses, how the geometric techniques enter the proof, and whether a formal proof covers the whole claim. Do not infer that this approach uses absolute mathematics merely because both connect arithmetic with geometry. Do not attribute Alpöge's announcement to OpenAI.
 
-## 12. Another mystery: the values of zeta (1 min)
+## 13. Another mystery: the values of zeta (1 min)
 
 "We can compute zeta of three to many decimal places, but that does not tell us whether it is a rational number. Apéry proved that it is irrational. A transcendental number is one that cannot satisfy any nonzero polynomial equation with rational coefficients. For example, pi is transcendental."
 
 The even positive zeta values are rational multiples of positive powers of pi. Keep any claimed new odd-zeta result separate from established background until verified.
 
-## 13. Lean: checking a mathematical proof (2 min)
+## 14. Lean: checking a mathematical proof (2 min)
 
 "AI can generate plausible but incorrect arguments. A proof assistant like Lean lets us write precise mathematical statements and check proofs by computer. This example says that adding two natural numbers gives the same result in either order. Lean uses an existing theorem to check it."
 
@@ -122,7 +136,7 @@ The even positive zeta values are rational multiples of positive powers of pi. K
 
 For any recent research project, distinguish a formalized theorem, its dependencies, the scope of verification, and human review.
 
-## 14. Discussion (10 min) and English feedback (5 min)
+## 15. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to ask questions first. If there is time, discuss these:
 
