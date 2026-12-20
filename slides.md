@@ -57,6 +57,21 @@ style: |
   section.prime-geometry table { display: table; width: 100%; table-layout: fixed; font-size: 28px; border-collapse: separate; border-spacing: 8px 0; }
   section.prime-geometry th { background: #183b50; color: #fbfaf6; border: 0; padding: 8px; }
   section.prime-geometry td { background: #e8efed; border: 0; padding: 5px 8px; }
+  section.prime-distribution h1 { margin-bottom: 24px; }
+  section.prime-distribution h2 { margin: 16px 0 12px; }
+  section.prime-distribution table { display: table; width: 100%; table-layout: fixed; border-collapse: collapse; margin: 12px 0; }
+  section.prime-distribution th, section.prime-distribution td { background: transparent; border: 0; text-align: center; padding: 0; font-size: 23px; color: #7c8a91; font-weight: normal; }
+  section.prime-distribution td { font-size: 30px; line-height: 1.25; }
+  section.prime-distribution table :is(th, td):nth-child(2),
+  section.prime-distribution table :is(th, td):nth-child(3),
+  section.prime-distribution table :is(th, td):nth-child(5),
+  section.prime-distribution table :is(th, td):nth-child(7),
+  section.prime-distribution table :is(th, td):nth-child(11),
+  section.prime-distribution table :is(th, td):nth-child(13),
+  section.prime-distribution table :is(th, td):nth-child(17),
+  section.prime-distribution table :is(th, td):nth-child(19),
+  section.prime-distribution table :is(th, td):nth-child(23),
+  section.prime-distribution table :is(th, td):nth-child(29) { color: #236e71; font-weight: bold; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -89,18 +104,23 @@ Yoshihide Shirai
 
 ---
 
+<!-- _class: prime-distribution -->
+
 # Prime numbers
 
-$$
-2,\ 3,\ 5,\ 7,\ 11,\ 13,\ 17,\ 19,\ 23,\ 29,\ldots
-$$
+## Unique prime factorization
 
-$$
+$
 60=2^2\times3\times5
-$$
+$
 
-- Unique prime factorization
-- Distribution of prime numbers
+## Simple definition, complex distribution
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| · | ● | ● | · | ● | · | ● | · | · | · | ● | · | ● | · | · | · | ● | · | ● | · | · | · | ● | · | · | · | · | · | ● | · |
+
+<!-- Integers 1–30, with primes highlighted. Equal cell widths represent equal integer steps. -->
 
 ---
 
