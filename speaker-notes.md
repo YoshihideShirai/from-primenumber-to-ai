@@ -54,8 +54,9 @@ The analogy is conceptual. A more technical follow-up can explain the theta func
 Speaking cues:
 
 - Weighted prime count: each prime power contributes the logarithm of its underlying prime.
-- Left plot: the staircase is the actual weighted prime count and the dashed line is the main trend $x$.
-- Right plot: subtract $x$ to make the irregular fluctuations visible. The dashed curve uses the first 20 conjugate pairs of non-trivial zeros and the two remaining correction terms. Adding more zero terms refines the reconstruction away from jumps; a finite sum is not exact.
+- Left: $A(x)$ is the smooth trend, containing all the terms that are independent of the non-trivial zeros.
+- Middle: $B(x)$ is the oscillatory contribution of the non-trivial zeros. The graph shows the approximation $B_{20}(x)$ calculated from the first 20 conjugate pairs. Its vertical scale is different from the other two plots to make the fluctuations visible.
+- Right: adding the first two curves gives the dashed reconstruction $A(x)+B_{20}(x)$. The solid staircase is the exact weighted prime count. A finite sum is not exact; adding more zero terms refines the reconstruction away from jumps.
 - No randomness or simulated primes: the staircase is calculated from actual prime powers and the curve from numerically computed zeta zeros.
 - Ask: "Does this remind you of reconstructing a signal from frequencies?"
 - For a zero $\rho=\beta+i\gamma$, the real part controls the scale $x^\beta$, and the imaginary part gives an oscillation in $\log x$. This is a connection to the idea of frequencies in Fourier analysis.
