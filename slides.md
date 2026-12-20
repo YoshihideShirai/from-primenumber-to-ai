@@ -53,6 +53,10 @@ style: |
   section.foundation.research-focus tbody tr:first-child td:last-child,
   section.foundation.research-focus tbody tr:nth-child(3) td:nth-child(2),
   section.foundation.research-focus tbody tr:nth-child(4) td:nth-child(2) { background: #fff0cb; box-shadow: inset 0 0 0 3px #b55a24; font-weight: bold; }
+  section.prime-geometry h1 { margin-bottom: 24px; }
+  section.prime-geometry table { display: table; width: 100%; table-layout: fixed; font-size: 28px; border-collapse: separate; border-spacing: 8px 0; }
+  section.prime-geometry th { background: #183b50; color: #fbfaf6; border: 0; padding: 8px; }
+  section.prime-geometry td { background: #e8efed; border: 0; padding: 5px 8px; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -227,6 +231,31 @@ $$
 
 
 <!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
+
+---
+
+<!-- _class: prime-geometry -->
+
+# Prime numbers as geometric points
+
+| Arithmetic | Geometry |
+|:---:|:---:|
+| $\mathbb Z$ | $\operatorname{Spec}\mathbb Z$ |
+| Prime $p$ | Closed point $(p)$ |
+| $2,3,5,7,\ldots$ | $(2),(3),(5),(7),\ldots$ |
+| $\mathbb Z/p\mathbb Z$ | Residue field $\mathbb F_p$ |
+
+## Zeta functions ($\operatorname{Re}(s)>\dim X$)
+
+$
+\zeta_X(s)=\prod_{x\ \mathrm{closed}}\frac{1}{1-|k(x)|^{-s}}
+\quad\Longrightarrow\quad
+\zeta_{\operatorname{Spec}\mathbb Z}(s)=\zeta(s)
+$
+
+- Weil: Riemann hypothesis for curves over finite fields
+
+<!-- X is a scheme of finite type over Spec Z. The Euler product converges for Re(s) > dim X. For Spec Z the closed points are (p), and the generic point (0) is not included in the product. The theorem for curves over finite fields does not itself prove the classical Riemann hypothesis. -->
 
 ---
 
