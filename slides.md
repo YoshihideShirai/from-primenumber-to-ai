@@ -114,6 +114,30 @@ $$
 
 ---
 
+# Prime distribution and zeta zeros
+
+Weighted prime count ($x>1$, not a prime power)
+
+$
+\psi(x)=\sum_{p^k\le x}\log p
+$
+
+## Explicit formula
+
+$
+\psi(x)=\underbrace{x}_{\text{main term}}
+-\underbrace{\sum_{\rho}\frac{x^\rho}{\rho}}_{\text{non-trivial zeros}}
+-\log(2\pi)-\frac12\log(1-x^{-2})
+$
+
+$
+\rho=\beta+i\gamma,\qquad x^\rho=x^\beta e^{i\gamma\log x}
+$
+
+<!-- Formula for x > 1 away from prime powers; the zero sum is taken symmetrically in increasing absolute imaginary part, with multiplicity. -->
+
+---
+
 # The Riemann hypothesis
 
 Non-trivial zeros
