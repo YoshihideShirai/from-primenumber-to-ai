@@ -190,7 +190,7 @@ $$
 | Rings and fields | Euler product | Kurokawa: Absolute mathematics |
 | Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
 | | Riemann: complex analysis | Mochizuki: IUT theory |
-| | Kurokawa: multiple trigonometric functions | |
+| | Kurokawa: Multiple sine functions | |
 | | Claude/Alpöge: RH proof claim | |
 | ↑ | ↑ | ↑ |
 
@@ -213,7 +213,7 @@ $$
 | Rings and fields | Euler product | Kurokawa: Absolute mathematics |
 | Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
 | | Riemann: complex analysis | Mochizuki: IUT theory |
-| | Kurokawa: multiple trigonometric functions | |
+| | Kurokawa: Multiple sine functions | |
 | | Claude/Alpöge: RH proof claim | |
 | ↑ | ↑ | ↑ |
 
