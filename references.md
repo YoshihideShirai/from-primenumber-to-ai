@@ -8,7 +8,7 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 2. **Clay Mathematics Institute**, [Riemann Hypothesis](https://www.claymath.org/millennium/Riemann-Hypothesis/). Prime distribution, statement of the hypothesis and links to Riemann's 1859 manuscript and Bombieri's official problem description. See slides 4, 6–9.
 3. Bernhard Riemann (1859), *Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse*. Original paper, available through the Clay reference above.
 4. Tom M. Apostol (1976), *Introduction to Analytic Number Theory*, Springer. Suggested background reading for prime factorization and prime counting.
-5. NIST DLMF, [§25.6 Integer Arguments](https://dlmf.nist.gov/25.6). Standard formulas for positive even zeta values. Roger Apéry (1979), *Irrationalité de ζ(2) et ζ(3)*, Astérisque 61, pp. 11–13. See slide 12.
+5. NIST DLMF, [§25.6 Integer Arguments](https://dlmf.nist.gov/25.6). Standard formulas for positive even zeta values. Roger Apéry (1979), *Irrationalité de ζ(2) et ζ(3)*, Astérisque 61, pp. 11–13. See slide 13.
 
 6. Andreas Strömbergsson, [Analytic Number Theory lecture notes, §13, Theorem 13.1 and Remark 13.1](https://www2.math.uu.se/~ast10761/analtalt08/www_notes.pdf#page=200). Von Mangoldt's explicit formula, the midpoint convention at prime powers and symmetric summation over zeros. See slide 7.
 
@@ -17,6 +17,9 @@ The prime count examples on slide 4 are exact counts for primes not exceeding 10
 - Nobushige Kurokawa and Masato Wakayama, [Extremal Values of Double and Triple Trigonometric Functions](https://doi.org/10.2206/kyushujm.58.141), Kyushu Journal of Mathematics 58 (2004), 141–166. Relates extremal values of the triple sine function to $\zeta(3)$. See slide 9.
 
 ## Geometric approaches to arithmetic
+
+- Jacob Lurie, [Lecture 1: Overview](https://people.math.harvard.edu/~lurie/205notes/Lecture1-Overview.pdf) (2018), example 1. Explains geometric zeta functions, the analogy with number fields, and Weil's geometric proof for curves over finite fields. See slide 11.
+- [Zeta-function in algebraic geometry](https://encyclopediaofmath.org/wiki/Riemann_zeta_function), Encyclopedia of Mathematics. The Euler product over closed points specializes to the classical Riemann zeta function for the spectrum of the integers. See slide 11.
 
 - Shinichi Mochizuki, [Inter-universal Teichmüller Theory IV](https://www.kurims.kyoto-u.ac.jp/~motizuki/Inter-universal%20Teichmuller%20Theory%20IV.pdf), §2. The proposed proof of the ABC conjecture. For the objection to the proof, see Peter Scholze and Jakob Stix, [Why abc is still a conjecture](https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf). See slide 9.
 
