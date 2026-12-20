@@ -9,13 +9,13 @@ style: |
     background: #fbfaf6;
     color: #202e3a;
     padding: 66px 80px;
-    font-size: 31px;
+    font-size: 36px;
     line-height: 1.4;
   }
   h1 {
     color: #183b50;
     font-size: 47px;
-    margin-bottom: 32px;
+    margin-bottom: 42px;
   }
   h2 { color: #236e71; font-size: 34px; }
   strong { color: #236e71; }
@@ -41,8 +41,6 @@ style: |
 
 ## Humanity's quest to understand numbers
 
-A conversation about mathematics, my university studies and AI
-
 Yoshihide Shirai
 
 ---
@@ -50,170 +48,156 @@ Yoshihide Shirai
 # Why are integers so difficult?
 
 $$
-1,\ 2,\ 3,\ 4,\ 5,\ \ldots
+\ldots,-2,-1,0,1,2,\ldots
 $$
 
-We learn addition and subtraction as children.
-
-Multiplication introduces a deeper question: how are integers built?
-
-> Simple objects can have surprisingly complex properties.
+- Addition and subtraction
+- Multiplication and division
+- Simplicity vs. complexity
 
 ---
 
-# Prime numbers are the building blocks
-
-A prime is an integer greater than 1 with exactly two positive divisors.
+# Prime numbers
 
 $$
-60=2^2\times3\times5,\qquad 77=7\times11
+2,\ 3,\ 5,\ 7,\ 11,\ 13,\ 17,\ 19,\ 23,\ 29,\ldots
 $$
 
-Every integer greater than 1 factors uniquely into primes, apart from order.
+$$
+60=2^2\times3\times5
+$$
 
-**2, 3, 5, 7, 11, 13, 17, 19, 23, 29, ...**
-
-How can we predict where primes appear?
+- Unique prime factorization
+- Distribution of prime numbers
 
 ---
 
-# Gauss: from individual primes to patterns
+# Gauss: prime distribution
 
-Instead of predicting the next prime, count the primes up to a number $x$.
+$$
+\pi(100)=25,\qquad \pi(1000)=168
+$$
 
-| $x$ | Number of primes $\pi(x)$ | $x/\log x$ |
-|---:|---:|---:|
-| 100 | 25 | 21.7 |
-| 1,000 | 168 | 144.8 |
-| 10,000 | 1,229 | 1,085.7 |
+## Prime number theorem
 
-Gauss investigated approximations to this count. The prime number theorem later established that
-
-$$\pi(x)\sim \frac{x}{\log x}.$$
+$$
+\pi(x)\sim\frac{x}{\log x}
+$$
 
 ---
 
-# Euler: a bridge from integers to analysis
+# Euler: the bridge to analysis
+
+## Euler product
 
 $$
 \zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}
 =\prod_{p\ \mathrm{prime}}\frac{1}{1-p^{-s}}
 $$
 
-Both expressions hold when $\operatorname{Re}(s)>1$.
-
-| Infinite sum | Infinite product |
-|:---|:---|
-| All positive integers | All prime numbers |
-
-A single function connects two different views of numbers.
+$$
+\operatorname{Re}(s)>1
+$$
 
 ---
 
-# Riemann: a new way of looking at primes
+# Riemann (1859)
 
-In 1859, Riemann studied the zeta function with a complex variable.
+$$
+s=\sigma+it
+$$
 
-$$s=\sigma+it$$
-
-- Extend the function beyond the region where its original sum converges.
-- Study its zeros to learn about the distribution of primes.
-
-Think of Fourier analysis: changing the representation can reveal a hidden structure in the original problem.
+- Complex analysis
+- Analytic continuation
+- Fourier analysis
+- Zeros of the zeta function
 
 ---
 
 # The Riemann hypothesis
 
-Every non-trivial zero of the zeta function should satisfy
+Non-trivial zeros
 
 $$
-\zeta(s)=0\quad\Longrightarrow\quad\operatorname{Re}(s)=\tfrac12
+\zeta(s)=0
+\quad\Longrightarrow\quad
+\operatorname{Re}(s)=\frac12
 $$
 
-Here the implication refers only to non-trivial zeros.
-
-Why does it matter? It would give strong control over the error in our estimates of prime counts.
-
----
-
-# More than a century of research
-
-| Approach | Main idea |
-|:---|:---|
-| Complex and Fourier analysis | Study functions and their transforms |
-| Algebraic geometry | Study analogous problems over finite fields |
-| Spectral theory | Seek an operator related to the zeros |
-| Random matrix theory | Model statistical patterns of the zeros |
-
-A difficult problem can drive progress across several branches of mathematics.
+- Critical line
+- Prime-counting error
 
 ---
 
-# My connection to this story
+# The history of research
 
-I majored in mathematics at university.
-
-My studies involved mathematical approaches related to the Riemann hypothesis.
-
-**Why these recent developments matter to me**
-
-A problem from my student days is now part of a new conversation about AI.
-
-<!-- TODO: Add the actual research question, mathematical framework and one personal example after the presenter confirms them. -->
+- Complex and Fourier analysis
+- Algebraic geometry
+- Spectral theory
+- Random matrix theory
 
 ---
 
-# AI enters mathematical research
+# My university studies
 
-**Riemann hypothesis**  
-In November 2026, Levent Alpöge announced a proof developed with Claude and reported a formalization. Mathematical review continues.
+- Mathematics
+- Riemann hypothesis
+- Personal research experience
 
-**OpenAI's number theory research**  
-A December 2026 preprint concerns Schanuel's conjecture. Its exact claims, methods and verification scope need closer review.
-
-These are separate research developments.
+<!-- TODO: Add the actual research topic and approach after the presenter confirms them. -->
 
 ---
 
-# Another mystery: the values of zeta
+# AI and mathematical research
+
+## Riemann hypothesis (November 2026)
+
+- Levent Alpöge and Claude
+- Proof announcement, review ongoing
+
+## OpenAI (December 2026)
+
+- Schanuel's conjecture preprint
+- Claims and proof method: to be reviewed
+
+<!-- TODO: Add verified details of the OpenAI approach. -->
+
+---
+
+# Zeta values
 
 $$
-\zeta(2)=\frac{\pi^2}{6},\qquad
-\zeta(3)=1.2020569\ldots
+\zeta(2)=\frac{\pi^2}{6}\quad\text{(transcendental)}
 $$
 
-- $\zeta(2)$ is transcendental.
-- $\zeta(3)$ is irrational (Apéry's theorem).
-- The nature of other odd zeta values motivates further research.
+$$
+\zeta(3)=1.2020569\ldots\quad\text{(irrational)}
+$$
 
-What is the difference between calculating a number and proving what kind of number it is?
+- Irrationality vs. transcendence
+- Other odd zeta values
 
-<!-- TODO: Add the exact recent OpenAI theorem and its implications only after reviewing the primary paper. -->
+<!-- TODO: Add exact recent results after reviewing the primary paper. -->
 
 ---
 
-# Lean: checking a mathematical proof
+# Lean: formal verification
 
-1. State a theorem precisely.
-2. Express its proof in a formal language.
-3. Let Lean check the proof against the rules of logic.
-
-A small example:
+- Theorem statement
+- Formal proof
+- Proof checking
 
 ~~~lean
 example (a b : Nat) : a + b = b + a :=
   Nat.add_comm a b
 ~~~
 
-Formal verification helps check correctness. Understanding the meaning of a proof remains a separate task.
-
 ---
 
 # Discussion
 
-- Can AI discover genuinely new mathematical ideas?
-- Can we trust a proof that a computer checks but humans find hard to understand?
-- How might AI change the way we study mathematics?
+- AI and mathematical creativity
+- Trust and understanding
+- The future of mathematics
 
-**English feedback:** clarity, vocabulary, pronunciation and ways to answer questions more naturally.
+## English feedback
