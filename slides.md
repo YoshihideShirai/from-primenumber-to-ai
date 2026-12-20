@@ -180,7 +180,7 @@ $$
 |:---:|:---:|:---:|
 | Rings and fields | Gauss: prime counting | Absolute mathematics (my research) |
 | Algebraic number theory | Riemann: complex analysis | Arithmetic tensor geometry (OpenAI preprint) |
-| | Kurokawa: multiple trigonometric functions | |
+| | Kurokawa: multiple trigonometric functions | Mochizuki: IUT theory |
 | ↑ | ↑ | ↑ |
 
 **Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
