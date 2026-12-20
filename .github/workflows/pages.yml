@@ -27,9 +27,10 @@ jobs:
           mkdir -p dist
           npx --yes @marp-team/marp-cli@4.5.1 slides.md --output dist/index.html
           mkdir -p dist/assets
-          cp assets/gauss-prime-count.svg dist/assets/
+          cp assets/*.svg dist/assets/
           test -s dist/index.html
           test -s dist/assets/gauss-prime-count.svg
+          test -s dist/assets/zeta-zero-oscillations.svg
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
