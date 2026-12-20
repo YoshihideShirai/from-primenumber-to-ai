@@ -57,21 +57,12 @@ style: |
   section.prime-geometry table { display: table; width: 100%; table-layout: fixed; font-size: 28px; border-collapse: separate; border-spacing: 8px 0; }
   section.prime-geometry th { background: #183b50; color: #fbfaf6; border: 0; padding: 8px; }
   section.prime-geometry td { background: #e8efed; border: 0; padding: 5px 8px; }
-  section.prime-distribution h1 { margin-bottom: 24px; }
-  section.prime-distribution h2 { margin: 16px 0 12px; }
-  section.prime-distribution table { display: table; width: 100%; table-layout: fixed; border-collapse: collapse; margin: 12px 0; }
-  section.prime-distribution th, section.prime-distribution td { background: transparent; border: 0; text-align: center; padding: 0; font-size: 23px; color: #7c8a91; font-weight: normal; }
-  section.prime-distribution td { font-size: 30px; line-height: 1.25; }
-  section.prime-distribution table :is(th, td):nth-child(2),
-  section.prime-distribution table :is(th, td):nth-child(3),
-  section.prime-distribution table :is(th, td):nth-child(5),
-  section.prime-distribution table :is(th, td):nth-child(7),
-  section.prime-distribution table :is(th, td):nth-child(11),
-  section.prime-distribution table :is(th, td):nth-child(13),
-  section.prime-distribution table :is(th, td):nth-child(17),
-  section.prime-distribution table :is(th, td):nth-child(19),
-  section.prime-distribution table :is(th, td):nth-child(23),
-  section.prime-distribution table :is(th, td):nth-child(29) { color: #236e71; font-weight: bold; }
+  section.prime-distribution h1 { margin-bottom: 20px; }
+  section.prime-distribution h2 { margin: 18px 0 12px; }
+  section.prime-distribution table { display: table; width: 100%; table-layout: fixed; border-collapse: collapse; margin: 10px 0 0; }
+  section.prime-distribution table tr { background: transparent; }
+  section.prime-distribution th, section.prime-distribution td { background: transparent; border: 0; text-align: center; vertical-align: middle; padding: 9px 0; font-size: 25px; color: #7c8a91; font-weight: normal; }
+  section.prime-distribution table strong { display: inline-flex; align-items: center; justify-content: center; width: 43px; height: 43px; border-radius: 50%; background: #236e71; color: #fbfaf6; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -110,19 +101,16 @@ Yoshihide Shirai
 
 An integer greater than 1 with exactly two positive divisors.
 
-## Unique prime factorization
-
-$
-60=2^2\times3\times5
-$
-
 ## Simple definition, complex distribution
 
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| · | ● | ● | · | ● | · | ● | · | · | · | ● | · | ● | · | · | · | ● | · | ● | · | · | · | ● | · | · | · | · | · | ● | · |
+| 1 | **2** | **3** | 4 | **5** | 6 | **7** | 8 | 9 | 10 | **11** | 12 | **13** | 14 | 15 | 16 | **17** | 18 | **19** | 20 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 21 | 22 | **23** | 24 | 25 | 26 | 27 | 28 | **29** | 30 | **31** | 32 | 33 | 34 | 35 | 36 | **37** | 38 | 39 | 40 |
+| **41** | 42 | **43** | 44 | 45 | 46 | **47** | 48 | 49 | 50 | 51 | 52 | **53** | 54 | 55 | 56 | 57 | 58 | **59** | 60 |
+| **61** | 62 | 63 | 64 | 65 | 66 | **67** | 68 | 69 | 70 | **71** | 72 | **73** | 74 | 75 | 76 | 77 | 78 | **79** | 80 |
+| 81 | 82 | **83** | 84 | 85 | 86 | 87 | 88 | **89** | 90 | 91 | 92 | 93 | 94 | 95 | 96 | **97** | 98 | 99 | 100 |
 
-<!-- Integers 1–30, with primes highlighted. Equal cell widths represent equal integer steps. -->
+<!-- Integers 1–100 in consecutive rows of 20. Prime numbers are highlighted. -->
 
 ---
 
