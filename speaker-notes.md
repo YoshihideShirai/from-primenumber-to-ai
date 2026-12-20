@@ -23,7 +23,7 @@ At this stage focus only on algebra and number theory. Introduce the other mathe
 
 "Prime numbers are like building blocks. For example, sixty can be written as two squared times three times five. No other set of primes gives the same factorization, apart from changing the order. The definition of a prime is simple, but the gaps between primes vary in a complicated way."
 
-Ask: "Can you see a simple pattern in the list of primes?"
+Point to the equally spaced integers from 1 to 30 and the highlighted primes. Compare gaps such as 2 to 3, 3 to 5, and 23 to 29. Ask: "Can you see a simple pattern in the gaps between prime numbers?"
 
 ## 4. Gauss: from individual primes to patterns (2 min)
 
