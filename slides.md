@@ -70,6 +70,13 @@ style: |
   section.zeta-zeros p { margin: 7px 0; font-size: 28px; }
   section.riemann-hypothesis h1 { margin-bottom: 10px; }
   section.riemann-hypothesis p { margin: 10px 0; }
+  section.geometry-motivation { padding-top: 42px; padding-bottom: 42px; }
+  section.geometry-motivation h1 { margin-bottom: 16px; }
+  section.geometry-motivation h2 { margin: 10px 0 8px; font-size: 30px; color: #236e71; }
+  section.geometry-motivation table { display: table; width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 12px 0; margin: 0; font-size: 25px; text-align: center; }
+  section.geometry-motivation th { background: #183b50; color: #fbfaf6; padding: 9px 5px; border: 0; font-size: 24px; }
+  section.geometry-motivation td { background: #e8efed; border: 0; padding: 8px 5px; }
+  section.geometry-motivation p { text-align: center; margin: 10px 0 0; font-size: 30px; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -242,29 +249,25 @@ Non-trivial zeros: $\zeta(s)=0\quad\Longrightarrow\quad\operatorname{Re}(s)=\fra
 
 ---
 
-<!-- _class: prime-geometry -->
+<!-- _class: geometry-motivation -->
 
-# Prime numbers as geometric points
+# From arithmetic to geometry
 
-| Arithmetic | Geometry |
+| Prime numbers as points | Tensor products |
 |:---:|:---:|
-| $\mathbb Z$ | $\operatorname{Spec}\mathbb Z$ |
-| Prime $p$ | Closed point $(p)$ |
-| $2,3,5,7,\ldots$ | $(2),(3),(5),(7),\ldots$ |
-| $\mathbb Z/p\mathbb Z$ | Residue field $\mathbb F_p$ |
+| $p\leftrightarrow (p)\in\operatorname{Spec}\mathbb Z$ | $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$ |
 
-## Zeta functions ($\operatorname{Re}(s)>\dim X$)
+![w:1120 Prime numbers represented as closed points and the product of two lines forming a plane](assets/arithmetic-to-geometry.svg)
 
-$
-\zeta_X(s)=\prod_{x\ \mathrm{closed}}\frac{1}{1-|k(x)|^{-s}}
-\quad\Longrightarrow\quad
-\zeta_{\operatorname{Spec}\mathbb Z}(s)=\zeta(s)
-$
+## Extending the geometric viewpoint
 
-- Weil: Riemann hypothesis for curves over finite fields
+| Kurokawa: Absolute mathematics | OpenAI: Arithmetic tensor geometry (preprint) |
+|:---:|:---:|
+| Field with one element ($\mathbb F_1$) | Geometric cost of shared tensor indices |
 
-<!-- X is a scheme of finite type over Spec Z. The Euler product converges for Re(s) > dim X. For Spec Z the closed points are (p), and the generic point (0) is not included in the product. The theorem for curves over finite fields does not itself prove the classical Riemann hypothesis. -->
+**Can geometry reveal the structure of numbers?**
 
+<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
 ---
 
 # AI and mathematical research
