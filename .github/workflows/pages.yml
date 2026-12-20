@@ -31,6 +31,24 @@ jobs:
           test -s dist/index.html
           test -s dist/assets/gauss-prime-count.svg
           test -s dist/assets/zeta-zero-oscillations.svg
+          # Fingerprint SVG URLs so browsers/CDNs never reuse an older chart.
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const crypto = require('node:crypto');
+          const assets = 'dist/assets';
+          const index = 'dist/index.html';
+          let html = fs.readFileSync(index, 'utf8');
+          for (const name of fs.readdirSync(assets)) {
+            if (!name.endsWith('.svg')) continue;
+            const data = fs.readFileSync(path.join(assets, name));
+            const hash = crypto.createHash('sha256').update(data).digest('hex').slice(0, 16);
+            const versioned = name.slice(0, -4) + '-' + hash + '.svg';
+            fs.writeFileSync(path.join(assets, versioned), data);
+            html = html.replaceAll('assets/' + name, 'assets/' + versioned);
+          }
+          fs.writeFileSync(index, html);
+          NODE
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
