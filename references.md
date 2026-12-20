@@ -14,6 +14,8 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 
 The prime count examples on slide 4 are exact counts for primes not exceeding 100 and 1,000. The prime number theorem describes relative accuracy.
 
+- Nobushige Kurokawa and Masato Wakayama, [Extremal Values of Double and Triple Trigonometric Functions](https://doi.org/10.2206/kyushujm.58.141), Kyushu Journal of Mathematics 58 (2004), 141–166. Relates extremal values of the triple sine function to $\zeta(3)$. See slide 9.
+
 ## Geometric approaches to arithmetic
 
 - Nobushige Kurokawa, Hiroyuki Ochiai and Masato Wakayama, [Absolute Derivations and Zeta Functions](https://ems.press/content/book-chapter-files/27329), Documenta Mathematica, Extra Volume Kato (2003), pp. 565–584. Background on absolute mathematics, the field with one element, arithmetic rings and zeta functions.
