@@ -33,7 +33,7 @@ Ask: "Can you see a simple pattern in the gaps between prime numbers?"
 
 "Rather than trying to predict individual primes, Gauss considered how many primes there are below a given limit. This is a powerful change of perspective. The approximation becomes better in relative terms as x grows. It does not mean the absolute difference becomes smaller."
 
-The slide gives two exact prime counts and the asymptotic formula. Gauss investigated approximations including the logarithmic integral. Hadamard and de la Vallée Poussin proved the prime number theorem in 1896.
+The solid staircase gives the exact number of primes less than or equal to x. The dashed curve shows x / log x (natural logarithm), plotted for x from 2 to 100. At x = 100, the exact count is 25 and the approximation is about 21.7. Ask: "How can such a smooth curve describe an irregular distribution?" The plot illustrates the approximation, while the formula describes its asymptotic behavior. Gauss investigated approximations including the logarithmic integral. Hadamard and de la Vallée Poussin proved the prime number theorem in 1896.
 
 ## 5. Euler: a bridge from integers to analysis (2 min)
 
