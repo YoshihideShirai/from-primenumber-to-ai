@@ -4,6 +4,14 @@ Humanity's quest to understand numbers, from elementary arithmetic to AI-assiste
 
 This is an **initial working draft** for a 40-minute one-to-one English lesson. The presenter studied mathematics at university. The listener knows basic linear algebra and machine learning, but no specialist number theory is assumed.
 
+## Online slides
+
+[Open the rendered slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
+
+GitHub Actions builds the Marp HTML presentation, including rendered mathematics, and deploys it to GitHub Pages on pushes to `main`. Only the generated presentation is deployed.
+
+For the first deployment, open **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source, and run **Deploy Marp slides to GitHub Pages** from the Actions tab if needed.
+
 ## Lesson plan
 
 | Minutes | Slides | Activity |
