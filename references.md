@@ -48,6 +48,12 @@ The prime count examples on slide 4 are exact counts for primes not exceeding 10
 - [ ] Locate any formal proof repository and exact revision. Check theorem statements, imports, dependencies, axioms, admitted lemmas and reproducible build instructions.
 - [ ] Record independent review status for each result.
 
+## From proof assistants to verified software
+
+- [Business + IT, Anthropic publishes Rattle as a research preview](https://www.sbbit.jp/article/cont1/189471), 20 December 2026 (Japanese; public portion consulted). Introduces Rattle, AnTT, contracts, the verified backend and limitations.
+- Anthropic, [Rattle repository](https://github.com/anthropics/rattle), especially Overview, Demos and Security considerations. Describes the trusted frontend, MIR semantics, verified backend, and the reported AnTT check of a translated Lean GRH proof (not peer-reviewed). The project is a research preview, not recommended for production or untrusted code.
+- Anthropic, [Rattle language README](https://github.com/anthropics/rattle/blob/main/rattle/README.md). Clarifies the scope of backend verification for programs without foreign code, the trusted frontend, and limitations. See slide 14.
+
 ## Lean and presentation tooling
 
 - [Lean language documentation](https://lean-lang.org/functional_programming_in_lean/Introduction): Lean as an interactive theorem prover and programming language.
