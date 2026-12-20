@@ -114,7 +114,7 @@ Ask: "What if prime numbers were points in a geometric space rather than just nu
 
 See references.md for the spectrum, geometric zeta functions, and Weil's theorem.
 
-## 12. AI enters mathematical research (2 min)
+## 12. AI enters mathematical research (3 min)
 
 "The recent news brings a completely new perspective to this history. Levent Alpöge announced an AI-assisted proof of the Riemann hypothesis in November 2026, working with Claude. The author also reported formalizing the argument. The Clay Mathematics Institute has recognized the announcement and is monitoring the review."
 
@@ -122,13 +122,8 @@ See references.md for the spectrum, geometric zeta functions, and Weil's theorem
 
 The OpenAI preprint series identifies arithmetic tensor geometry as a research direction. Before the final version, check the exact theorem, hypotheses, how the geometric techniques enter the proof, and whether a formal proof covers the whole claim. Do not infer that this approach uses absolute mathematics merely because both connect arithmetic with geometry. Do not attribute Alpöge's announcement to OpenAI.
 
-## 13. Another mystery: the values of zeta (1 min)
 
-"We can compute zeta of three to many decimal places, but that does not tell us whether it is a rational number. Apéry proved that it is irrational. A transcendental number is one that cannot satisfy any nonzero polynomial equation with rational coefficients. For example, pi is transcendental."
-
-The even positive zeta values are rational multiples of positive powers of pi. Keep any claimed new odd-zeta result separate from established background until verified.
-
-## 14. Lean: checking a mathematical proof (2 min)
+## 13. Lean: checking a mathematical proof (2 min)
 
 "AI can generate plausible but incorrect arguments. A proof assistant like Lean lets us write precise mathematical statements and check proofs by computer. This example says that adding two natural numbers gives the same result in either order. Lean uses an existing theorem to check it."
 
@@ -136,7 +131,7 @@ The even positive zeta values are rational multiples of positive powers of pi. K
 
 For any recent research project, distinguish a formalized theorem, its dependencies, the scope of verification, and human review.
 
-## 15. Discussion (10 min) and English feedback (5 min)
+## 14. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to ask questions first. If there is time, discuss these:
 
