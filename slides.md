@@ -50,7 +50,9 @@ style: |
   section.foundation.cross-field p:has(> strong) { padding: 9px 8px; }
   section.foundation.cross-field p:last-of-type { padding: 12px 8px; }
   section.foundation.cross-field tr:last-child td { padding: 0; }
-  section.foundation.research-focus tbody tr:first-child td:last-child { background: #fff0cb; box-shadow: inset 0 0 0 3px #b55a24; font-weight: bold; }
+  section.foundation.research-focus tbody tr:first-child td:last-child,
+  section.foundation.research-focus tbody tr:nth-child(3) td:nth-child(2),
+  section.foundation.research-focus tbody tr:nth-child(4) td:nth-child(2) { background: #fff0cb; box-shadow: inset 0 0 0 3px #b55a24; font-weight: bold; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
