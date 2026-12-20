@@ -68,7 +68,9 @@ Technical detail: the explicit formula holds for real $x>1$ away from prime powe
 
 "Imagine plotting complex numbers on a plane. The hypothesis states that all the non-trivial zeros are on a vertical line whose real coordinate is one half. The locations of the zeros are related to how much the actual prime count differs from our approximation."
 
-Trivial zeros occur at the negative even integers. Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
+Point to the shaded critical strip $0<\operatorname{Re}(s)<1$ and the highlighted critical line $\operatorname{Re}(s)=1/2$. The dots show the first three numerically known conjugate pairs of non-trivial zeros; the real and imaginary axes have different scales for readability. The hypothesis concerns all non-trivial zeros, not just the six plotted points.
+
+Trivial zeros occur at the negative even integers (outside the figure). Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
 
 ## 9. Number theory across mathematical disciplines (2 min)
 
