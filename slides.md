@@ -63,6 +63,8 @@ style: |
   section.prime-distribution table tr { background: transparent; }
   section.prime-distribution th, section.prime-distribution td { background: transparent; border: 0; text-align: center; vertical-align: middle; padding: 9px 0; font-size: 25px; color: #7c8a91; font-weight: normal; }
   section.prime-distribution table strong { display: inline-flex; align-items: center; justify-content: center; width: 43px; height: 43px; border-radius: 50%; background: #236e71; color: #fbfaf6; }
+  section.gauss h1 { margin-bottom: 12px; }
+  section.gauss p { margin: 8px 0; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -114,17 +116,15 @@ An integer greater than 1 with exactly two positive divisors.
 
 ---
 
+<!-- _class: gauss -->
+
 # Gauss: prime distribution
 
-$$
-\pi(100)=25,\qquad \pi(1000)=168
-$$
+$
+\pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty)
+$
 
-## Prime number theorem
-
-$$
-\pi(x)\sim\frac{x}{\log x}
-$$
+![w:1120 Actual prime count and approximation from 0 to 100](assets/gauss-prime-count.svg)
 
 ---
 
