@@ -19,11 +19,15 @@ Speaking cues:
 
 At this stage focus only on algebra and number theory. Introduce the other mathematical perspectives after stating the Riemann hypothesis. Prime factorization concerns multiplication; prime numbers do not explain all questions about addition and subtraction.
 
-## 3. Prime numbers are the building blocks (2 min)
+## 3. Prime numbers (2 min)
 
-"Prime numbers are like building blocks. For example, sixty can be written as two squared times three times five. No other set of primes gives the same factorization, apart from changing the order. The definition of a prime is simple, but the gaps between primes vary in a complicated way."
+Speaking cues:
 
-Point to the equally spaced integers from 1 to 30 and the highlighted primes. Compare gaps such as 2 to 3, 3 to 5, and 23 to 29. Ask: "Can you see a simple pattern in the gaps between prime numbers?"
+- Definition: an integer greater than one with exactly two positive divisors, one and itself.
+- Point to the integers from 1 to 100; primes are highlighted. Compare unequal gaps such as 2 to 3, 23 to 29, and 89 to 97.
+- Simple definition, complex distribution. Primes have patterns, but the spacing is irregular.
+
+Ask: "Can you see a simple pattern in the gaps between prime numbers?"
 
 ## 4. Gauss: from individual primes to patterns (2 min)
 
