@@ -69,6 +69,7 @@ Speaking cues:
 - Return to the integers from slide 2: simple objects, deep questions.
 - Reveal the expanded diagram and ask: "Why did a problem about prime numbers lead mathematicians into so many different fields?"
 - Three mathematical perspectives: algebra (structure), analysis (functions and limits), geometry (spaces).
+- Euler product: links the sum over positive integers to the product over primes (see slide 5 and references.md).
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
 - Kurokawa: multiple trigonometric functions generalize classical trigonometric functions; particular values of multiple sine functions relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
 - Geometry: absolute mathematics (my research area); recent OpenAI preprints on arithmetic tensor geometry.
