@@ -17,7 +17,7 @@ For the first deployment, open **Settings → Pages → Build and deployment**, 
 | Minutes | Slides | Activity |
 |---|---|---|
 | 0–2 | 1 | Introduction |
-| 2–6 | 2–3 | Integers and prime numbers |
+| 2–6 | 2–3 | Prime numbers and the limits of elementary methods |
 | 6–14 | 4–8 | Gauss, Euler and Riemann |
 | 14–18 | 9–10 | Connections across disciplines and personal experience |
 | 18–20 | 11 | From arithmetic to geometry |
