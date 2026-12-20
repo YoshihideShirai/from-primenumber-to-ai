@@ -19,10 +19,10 @@ For the first deployment, open **Settings → Pages → Build and deployment**, 
 | 0–2 | 1 | Introduction |
 | 2–7 | 2–3 | Integers and prime numbers |
 | 7–15 | 4–8 | Gauss, Euler and Riemann |
-| 15–20 | 9–10 | Research approaches and personal experience |
-| 20–25 | 11–13 | AI research, zeta values and Lean |
-| 25–35 | 14 | Questions and discussion |
-| 35–40 | 14 | English feedback |
+| 15–20 | 9–11 | Connections across disciplines, research approaches and personal experience |
+| 20–25 | 12–14 | AI research, zeta values and Lean |
+| 25–35 | 15 | Questions and discussion |
+| 35–40 | 15 | English feedback |
 
 The listener is encouraged to interrupt with questions. Shorten the mathematical details if the discussion takes longer than expected.
 
@@ -54,7 +54,7 @@ PDF export requires a compatible browser. See [Marp CLI](https://github.com/marp
 
 ## Before presenting
 
-- [ ] Add the presenter's actual university research topic to slide 10 and its notes.
+- [ ] Add the presenter's actual university research topic to slide 11 and its notes.
 - [ ] Read the exact recent OpenAI preprint and confirm the mathematical statement, method, and proof status.
 - [ ] Confirm the corresponding Lean project, theorem statement, assumptions and verification scope, if available.
 - [ ] Confirm the latest status of the announced Riemann hypothesis proof.
