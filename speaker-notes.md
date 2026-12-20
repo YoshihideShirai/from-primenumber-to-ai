@@ -175,25 +175,34 @@ Ask: "Could AI-generated software become more trustworthy if it comes with a mac
 
 ## 15. Discussion (10 min) and English feedback (5 min)
 
-Invite the teacher to ask questions first. If there is time, discuss these:
+Invite the teacher to ask questions first. Follow their interests rather than trying to cover every prompt. Use the keywords below to build answers spontaneously; they are not a script.
 
-| Possible question | Suggested answer |
+| Discussion prompt | Optional follow-up cues |
 |---|---|
-| Why use complex numbers to study primes? | The zeta function encodes information about primes. Complex analysis gives us tools for extracting that information. |
-| Does the hypothesis tell us exactly where the next prime is? | It gives information about the error in prime-counting estimates, rather than a simple formula for the next prime. |
-| Can AI replace mathematicians? | I think AI may help discover ideas, but selecting meaningful problems and understanding results are still important. |
-| Is a checked proof always the right proof? | A checker verifies a formal statement under its assumptions. We must make sure it expresses the intended mathematical claim. |
-| Could AI-generated software be safer with formal proofs? | A proof can establish stated properties under a model and assumptions; it cannot replace good specifications or eliminate all trusted components. |
+| What surprised you most about the mathematics? | Simple objects, irregular primes, Fourier analysis, different perspectives; ask which connection was unexpected. |
+| Can AI discover genuinely new mathematical ideas? | Discovery vs. verification, changing representation, human creativity, choice of research questions. Ask for an example or a counterexample. |
+| When would you trust a machine-checked proof? | Precise statement, assumptions, proof checker, independent review, human understanding. What would make you change your mind? |
+| How could formal verification change AI-generated software? | Specification, implementation, contracts, verified backend, safety limits. Relate to my experience as a software engineer if useful. |
 
-Useful phrases:
+Possible questions from the teacher (optional):
 
-- "Let me give you a simple example."
-- "The key idea is to look at the problem from a different perspective."
-- "That is a good question. Let me think about it for a moment."
-- "I haven't checked the details of that result yet."
-- "Could you rephrase the question?"
+- Why use complex numbers to study prime numbers?
+- Does the Riemann hypothesis predict the next prime?
+- How can a new mathematical idea come from AI?
+- What parts of a software system are still trusted rather than verified?
+- How might this affect the way I work as a software engineer?
 
-Ask the teacher: "Was my explanation clear? Could you suggest more natural ways to describe these mathematical ideas?"
+Useful phrases for spontaneous conversation:
+
+- "Let me think about that for a moment."
+- "The way I see it is..."
+- "What makes you say that?"
+- "Could you give me an example?"
+- "I haven't checked all the details yet."
+
+English feedback (5 min):
+
+Ask the teacher to comment on the clarity of my explanation, suggest more natural phrasing, and point out any vocabulary or grammar worth practising. Try explaining one key idea again using the feedback.
 
 ## Vocabulary
 
