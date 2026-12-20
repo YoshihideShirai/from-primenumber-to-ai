@@ -1,0 +1,55 @@
+# From Prime Numbers to Artificial Intelligence
+
+Humanity's quest to understand numbers, from elementary arithmetic to AI-assisted mathematical research.
+
+This is an **initial working draft** for a 40-minute one-to-one English lesson. The presenter studied mathematics at university. The listener knows basic linear algebra and machine learning, but no specialist number theory is assumed.
+
+## Lesson plan
+
+| Minutes | Slides | Activity |
+|---|---|---|
+| 0–2 | 1 | Introduction |
+| 2–7 | 2–3 | Integers and prime numbers |
+| 7–15 | 4–7 | Gauss, Euler and Riemann |
+| 15–20 | 8–9 | Research approaches and personal experience |
+| 20–25 | 10–12 | AI research, zeta values and Lean |
+| 25–35 | 13 | Questions and discussion |
+| 35–40 | 13 | English feedback |
+
+The listener is encouraged to interrupt with questions. Shorten the mathematical details if the discussion takes longer than expected.
+
+## Files
+
+- [slides.md](slides.md): English Marp slides.
+- [speaker-notes.md](speaker-notes.md): speaking cues, timing, vocabulary and suggested questions.
+- [references.md](references.md): sources, verification notes and research to complete.
+
+## Preview in VS Code
+
+1. Open this repository in VS Code.
+2. Install the recommended **Marp for VS Code** extension.
+3. Open `slides.md` and select **Open Preview to the Side** from the command palette.
+4. Use the Marp export command to create a PDF if needed.
+
+The slides use the built-in Default theme, local CSS in the front matter, and Marp math syntax. No external images or fonts are required.
+
+## Optional command-line export
+
+With Node.js and npm installed:
+
+```sh
+npx @marp-team/marp-cli slides.md -o slides.html
+npx @marp-team/marp-cli slides.md --pdf
+```
+
+PDF export requires a compatible browser. See [Marp CLI](https://github.com/marp-team/marp-cli) for prerequisites.
+
+## Before presenting
+
+- [ ] Add the presenter's actual university research topic to slide 9 and its notes.
+- [ ] Read the exact recent OpenAI preprint and confirm the mathematical statement, method, and proof status.
+- [ ] Confirm the corresponding Lean project, theorem statement, assumptions and verification scope, if available.
+- [ ] Confirm the latest status of the announced Riemann hypothesis proof.
+- [ ] Rehearse and revise the 25-minute presentation.
+
+Do not interpret the working draft as claiming that OpenAI proved the classical Riemann hypothesis. Research announcements and independent mathematical acceptance are distinct.
