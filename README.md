@@ -6,10 +6,11 @@ This is an **initial working draft** for a 40-minute one-to-one English lesson. 
 
 ## Online slides
 
-- [English slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
+- [Presentation home / トップページ](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
+- [English slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/en.html)
 - [日本語版スライド](https://yoshihideshirai.github.io/from-primenumber-to-ai/ja.html)
 
-GitHub Actions builds both Marp HTML presentations, including rendered mathematics, and deploys it to GitHub Pages on pushes to `main`. Only the generated presentations and their assets are deployed.
+GitHub Actions builds both Marp HTML presentations, including rendered mathematics, and deploys them with the language-selection home page to GitHub Pages on pushes to `main`. Only the home page, generated presentations, and their assets are deployed.
 
 For the first deployment, open **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source, and run **Deploy Marp slides to GitHub Pages** from the Actions tab if needed.
 
@@ -30,6 +31,7 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 
 ## Files
 
+- [index.html](index.html): language-selection home page.
 - [slides.md](slides.md): English Marp slides.
 - [slides.ja.md](slides.ja.md): Japanese Marp slides with localized diagrams.
 - [speaker-notes.md](speaker-notes.md): speaking cues, timing, vocabulary and suggested questions.

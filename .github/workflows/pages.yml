@@ -25,11 +25,13 @@ jobs:
       - name: Build slides
         run: |
           mkdir -p dist
-          npx --yes @marp-team/marp-cli@4.5.1 slides.md --output dist/index.html
+          npx --yes @marp-team/marp-cli@4.5.1 slides.md --output dist/en.html
           npx --yes @marp-team/marp-cli@4.5.1 slides.ja.md --output dist/ja.html
+          cp index.html dist/index.html
           mkdir -p dist/assets
           cp assets/*.svg dist/assets/
           test -s dist/index.html
+          test -s dist/en.html
           test -s dist/ja.html
           test -s dist/assets/gauss-prime-count-ja.svg
           test -s dist/assets/zeta-zero-oscillations-ja.svg
@@ -41,7 +43,13 @@ jobs:
           const path = require('node:path');
           const crypto = require('node:crypto');
           const assets = 'dist/assets';
-          const pages = ['dist/index.html', 'dist/ja.html'];
+          const pages = ['dist/en.html', 'dist/ja.html'];
+          const landing = fs.readFileSync('dist/index.html', 'utf8');
+          for (const page of pages) {
+            if (!landing.includes('href="./' + path.basename(page) + '"') || !fs.existsSync(page)) {
+              throw new Error('Missing language link or presentation: ' + page);
+            }
+          }
           const htmls = Object.fromEntries(pages.map(p => [p, fs.readFileSync(p, 'utf8')]));
           for (const name of fs.readdirSync(assets)) {
             if (!name.endsWith('.svg')) continue;
