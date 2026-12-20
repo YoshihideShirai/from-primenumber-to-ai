@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title desc">
+<title id="title">AI and Lean proof verification workflow</title>
+<desc id="desc">A mathematical problem is given to AI, which writes a formal proof. Lean checks it and reports errors for revision. A successful proof is a checked theorem relative to its assumptions. Humans assess the statement, assumptions and meaning.</desc>
+<defs>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#236e71"/></marker>
+  <marker id="feedback" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#b55a24"/></marker>
+</defs>
+<g font-family="Arial,sans-serif" fill="#183b50">
+  <rect x="8" y="30" width="236" height="119" rx="8" fill="#e8efed" stroke="#236e71" stroke-width="2"/>
+  <rect x="296" y="30" width="236" height="119" rx="8" fill="#e8efed" stroke="#236e71" stroke-width="2"/>
+  <rect x="584" y="30" width="236" height="119" rx="8" fill="#183b50"/>
+  <rect x="872" y="30" width="240" height="119" rx="8" fill="#236e71"/>
+  <g stroke="#236e71" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M 249 89 H 286"/><path d="M 537 89 H 574"/><path d="M 825 89 H 862"/>
+  </g>
+  <g text-anchor="middle" font-weight="bold" font-size="26">
+    <text x="126" y="82">Mathematical</text><text x="126" y="114">problem</text>
+    <text x="414" y="72">AI</text>
+    <text x="702" y="72" fill="#fbfaf6">Lean</text>
+    <text x="992" y="72" fill="#fbfaf6">Checked theorem</text>
+  </g>
+  <g text-anchor="middle" font-size="21">
+    
+    <text x="414" y="104">Propose a proof</text><text x="414" y="129">Write Lean code</text>
+    <text x="702" y="104" fill="#fbfaf6">Check the proof</text><text x="702" y="129" fill="#cce5df">Elaborator + kernel</text>
+    <text x="992" y="105" fill="#fbfaf6">Under its</text><text x="992" y="130" fill="#fbfaf6">assumptions</text>
+  </g>
+  <path d="M 702 154 V 211 H 414 V 157" stroke="#b55a24" stroke-width="3" fill="none" marker-end="url(#feedback)" stroke-linejoin="round"/>
+  <text x="558" y="241" text-anchor="middle" fill="#b55a24" font-size="22" font-weight="bold">Errors / unsolved goals: revise</text>
+  <rect x="8" y="276" width="1104" height="61" rx="6" fill="#e8efed" stroke="#236e71" stroke-width="2"/>
+  <text x="31" y="314" font-size="24" font-weight="bold">Human review</text>
+  <text x="279" y="314" font-size="23">Intended statement, assumptions, mathematical meaning</text>
+</g>
+</svg>
