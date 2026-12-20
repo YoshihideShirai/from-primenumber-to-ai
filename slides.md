@@ -65,6 +65,9 @@ style: |
   section.prime-distribution table strong { display: inline-flex; align-items: center; justify-content: center; width: 43px; height: 43px; border-radius: 50%; background: #236e71; color: #fbfaf6; }
   section.gauss h1 { margin-bottom: 12px; }
   section.gauss p { margin: 8px 0; }
+  section.zeta-zeros { padding-top: 42px; padding-bottom: 42px; }
+  section.zeta-zeros h1 { margin-bottom: 10px; }
+  section.zeta-zeros p { margin: 7px 0; font-size: 28px; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -156,27 +159,24 @@ $$
 
 ---
 
+<!-- _class: zeta-zeros -->
+
 # Prime distribution and zeta zeros
 
-Weighted prime count ($x>1$, not a prime power)
+Weighted prime count: $\psi(x)=\sum_{p^k\le x}\log p$
 
 $
-\psi(x)=\sum_{p^k\le x}\log p
-$
-
-## Explicit formula
-
-$
-\psi(x)=\underbrace{x}_{\text{main term}}
+\psi(x)=\underbrace{x}_{\text{main trend}}
 -\underbrace{\sum_{\rho}\frac{x^\rho}{\rho}}_{\text{non-trivial zeros}}
 -\log(2\pi)-\frac12\log(1-x^{-2})
+\quad (x>1,\ x\ne p^k)
 $
 
-$
-\rho=\beta+i\gamma,\qquad x^\rho=x^\beta e^{i\gamma\log x}
-$
+![w:1120 Weighted prime count and its error compared with an approximation from zeta zeros](assets/zeta-zero-oscillations.svg)
 
-<!-- Formula for x > 1 away from prime powers; the zero sum is taken symmetrically in increasing absolute imaginary part, with multiplicity. -->
+$\rho=\beta+i\gamma,\quad x^\rho=x^\beta e^{i\gamma\log x}$ (oscillations in $\log x$)
+
+<!-- Explicit formula for x > 1 away from prime powers. The full zero sum is taken symmetrically in increasing absolute imaginary part, with multiplicity. The chart uses the first 20 conjugate pairs and the two remaining correction terms. At jumps the actual count is right-continuous; the explicit formula gives the midpoint. -->
 
 ---
 
