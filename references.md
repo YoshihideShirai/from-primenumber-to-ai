@@ -1,0 +1,34 @@
+# References and verification notes
+
+Working draft prepared on 20 December 2026. Update the research-status section before presenting.
+
+## Classical background
+
+1. **NIST Digital Library of Mathematical Functions**, Chapter 25, [§25.2 Definition and Expansions](https://dlmf.nist.gov/25.2). Definition of the zeta function, analytic continuation and Euler product. See slides 5–7.
+2. **Clay Mathematics Institute**, [Riemann Hypothesis](https://www.claymath.org/millennium/Riemann-Hypothesis/). Prime distribution, statement of the hypothesis and links to Riemann's 1859 manuscript and Bombieri's official problem description. See slides 4, 6–8.
+3. Bernhard Riemann (1859), *Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse*. Original paper, available through the Clay reference above.
+4. Tom M. Apostol (1976), *Introduction to Analytic Number Theory*, Springer. Suggested background reading for prime factorization and prime counting.
+5. NIST DLMF, [§25.6 Integer Arguments](https://dlmf.nist.gov/25.6). Standard formulas for positive even zeta values. Roger Apéry (1979), *Irrationalité de ζ(2) et ζ(3)*, Astérisque 61, pp. 11–13. See slide 11.
+
+The prime count examples on slide 4 are exact counts for primes not exceeding 100, 1,000 and 10,000. Approximation values use natural logarithms. The examples illustrate relative rather than absolute accuracy.
+
+## Recent research: distinguish the two announcements
+
+- **Levent Alpöge**, [author's announcement](https://alpo.ge/remark.pdf), November 2026. The author reports discovering a proof of the Riemann hypothesis with Claude and formalizing the arguments.
+- **Clay Mathematics Institute**, [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/), 4 December 2026. CMI acknowledges the announcement and emphasizes the continuing process of rigorous human understanding. This is not a statement of prize acceptance.
+- **OpenAI**, [mathematics repository](https://github.com/openai/math), and the [Schanuel's conjecture preprint (11 December 2026)](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf). The repository and paper landing page are identified. The full paper contents were not verified in this draft; do not yet claim a specific result or a Lean verification.
+
+### Verification checklist for the next revision
+
+- [ ] Record the exact theorem statement from the OpenAI paper, including assumptions.
+- [ ] Summarize its method in accessible English, with a precise reference for each technical term.
+- [ ] Determine which irrationality or transcendence statements actually follow.
+- [ ] Locate any formal proof repository and exact revision. Check theorem statements, imports, dependencies, axioms, admitted lemmas and reproducible build instructions.
+- [ ] Record independent review status for each result.
+
+## Lean and presentation tooling
+
+- [Lean language documentation](https://lean-lang.org/functional_programming_in_lean/Introduction): Lean as an interactive theorem prover and programming language.
+- [Marp](https://marp.app/): Markdown presentations and math syntax.
+- [Marp for VS Code](https://github.com/marp-team/marp-vscode): authoring and preview.
+- [Marp CLI](https://github.com/marp-team/marp-cli): export.

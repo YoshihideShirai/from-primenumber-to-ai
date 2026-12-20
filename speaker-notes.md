@@ -1,0 +1,126 @@
+# Speaker notes
+
+Use the cues to speak naturally, rather than reading them word for word. Invite interruptions. The planned speaking time is 25 minutes, followed by 10 minutes of Q&A and 5 minutes of English feedback.
+
+## 1. From Prime Numbers to Artificial Intelligence (2 min)
+
+"I studied mathematics at university, and recently I have seen some exciting developments in areas connected to my studies. Today, I'd like to explain why prime numbers are so interesting, how mathematicians have approached them, and how AI may change mathematical research."
+
+Ask: "What have you heard about AI solving mathematical problems?"
+
+## 2. Why are integers so difficult? (2 min)
+
+"We start with counting, addition and subtraction. These operations are very familiar to us. But if we look more deeply at multiplication and division, we encounter questions about the structure of integers. Integers are fundamental objects, and surprisingly, some questions about them are extremely hard."
+
+Avoid suggesting that prime numbers explain all questions of addition and subtraction. Their fundamental role here is in multiplication.
+
+## 3. Prime numbers are the building blocks (3 min)
+
+"Prime numbers are like building blocks. For example, sixty can be written as two squared times three times five. No other set of primes gives the same factorization, apart from changing the order. The definition of a prime is simple, but the gaps between primes vary in a complicated way."
+
+Ask: "Can you see a simple pattern in the list of primes?"
+
+## 4. Gauss: from individual primes to patterns (2 min)
+
+"Rather than trying to predict individual primes, Gauss considered how many primes there are below a given limit. This is a powerful change of perspective. The approximation becomes better in relative terms as x grows. It does not mean the absolute difference becomes smaller."
+
+The table gives exact counts and rounded values of x divided by the natural logarithm of x. Gauss investigated approximations including the logarithmic integral. Hadamard and de la Vallée Poussin proved the prime number theorem in 1896.
+
+## 5. Euler: a bridge from integers to analysis (2 min)
+
+"Look at the two sides of this equation. The first side contains all positive integers. The second side contains only primes. This works because of unique prime factorization. It connects arithmetic to the study of functions."
+
+Read zeta as the name of the Greek letter and read the product as "the product over all primes." Keep the region of convergence visible.
+
+## 6. Riemann: a new way of looking at primes (2 min)
+
+"Riemann took the idea much further by using a complex variable. He extended the function and looked at where it becomes zero. This allows us to study a discrete problem using continuous mathematical tools."
+
+"You may know Fourier analysis, which transforms a signal into its frequencies. In a similar spirit, mathematicians can change the representation of a problem to reveal its structure."
+
+The analogy is conceptual. A more technical follow-up can explain the theta function, Poisson summation, and the functional equation. Do not say that the Riemann hypothesis is simply a Fourier transform.
+
+## 7. The Riemann hypothesis (2 min)
+
+"Imagine plotting complex numbers on a plane. The hypothesis states that all the non-trivial zeros are on a vertical line whose real coordinate is one half. The locations of the zeros are related to how much the actual prime count differs from our approximation."
+
+Trivial zeros occur at the negative even integers. Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
+
+## 8. More than a century of research (3 min)
+
+"The same question has inspired many approaches. Some use complex analysis, others use geometry or spectral theory. There are also striking connections with random matrices. Some related problems over finite fields can be solved using geometry. This is how one question can lead to developments in other areas."
+
+For a listener familiar with linear algebra, explain that spectral theory studies eigenvalues of operators and random matrix theory investigates statistical behavior of eigenvalues. These are connections and research directions, not automatically proofs of the classical hypothesis.
+
+## 9. My connection to this story (2 min)
+
+"When I studied mathematics at university, I was interested in mathematical approaches related to the Riemann hypothesis. This is why the recent advances feel especially important to me."
+
+Personalization prompts (complete with the presenter before the lesson):
+
+- What was the precise subject of my study?
+- Which analytical or geometric method did I investigate?
+- Was there a particular question, theorem or mathematician that influenced me?
+- What did I find difficult or fascinating?
+
+Do not invent an institution, thesis, supervisor or research result.
+
+## 10. AI enters mathematical research (2 min)
+
+"The recent news brings a completely new perspective to this history. Levent Alpöge announced an AI-assisted proof of the Riemann hypothesis in November 2026, working with Claude. The author also reported formalizing the argument. The Clay Mathematics Institute has recognized the announcement and is monitoring the review."
+
+"Separately, OpenAI has a recent preprint related to Schanuel's conjecture. I would like to look at the mathematical ideas in that paper and discuss how AI helped generate them."
+
+Before the final version, replace the second paragraph with a precise account of the OpenAI paper. Check the statement of the theorem, hypotheses, proof method, any use of arithmetic tensor geometry, and whether a formal proof covers the whole claim. Do not attribute Alpöge's announcement to OpenAI.
+
+## 11. Another mystery: the values of zeta (1 min)
+
+"We can compute zeta of three to many decimal places, but that does not tell us whether it is a rational number. Apéry proved that it is irrational. A transcendental number is one that cannot satisfy any nonzero polynomial equation with rational coefficients. For example, pi is transcendental."
+
+The even positive zeta values are rational multiples of positive powers of pi. Keep any claimed new odd-zeta result separate from established background until verified.
+
+## 12. Lean: checking a mathematical proof (2 min)
+
+"AI can generate plausible but incorrect arguments. A proof assistant like Lean lets us write precise mathematical statements and check proofs by computer. This example says that adding two natural numbers gives the same result in either order. Lean uses an existing theorem to check it."
+
+"The proof checker can establish that a formal statement follows from its assumptions. We still need to understand whether we formalized the intended statement and whether the assumptions are appropriate."
+
+For any recent research project, distinguish a formalized theorem, its dependencies, the scope of verification, and human review.
+
+## 13. Discussion (10 min) and English feedback (5 min)
+
+Invite the teacher to ask questions first. If there is time, discuss these:
+
+| Possible question | Suggested answer |
+|---|---|
+| Why use complex numbers to study primes? | The zeta function encodes information about primes. Complex analysis gives us tools for extracting that information. |
+| Does the hypothesis tell us exactly where the next prime is? | It gives information about the error in prime-counting estimates, rather than a simple formula for the next prime. |
+| Can AI replace mathematicians? | I think AI may help discover ideas, but selecting meaningful problems and understanding results are still important. |
+| Is a checked proof always the right proof? | A checker verifies a formal statement under its assumptions. We must make sure it expresses the intended mathematical claim. |
+
+Useful phrases:
+
+- "Let me give you a simple example."
+- "The key idea is to look at the problem from a different perspective."
+- "That is a good question. Let me think about it for a moment."
+- "I haven't checked the details of that result yet."
+- "Could you rephrase the question?"
+
+Ask the teacher: "Was my explanation clear? Could you suggest more natural ways to describe these mathematical ideas?"
+
+## Vocabulary
+
+| English | Meaning in this talk |
+|---|---|
+| integer | A whole number, including zero and negative whole numbers |
+| prime number | An integer greater than one with exactly two positive divisors |
+| factorization | Expressing a number as a product of factors |
+| distribution | How objects are spread out |
+| approximation | A value close to the exact value |
+| conjecture | A mathematical statement proposed but not yet established as a theorem |
+| analytic continuation | Extending a function beyond its original domain |
+| non-trivial zero | A zero other than the negative even integers, for the Riemann zeta function |
+| irrational | Not expressible as a ratio of integers |
+| transcendental | Not algebraic over the rational numbers |
+| proof assistant | Software for writing and checking formal proofs |
+| formal verification | Checking a formal statement and proof under specified logical rules |
