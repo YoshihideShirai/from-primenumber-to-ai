@@ -86,6 +86,10 @@ style: |
   section.ai-results th:first-child { width: 29%; }
   section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; }
   section.ai-results p:last-of-type { font-size: 23px; color: #647781; }
+  section.lean-workflow { padding-top: 45px; padding-bottom: 45px; }
+  section.lean-workflow h1 { margin-bottom: 12px; }
+  section.lean-workflow p { margin: 5px 0 12px; }
+  section.lean-workflow pre { margin: 0; font-size: 28px; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -302,17 +306,18 @@ Generalized Riemann hypothesis: extension claimed
 <!-- Odd zeta value independence would imply transcendence (and hence irrationality) of each odd zeta value. The Schanuel examples are consequences claimed in the paper; the extended RH claim is separate from the Alpöge/Claude announcement. See references.md for sources and review status. -->
 ---
 
+<!-- _class: lean-workflow -->
+
 # Lean: formal verification
 
-- Theorem statement
-- Formal proof
-- Proof checking
+![w:1120 AI proposes a formal proof, Lean checks it, errors return to the AI for revision, and humans review the statement and assumptions](assets/ai-lean-workflow.svg)
 
 ~~~lean
 example (a b : Nat) : a + b = b + a :=
   Nat.add_comm a b
 ~~~
 
+<!-- Conceptual AI-assisted formalization loop, not a claim that a particular published proof was verified. Lean checks the formal proof relative to its declared axioms and dependencies. Inspect admitted proofs such as sorry and verify that the statement is the intended theorem. -->
 ---
 
 # Discussion
