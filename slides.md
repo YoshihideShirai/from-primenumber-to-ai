@@ -166,17 +166,17 @@ $$
 Weighted prime count: $\psi(x)=\sum_{p^k\le x}\log p$
 
 $
-\psi(x)=\underbrace{x}_{\text{main trend}}
--\underbrace{\sum_{\rho}\frac{x^\rho}{\rho}}_{\text{non-trivial zeros}}
--\log(2\pi)-\frac12\log(1-x^{-2})
+\psi(x)=
+\underbrace{x-\log(2\pi)-\frac12\log(1-x^{-2})}_{A(x)}
++\underbrace{\left(-\sum_{\rho}\frac{x^\rho}{\rho}\right)}_{B(x)}
 \quad (x>1,\ x\ne p^k)
 $
 
-![w:1120 Weighted prime count and its error compared with an approximation from zeta zeros](assets/zeta-zero-oscillations.svg)
+![w:1120 Smooth trend plus oscillations from zeros approximates the actual weighted prime count](assets/zeta-zero-oscillations.svg)
 
 $\rho=\beta+i\gamma,\quad x^\rho=x^\beta e^{i\gamma\log x}$ (oscillations in $\log x$)
 
-<!-- Explicit formula for x > 1 away from prime powers. The full zero sum is taken symmetrically in increasing absolute imaginary part, with multiplicity. The chart uses the first 20 conjugate pairs and the two remaining correction terms. At jumps the actual count is right-continuous; the explicit formula gives the midpoint. -->
+<!-- Explicit formula for x > 1 away from prime powers. A(x) contains all the terms independent of the non-trivial zeros. B(x) is the full sum over zeros, taken symmetrically with multiplicity. B_20(x) uses the first 20 conjugate pairs only; A+B_20 approximates the actual count. The middle chart uses a separate vertical scale. At jumps the count shown is right-continuous; the explicit formula gives the midpoint. -->
 
 ---
 
