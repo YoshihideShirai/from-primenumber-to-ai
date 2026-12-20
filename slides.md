@@ -31,6 +31,16 @@ style: |
   section.cover h1 { color: #fbfaf6; font-size: 64px; }
   section.cover h2 { color: #a9ded5; font-weight: normal; }
   section.cover p { color: #e1e9eb; }
+  section.foundation h1 { margin-bottom: 28px; }
+  section.foundation table { display: table; width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 12px 0; margin: 0 0 4px; text-align: center; font-size: 26px; }
+  section.foundation th { background: #183b50; color: #fbfaf6; border: 0; font-size: 34px; padding: 12px 8px; }
+  section.foundation td { background: #e8efed; border: 0; padding: 10px 10px; vertical-align: middle; line-height: 1.2; }
+  section.foundation tr:last-child td { background: transparent; color: #236e71; font-size: 40px; padding: 0; }
+  section.foundation p { text-align: center; margin: 0; line-height: 1.2; }
+  section.foundation p:has(> strong) { background: #e8efed; border: 2px solid #236e71; padding: 12px 8px; font-size: 30px; }
+  section.foundation p:last-of-type { background: #183b50; color: #fbfaf6; border: 0; padding: 16px 8px; }
+  section.foundation p:last-of-type strong { color: #fbfaf6; }
+  section.foundation p:not(:has(> strong)) { color: #236e71; font-size: 40px; }
   section::after { color: #647781; font-size: 19px; }
 ---
 
@@ -45,15 +55,23 @@ Yoshihide Shirai
 
 ---
 
-# Why are integers so difficult?
+<!-- _class: foundation -->
 
-$$
-\ldots,-2,-1,0,1,2,\ldots
-$$
+# Integers at the foundation of mathematics
 
-- Addition and subtraction
-- Multiplication and division
-- Simplicity vs. complexity
+| Algebra | Analysis | Geometry |
+|:---:|:---:|:---:|
+| Rings and fields | Gauss: prime counting | Absolute mathematics (my research) |
+| Algebraic number theory | Riemann: complex analysis | Arithmetic tensor geometry (OpenAI preprint) |
+| ↑ | ↑ | ↑ |
+
+**Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
+
+↑
+
+**Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
+
+<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
 
 ---
 
@@ -166,9 +184,10 @@ $$
 
 - Mathematics
 - Riemann hypothesis
-- Personal research experience
+- Absolute mathematics
+- Geometric approaches to arithmetic
 
-<!-- TODO: Add the actual research topic and approach after the presenter confirms them. -->
+<!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
 
 ---
 
@@ -181,8 +200,9 @@ $$
 
 ## OpenAI (December 2026)
 
+- Arithmetic tensor geometry
 - Schanuel's conjecture preprint
-- Claims and proof method: to be reviewed
+- Claims and verification: to be reviewed
 
 <!-- TODO: Add verified details of the OpenAI approach. -->
 
