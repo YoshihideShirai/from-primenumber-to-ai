@@ -108,6 +108,8 @@ Yoshihide Shirai
 
 # Prime numbers
 
+An integer greater than 1 with exactly two positive divisors.
+
 ## Unique prime factorization
 
 $
