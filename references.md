@@ -18,13 +18,15 @@ The prime count examples on slide 4 are exact counts for primes not exceeding 10
 
 ## Geometric approaches to arithmetic
 
+- The Stacks Project, [Lemma 26.17.2 (Tag 01JQ)](https://stacks.math.columbia.edu/tag/01JQ). The fibre product of affine schemes over a common affine base corresponds to a tensor product of their coordinate rings. The two affine lines in slide 11 give the example $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$.
+
 - Jacob Lurie, [Lecture 1: Overview](https://people.math.harvard.edu/~lurie/205notes/Lecture1-Overview.pdf) (2018), example 1. Explains geometric zeta functions, the analogy with number fields, and Weil's geometric proof for curves over finite fields. See slide 11.
 - [Zeta-function in algebraic geometry](https://encyclopediaofmath.org/wiki/Riemann_zeta_function), Encyclopedia of Mathematics. The Euler product over closed points specializes to the classical Riemann zeta function for the spectrum of the integers. See slide 11.
 
 - Shinichi Mochizuki, [Inter-universal Teichmüller Theory IV](https://www.kurims.kyoto-u.ac.jp/~motizuki/Inter-universal%20Teichmuller%20Theory%20IV.pdf), §2. The proposed proof of the ABC conjecture. For the objection to the proof, see Peter Scholze and Jakob Stix, [Why abc is still a conjecture](https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf). See slide 9.
 
 - Nobushige Kurokawa, Hiroyuki Ochiai and Masato Wakayama, [Absolute Derivations and Zeta Functions](https://ems.press/content/book-chapter-files/27329), Documenta Mathematica, Extra Volume Kato (2003), pp. 565–584. Background on absolute mathematics, the field with one element, arithmetic rings and zeta functions.
-- OpenAI, [Arithmetic tensor geometry (11 December 2026), preprint summary](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md). Establishes the geometric research direction named in the diagram on slide 9; it does not establish independent acceptance of the mathematical claims or a direct relationship with absolute mathematics.
+- OpenAI, [Arithmetic tensor geometry (11 December 2026), preprint summary](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md). Describes tensors with indices associated with plane points and a geometric cost based on the convex hull of points sharing an index; the cost is additive under tensor product. The paper applies the framework to arithmetic approximation. See slides 9 and 11. The preprint summary does not establish independent acceptance of the claims or a direct relationship with absolute mathematics.
 
 ## Recent research: distinguish the two announcements
 
