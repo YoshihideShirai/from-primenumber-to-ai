@@ -141,11 +141,16 @@ Ask: "What does it take to trust a mathematical result discovered with AI?" Tran
 
 ## 13. Lean: checking a mathematical proof (2 min)
 
-"AI can generate plausible but incorrect arguments. A proof assistant like Lean lets us write precise mathematical statements and check proofs by computer. This example says that adding two natural numbers gives the same result in either order. Lean uses an existing theorem to check it."
+Speaking cues:
 
-"The proof checker can establish that a formal statement follows from its assumptions. We still need to understand whether we formalized the intended statement and whether the assumptions are appropriate."
+- A mathematician starts with a mathematical problem. AI proposes a proof and produces formal Lean code.
+- Lean elaborates the code and the kernel checks the resulting proof term against the formal statement. If Lean reports errors or unsolved goals, the AI can revise the code and try again.
+- A checked theorem is valid relative to its axioms and dependencies. Check for admitted proofs (such as `sorry`) or additional assumptions; successful processing alone does not establish that the intended theorem has been proved.
+- Humans review the precise statement, the assumptions, and the mathematical meaning. The formal statement must match the original question.
+- Example: addition of natural numbers is commutative. Lean checks the proof using the existing theorem `Nat.add_comm`.
+- This is a conceptual AI-assisted workflow, not evidence of formal verification for every result on the previous slide.
 
-For any recent research project, distinguish a formalized theorem, its dependencies, the scope of verification, and human review.
+Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
 
 ## 14. Discussion (10 min) and English feedback (5 min)
 
