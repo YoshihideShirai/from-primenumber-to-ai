@@ -12,7 +12,7 @@ Ask: "What have you heard about AI solving mathematical problems?"
 
 Speaking cues:
 
-- Definition: an integer greater than one with exactly two positive divisors, one and itself.
+- Definition: an integer greater than one whose only positive divisors are one and itself. In other words, it can be divided evenly only by one and itself.
 - Point to the integers from 1 to 100; primes are highlighted. Compare unequal gaps such as 2 to 3, 23 to 29, and 89 to 97.
 - Simple definition, complex distribution. Primes have patterns, but the spacing is irregular.
 

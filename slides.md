@@ -127,7 +127,7 @@ Yoshihide Shirai
 
 # Prime numbers
 
-An integer greater than 1 with exactly two positive divisors.
+An integer greater than 1 whose only positive divisors are 1 and itself.
 
 ## Simple definition, complex distribution
 
