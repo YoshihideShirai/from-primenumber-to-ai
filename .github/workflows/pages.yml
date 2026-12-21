@@ -29,7 +29,9 @@ jobs:
           npx --yes @marp-team/marp-cli@4.5.1 slides.ja.md --output dist/ja.html
           cp index.html dist/index.html
           mkdir -p dist/assets
-          cp assets/*.svg assets/*.jpg dist/assets/
+          cp assets/*.svg assets/*.jpg assets/*.png dist/assets/
+          test -s dist/assets/social-preview.png
+          node scripts/add-social-meta.mjs
           test -s dist/assets/gauss.jpg
           test -s dist/assets/euler.jpg
           test -s dist/assets/riemann.jpg
@@ -58,14 +60,19 @@ jobs:
           const htmls = Object.fromEntries(htmlFiles.map(p => [p, fs.readFileSync(p, 'utf8')]));
           for (const name of fs.readdirSync(assets)) {
             const ext = path.extname(name);
-            if (!['.svg', '.jpg'].includes(ext)) continue;
+            if (!['.svg', '.jpg', '.png'].includes(ext)) continue;
             const data = fs.readFileSync(path.join(assets, name));
             const hash = crypto.createHash('sha256').update(data).digest('hex').slice(0, 16);
             const versioned = name.slice(0, -ext.length) + '-' + hash + ext;
             fs.writeFileSync(path.join(assets, versioned), data);
             for (const page of htmlFiles) htmls[page] = htmls[page].replaceAll('assets/' + name, 'assets/' + versioned);
           }
-          for (const page of htmlFiles) fs.writeFileSync(page, htmls[page]);
+          for (const page of htmlFiles) {
+            const image = htmls[page].match(/<meta property="og:image" content="https:\/\/yoshihideshirai\.github\.io\/from-primenumber-to-ai\/assets\/([^"]+)"/);
+            if (!image || !fs.existsSync(path.join(assets, image[1]))) throw new Error('Missing OGP image for ' + page);
+            if (!htmls[page].includes('name="twitter:card" content="summary_large_image"') || (htmls[page].match(/name="twitter:card"/g) || []).length !== 1) throw new Error('Missing or duplicate summary card for ' + page);
+            fs.writeFileSync(page, htmls[page]);
+          }
           NODE
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4

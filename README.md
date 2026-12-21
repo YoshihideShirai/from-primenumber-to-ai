@@ -10,7 +10,7 @@ This is an **initial working draft** for a 40-minute one-to-one English lesson. 
 - [English slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/en.html)
 - [日本語版スライド](https://yoshihideshirai.github.io/from-primenumber-to-ai/ja.html)
 
-GitHub Actions builds both Marp HTML presentations, including rendered mathematics, and deploys them with the language-selection home page to GitHub Pages on pushes to `main`. Only the home page, generated presentations, and their assets are deployed.
+GitHub Actions builds both Marp HTML presentations, including rendered mathematics, and deploys them with the language-selection home page to GitHub Pages on pushes to `main`. Only the home page, generated presentations, and their assets are deployed. All three pages include Open Graph and large-image social sharing metadata using [the cover-inspired preview image](assets/social-preview.png).
 
 For the first deployment, open **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source, and run **Deploy Marp slides to GitHub Pages** from the Actions tab if needed.
 
