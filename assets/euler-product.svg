@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="225" viewBox="0 0 1120 225" role="img" aria-labelledby="title desc">
+<title id="title">Sum over integers and product over primes</title>
+<desc id="desc">All positive integers compared with primes; 12 and its prime factors 2 and 3 highlighted.</desc>
+<g font-family="Arial, Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif" fill="#183b50">
+<rect x="0" y="0" width="548" height="42" rx="3" fill="#183b50"/>
+<rect x="572" y="0" width="548" height="42" rx="3" fill="#183b50"/>
+<g fill="#fbfaf6" text-anchor="middle" font-weight="bold" font-size="25">
+<text x="274" y="29">Sum over all positive integers</text>
+<text x="846" y="29">Product over primes</text>
+</g>
+<line x1="560" y1="54" x2="560" y2="220" stroke="#d2dddd"/>
+<rect x="21" y="54" width="90" height="46" rx="5" fill="#e8efed"/><text x="66" y="85" font-size="24" text-anchor="middle" fill="#183b50">1</text>
+<rect x="123" y="54" width="90" height="46" rx="5" fill="#e8efed"/><text x="168" y="85" font-size="24" text-anchor="middle" fill="#183b50">2</text>
+<rect x="225" y="54" width="90" height="46" rx="5" fill="#e8efed"/><text x="270" y="85" font-size="24" text-anchor="middle" fill="#183b50">3</text>
+<rect x="327" y="54" width="90" height="46" rx="5" fill="#e8efed"/><text x="372" y="85" font-size="24" text-anchor="middle" fill="#183b50">4</text>
+<rect x="429" y="54" width="90" height="46" rx="5" fill="#e8efed"/><text x="474" y="85" font-size="24" text-anchor="middle" fill="#183b50">5</text>
+<rect x="21" y="108" width="90" height="46" rx="5" fill="#e8efed"/><text x="66" y="139" font-size="24" text-anchor="middle" fill="#183b50">6</text>
+<rect x="123" y="108" width="90" height="46" rx="5" fill="#e8efed"/><text x="168" y="139" font-size="24" text-anchor="middle" fill="#183b50">7</text>
+<rect x="225" y="108" width="90" height="46" rx="5" fill="#e8efed"/><text x="270" y="139" font-size="24" text-anchor="middle" fill="#183b50">8</text>
+<rect x="327" y="108" width="90" height="46" rx="5" fill="#e8efed"/><text x="372" y="139" font-size="24" text-anchor="middle" fill="#183b50">9</text>
+<rect x="429" y="108" width="90" height="46" rx="5" fill="#e8efed"/><text x="474" y="139" font-size="24" text-anchor="middle" fill="#183b50">10</text>
+<rect x="21" y="162" width="90" height="46" rx="5" fill="#e8efed"/><text x="66" y="193" font-size="24" text-anchor="middle" fill="#183b50">11</text>
+<rect x="123" y="162" width="90" height="46" rx="5" fill="#b55a24"/><text x="168" y="193" font-size="24" text-anchor="middle" fill="#fbfaf6" font-weight="bold">12</text>
+<rect x="225" y="162" width="90" height="46" rx="5" fill="#e8efed"/><text x="270" y="193" font-size="24" text-anchor="middle" fill="#183b50">13</text>
+<rect x="327" y="162" width="90" height="46" rx="5" fill="#e8efed"/><text x="372" y="193" font-size="24" text-anchor="middle" fill="#183b50">14</text>
+<rect x="429" y="162" width="90" height="46" rx="5" fill="#e8efed"/><text x="474" y="193" font-size="24" text-anchor="middle" fill="#183b50">15</text>
+<circle cx="676" cy="88" r="32" fill="#b55a24"/><text x="676" y="97" font-size="26" fill="#fbfaf6" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="845" cy="88" r="32" fill="#b55a24"/><text x="845" y="97" font-size="26" fill="#fbfaf6" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="1014" cy="88" r="32" fill="#236e71"/><text x="1014" y="97" font-size="26" fill="#fbfaf6" font-weight="bold" text-anchor="middle">5</text>
+<circle cx="676" cy="180" r="32" fill="#236e71"/><text x="676" y="189" font-size="26" fill="#fbfaf6" font-weight="bold" text-anchor="middle">7</text>
+<circle cx="845" cy="180" r="32" fill="#236e71"/><text x="845" y="189" font-size="26" fill="#fbfaf6" font-weight="bold" text-anchor="middle">11</text>
+<circle cx="1014" cy="180" r="32" fill="#236e71"/><text x="1014" y="189" font-size="26" fill="#fbfaf6" font-weight="bold" text-anchor="middle">13</text>
+<text x="533" y="218" font-size="25" text-anchor="end">…</text><text x="1100" y="218" font-size="25" text-anchor="end">…</text></g></svg>

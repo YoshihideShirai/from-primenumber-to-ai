@@ -63,6 +63,11 @@ style: |
   section.prime-distribution table tr { background: transparent; }
   section.prime-distribution th, section.prime-distribution td { background: transparent; border: 0; text-align: center; vertical-align: middle; padding: 9px 0; font-size: 25px; color: #7c8a91; font-weight: normal; }
   section.prime-distribution table strong { display: inline-flex; align-items: center; justify-content: center; width: 43px; height: 43px; border-radius: 50%; background: #236e71; color: #fbfaf6; }
+  section.euler-product { padding-top: 42px; padding-bottom: 42px; }
+  section.euler-product h1 { margin-bottom: 8px; }
+  section.euler-product h2 { margin: 8px 0; font-size: 30px; }
+  section.euler-product p { margin: 8px 0; font-size: 30px; }
+  section.euler-product p:last-of-type { text-align: center; }
   section.gauss h1 { margin-bottom: 12px; }
   section.gauss p { margin: 8px 0; }
   section.zeta-zeros { padding-top: 42px; padding-bottom: 42px; }
@@ -166,18 +171,22 @@ $
 
 ---
 
+<!-- _class: euler-product -->
+
 # オイラー（1737年）：解析学への橋渡し
 
 ## オイラー積
 
 $$
 \zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}
-=\prod_{p\ \text{素数}}\frac{1}{1-p^{-s}}
+=\prod_{p\ \text{素数}}\frac{1}{1-p^{-s}}\qquad(\operatorname{Re}(s)>1)
 $$
 
-$$
-\operatorname{Re}(s)>1
-$$
+![w:1120 整数全体の和と素数の積の対比。12と素因数2、3を強調](assets/euler-product-ja.svg)
+
+例： $12=2^2\cdot3\qquad\frac{1}{12^s}=\frac{1}{2^{2s}}\times\frac{1}{3^s}$
+
+**すべての正の整数を素数で表現**
 
 ---
 

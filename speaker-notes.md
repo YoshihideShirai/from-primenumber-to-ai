@@ -44,6 +44,8 @@ The solid staircase gives the exact number of primes less than or equal to x. Th
 
 "Look at the two sides of this equation. The first side contains all positive integers. The second side contains only primes. This works because of unique prime factorization. It connects arithmetic to the study of functions."
 
+Point to 12 in the left panel and 2 and 3 in the right panel. The factor for each prime is a geometric series: for example, the factor for 2 contains terms for powers of 2, and the factor for 3 contains terms for powers of 3. Multiplying these factors produces the term for 12 exactly once, from 2 squared times 3. The same idea applies to every positive integer. The diagrams show only the first few numbers; both the sum and product are infinite. Ask: "How can a product involving only primes represent all positive integers?"
+
 Historical cue: Euler's paper introducing Euler products was written in 1737 and published in 1744 (Euler Archive, E72). The date on the slide refers to the year of writing. The complex-variable notation on the slide is modern.
 
 Read zeta as the name of the Greek letter and read the product as "the product over all primes." Keep the region of convergence visible.
