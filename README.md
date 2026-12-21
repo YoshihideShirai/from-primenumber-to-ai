@@ -71,3 +71,8 @@ PDF export requires a compatible browser. See [Marp CLI](https://github.com/marp
 - [ ] Rehearse and revise the 25-minute presentation.
 
 Do not interpret the working draft as claiming that OpenAI proved the classical Riemann hypothesis. Research announcements and independent mathematical acceptance are distinct.
+
+## License
+
+The original content of this repository is licensed under the [MIT License](LICENSE).
+Third-party materials retain their respective copyright and license status. See [references.md](references.md) for the sources and public-domain status of the historical portraits.
