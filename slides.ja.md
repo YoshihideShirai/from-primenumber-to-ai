@@ -68,6 +68,9 @@ style: |
   section.euler-product h2 { margin: 8px 0; font-size: 30px; }
   section.euler-product p { margin: 8px 0; font-size: 30px; }
   section.euler-product p:last-of-type { text-align: center; }
+  section.historical p:has(> img[alt^="Portrait:"], > img[alt^="肖像："]) { position: absolute; top: 38px; right: 80px; width: 108px; margin: 0; text-align: center; font-size: 14px; line-height: 1.15; color: #647781; }
+  section.historical p:has(> img[alt^="Portrait:"], > img[alt^="肖像："]) img { display: block; width: 100px; height: 118px; object-fit: contain; margin: 0 auto 3px; }
+  section.historical.gauss h1 { font-size: 42px; }
   section.gauss h1 { margin-bottom: 12px; }
   section.gauss p { margin: 8px 0; }
   section.zeta-zeros { padding-top: 42px; padding-bottom: 42px; }
@@ -159,9 +162,12 @@ Yoshihide Shirai
 
 ---
 
-<!-- _class: gauss -->
+<!-- _class: gauss historical -->
 
 # ガウス（1792–1793年、15歳頃）：素数分布
+
+![肖像：ガウス（1840年、Jensen作）](assets/gauss.jpg)  
+1840年の肖像画
 
 $
 \pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty)
@@ -171,9 +177,12 @@ $
 
 ---
 
-<!-- _class: euler-product -->
+<!-- _class: euler-product historical -->
 
 # オイラー（1737年）：解析学への橋渡し
+
+![肖像：オイラー（1753年、Handmann作）](assets/euler.jpg)  
+1753年の肖像画
 
 ## オイラー積
 
@@ -190,9 +199,12 @@ $$
 
 ---
 
-<!-- _class: riemann-transform -->
+<!-- _class: riemann-transform historical -->
 
 # リーマン（1859年）
+
+![肖像：リーマン（1863年の写真）](assets/riemann.jpg)  
+1863年の写真
 
 ## 素数分布を信号として捉える
 

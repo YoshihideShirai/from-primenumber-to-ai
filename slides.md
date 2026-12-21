@@ -68,6 +68,9 @@ style: |
   section.euler-product h2 { margin: 8px 0; font-size: 30px; }
   section.euler-product p { margin: 8px 0; font-size: 30px; }
   section.euler-product p:last-of-type { text-align: center; }
+  section.historical p:has(> img[alt^="Portrait:"], > img[alt^="肖像："]) { position: absolute; top: 38px; right: 80px; width: 108px; margin: 0; text-align: center; font-size: 14px; line-height: 1.15; color: #647781; }
+  section.historical p:has(> img[alt^="Portrait:"], > img[alt^="肖像："]) img { display: block; width: 100px; height: 118px; object-fit: contain; margin: 0 auto 3px; }
+  section.historical.gauss h1 { font-size: 42px; }
   section.gauss h1 { margin-bottom: 12px; }
   section.gauss p { margin: 8px 0; }
   section.zeta-zeros { padding-top: 42px; padding-bottom: 42px; }
@@ -159,9 +162,12 @@ An integer greater than 1 with exactly two positive divisors.
 
 ---
 
-<!-- _class: gauss -->
+<!-- _class: gauss historical -->
 
 # Gauss (1792–93, age ~15): prime distribution
+
+![Portrait:Carl Friedrich Gauss, painted by Jensen in 1840](assets/gauss.jpg)  
+1840 portrait
 
 $
 \pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty)
@@ -171,9 +177,12 @@ $
 
 ---
 
-<!-- _class: euler-product -->
+<!-- _class: euler-product historical -->
 
 # Euler (1737): the bridge to analysis
+
+![Portrait:Leonhard Euler, painted by Handmann in 1753](assets/euler.jpg)  
+1753 portrait
 
 ## Euler product
 
@@ -190,9 +199,12 @@ Example: $12=2^2\cdot3\qquad\frac{1}{12^s}=\frac{1}{2^{2s}}\times\frac{1}{3^s}$
 
 ---
 
-<!-- _class: riemann-transform -->
+<!-- _class: riemann-transform historical -->
 
 # Riemann (1859)
+
+![Portrait:Bernhard Riemann, photograph dated 1863](assets/riemann.jpg)  
+1863 photograph
 
 ## Prime distribution as a signal
 

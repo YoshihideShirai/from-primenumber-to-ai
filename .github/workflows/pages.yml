@@ -29,7 +29,10 @@ jobs:
           npx --yes @marp-team/marp-cli@4.5.1 slides.ja.md --output dist/ja.html
           cp index.html dist/index.html
           mkdir -p dist/assets
-          cp assets/*.svg dist/assets/
+          cp assets/*.svg assets/*.jpg dist/assets/
+          test -s dist/assets/gauss.jpg
+          test -s dist/assets/euler.jpg
+          test -s dist/assets/riemann.jpg
           test -s dist/index.html
           test -s dist/en.html
           test -s dist/ja.html
@@ -37,7 +40,7 @@ jobs:
           test -s dist/assets/zeta-zero-oscillations-ja.svg
           test -s dist/assets/gauss-prime-count.svg
           test -s dist/assets/zeta-zero-oscillations.svg
-          # Fingerprint SVG URLs so browsers/CDNs never reuse an older chart.
+          # Fingerprint image URLs so browsers/CDNs never reuse an older asset.
           node <<'NODE'
           const fs = require('node:fs');
           const path = require('node:path');
@@ -52,10 +55,11 @@ jobs:
           }
           const htmls = Object.fromEntries(pages.map(p => [p, fs.readFileSync(p, 'utf8')]));
           for (const name of fs.readdirSync(assets)) {
-            if (!name.endsWith('.svg')) continue;
+            const ext = path.extname(name);
+            if (!['.svg', '.jpg'].includes(ext)) continue;
             const data = fs.readFileSync(path.join(assets, name));
             const hash = crypto.createHash('sha256').update(data).digest('hex').slice(0, 16);
-            const versioned = name.slice(0, -4) + '-' + hash + '.svg';
+            const versioned = name.slice(0, -ext.length) + '-' + hash + ext;
             fs.writeFileSync(path.join(assets, versioned), data);
             for (const page of pages) htmls[page] = htmls[page].replaceAll('assets/' + name, 'assets/' + versioned);
           }

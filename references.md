@@ -2,6 +2,12 @@
 
 Working draft prepared on 20 December 2026. Update the research-status section before presenting.
 
+## Historical portraits
+
+- Carl Friedrich Gauss: Christian Albrecht Jensen, [portrait, 1840](https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_(C._A._Jensen).jpg), Pulkovo Observatory, via Wikimedia Commons (public domain). This depicts Gauss in later life, not at age 15.
+- Leonhard Euler: Jakob Emanuel Handmann, [portrait, 1753](https://commons.wikimedia.org/wiki/File:EulerLeonhard.jpg), Kunstmuseum Basel, via Wikimedia Commons (public domain).
+- Bernhard Riemann: [photograph dated 1863](https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg), photographer unknown, via Wikimedia Commons (public domain).
+
 ## Classical background
 
 1. **NIST Digital Library of Mathematical Functions**, Chapter 25, [§25.2 Definition and Expansions](https://dlmf.nist.gov/25.2). Definition of the zeta function, analytic continuation and Euler product. See slides 5–8.
