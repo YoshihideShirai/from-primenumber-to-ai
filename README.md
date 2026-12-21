@@ -37,6 +37,8 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 - [slides.ja.md](slides.ja.md): Japanese Marp slides with localized diagrams.
 - [speaker-notes.md](speaker-notes.md): English speaking cues, timing, vocabulary and suggested questions.
 - [speaker-notes.ja.md](speaker-notes.ja.md): Japanese speaker notes with English discussion prompts.
+- [english-learning-notes.md](english-learning-notes.md): English training goals, reusable expressions, speaking techniques and reflection exercises.
+- [english-learning-notes.ja.md](english-learning-notes.ja.md): Japanese guide with bilingual expression bank and practice exercises.
 - [references.md](references.md): sources, verification notes and research to complete.
 
 ## Preview in VS Code
