@@ -23,10 +23,10 @@ For the first deployment, open **Settings → Pages → Build and deployment**, 
 | 6–14 | 4–8 | Gauss, Euler and Riemann |
 | 14–16 | 9 | From arithmetic to geometry |
 | 16–20 | 10–11 | Connections across disciplines and personal experience |
-| 20–25 | 12–14 | AI research, Lean and Rattle |
-| 25–35 | 15 | Questions and discussion |
-| 35–40 | 15 | English feedback |
-| After the lesson | 16–17 | References and presentation repository |
+| 20–25 | 12–15 | AI research, Lean and Rattle |
+| 25–35 | 16 | Questions and discussion |
+| 35–40 | 16 | English feedback |
+| After the lesson | 17–18 | References and presentation repository |
 
 The listener is encouraged to interrupt with questions. Shorten the mathematical details if the discussion takes longer than expected.
 

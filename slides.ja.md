@@ -53,6 +53,8 @@ style: |
   section.foundation.research-focus tbody tr:first-child td:last-child,
   section.foundation.research-focus tbody tr:nth-child(3) td:nth-child(2),
   section.foundation.research-focus tbody tr:nth-child(4) td:nth-child(2) { background: #fff0cb; box-shadow: inset 0 0 0 3px #b55a24; font-weight: bold; }
+  section.foundation.ai-focus tbody tr:nth-child(2) td:last-child,
+  section.foundation.ai-focus tbody tr:nth-child(5) td:nth-child(2) { background: #d5eeec; box-shadow: inset 0 0 0 3px #236e71; font-weight: bold; }
   section.prime-geometry h1 { margin-bottom: 24px; }
   section.prime-geometry table { display: table; width: 100%; table-layout: fixed; font-size: 28px; border-collapse: separate; border-spacing: 8px 0; }
   section.prime-geometry th { background: #183b50; color: #fbfaf6; border: 0; padding: 8px; }
@@ -272,13 +274,13 @@ RHが成り立つなら： $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{
 
 ## 幾何学的視点の拡張
 
-| 黒川：絶対数学 | OpenAI：数論的テンソル幾何学（プレプリント） |
+| 黒川：絶対数学 | 望月：IUT理論 |
 |:---:|:---:|
-| 一元体 ($\mathbb F_1$) | 共有テンソル添字の幾何学的コスト |
+| 一元体 ($\mathbb F_1$) | abc予想（証明に異論あり） |
 
 **幾何学で数の構造を解明できるか？**
 
-<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
+<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and Mochizuki's IUT illustrate different arithmetic-geometric directions. IUT addresses the abc conjecture; its proposed proof is disputed. It is not a proof of RH. -->
 ---
 
 <!-- _class: foundation cross-field -->
@@ -327,6 +329,29 @@ RHが成り立つなら： $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{
 
 
 <!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
+
+---
+
+<!-- _class: foundation cross-field ai-focus -->
+
+# AIを活用した研究
+
+| 代数 | 解析 | 幾何 |
+|:---:|:---:|:---:|
+| 環と体 | オイラー積 | 黒川：絶対数学 |
+| 代数的整数論 | ガウス：素数計数 | 数論的テンソル幾何学（OpenAIプレプリント） |
+| | リーマン：複素解析 | 望月：IUT理論 |
+| | 黒川：多重正弦関数 | |
+| | Claude/Alpöge：RH証明主張 | |
+| ↑ | ↑ | ↑ |
+
+**数論：素数** $\quad 2,3,5,7,11,\ldots$
+
+↑
+
+**整数：初等算術** $\quad \ldots,-2,-1,0,1,2,\ldots$
+
+<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
 
 ---
 

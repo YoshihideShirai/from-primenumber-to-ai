@@ -11,7 +11,7 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 ## Classical background
 
 1. **NIST Digital Library of Mathematical Functions**, Chapter 25, [§25.2 Definition and Expansions](https://dlmf.nist.gov/25.2). Definition of the zeta function, analytic continuation and Euler product. See slides 5–8.
-2. **Clay Mathematics Institute**, [Riemann Hypothesis](https://www.claymath.org/millennium/Riemann-Hypothesis/). Prime distribution, statement of the hypothesis and links to Riemann's 1859 manuscript and Bombieri's official problem description. See slides 4, 6–9.
+2. **Clay Mathematics Institute**, [Riemann Hypothesis](https://www.claymath.org/millennium/Riemann-Hypothesis/). Prime distribution, statement of the hypothesis and links to Riemann's 1859 manuscript and Bombieri's official problem description. See slides 4, 6–8.
 3. Bernhard Riemann (1859), *Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse*. Original paper, available through the Clay reference above.
 4. Tom M. Apostol (1976), *Introduction to Analytic Number Theory*, Springer. Suggested background reading for prime factorization and prime counting.
 5. NIST DLMF, [§25.6 Integer Arguments](https://dlmf.nist.gov/25.6). Standard formulas for positive even zeta values. Roger Apéry (1979), *Irrationalité de ζ(2) et ζ(3)*, Astérisque 61, pp. 11–13. Background for the discussion of zeta values.
@@ -30,27 +30,27 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 
 The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic equivalent $x/\log x$. Gauss's logarithmic-integral approximation is historically more precise. The prime number theorem, proved in 1896, describes relative accuracy.
 
-- Nobushige Kurokawa and Masato Wakayama, [Extremal Values of Double and Triple Trigonometric Functions](https://doi.org/10.2206/kyushujm.58.141), Kyushu Journal of Mathematics 58 (2004), 141–166. Relates extremal values of the triple sine function to $\zeta(3)$. See slide 9.
+- Nobushige Kurokawa and Masato Wakayama, [Extremal Values of Double and Triple Trigonometric Functions](https://doi.org/10.2206/kyushujm.58.141), Kyushu Journal of Mathematics 58 (2004), 141–166. Relates extremal values of the triple sine function to $\zeta(3)$. See slides 10–11.
 
 - Lowell Schoenfeld (1976), *Sharper bounds for the Chebyshev functions θ(x) and ψ(x). II*, Mathematics of Computation 30, pp. 337–360, Corollary 1 (6.18). The conditional bound $|\pi(x)-\operatorname{Li}(x)|<\sqrt{x}\log x/(8\pi)$ for $x\ge2657$ uses the principal-value logarithmic integral from 0 to $x$; see also [Improving bounds on prime counting functions by partial verification of the Riemann hypothesis](https://link.springer.com/article/10.1007/s11139-022-00616-x), equation (1.1). Slide 8 plots sampled sieve counts minus numerical $\operatorname{Li}(x)$ and compares them with the bound, rather than simulated fluctuations.
 
 ## Geometric approaches to arithmetic
 
-- The Stacks Project, [Lemma 26.17.2 (Tag 01JQ)](https://stacks.math.columbia.edu/tag/01JQ). The fibre product of affine schemes over a common affine base corresponds to a tensor product of their coordinate rings. The two affine lines in slide 11 give the example $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$.
+- The Stacks Project, [Lemma 26.17.2 (Tag 01JQ)](https://stacks.math.columbia.edu/tag/01JQ). The fibre product of affine schemes over a common affine base corresponds to a tensor product of their coordinate rings. The two affine lines in slide 9 give the example $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$.
 
-- Jacob Lurie, [Lecture 1: Overview](https://people.math.harvard.edu/~lurie/205notes/Lecture1-Overview.pdf) (2018), example 1. Explains geometric zeta functions, the analogy with number fields, and Weil's geometric proof for curves over finite fields. See slide 11.
-- [Zeta-function in algebraic geometry](https://encyclopediaofmath.org/wiki/Riemann_zeta_function), Encyclopedia of Mathematics. The Euler product over closed points specializes to the classical Riemann zeta function for the spectrum of the integers. See slide 11.
+- Jacob Lurie, [Lecture 1: Overview](https://people.math.harvard.edu/~lurie/205notes/Lecture1-Overview.pdf) (2018), example 1. Explains geometric zeta functions, the analogy with number fields, and Weil's geometric proof for curves over finite fields. See slide 9.
+- [Zeta-function in algebraic geometry](https://encyclopediaofmath.org/wiki/Riemann_zeta_function), Encyclopedia of Mathematics. The Euler product over closed points specializes to the classical Riemann zeta function for the spectrum of the integers. See slide 9.
 
 - Shinichi Mochizuki, [Inter-universal Teichmüller Theory IV](https://www.kurims.kyoto-u.ac.jp/~motizuki/Inter-universal%20Teichmuller%20Theory%20IV.pdf), §2. The proposed proof of the ABC conjecture. For the objection to the proof, see Peter Scholze and Jakob Stix, [Why abc is still a conjecture](https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf). See slide 9.
 
 - Nobushige Kurokawa, Hiroyuki Ochiai and Masato Wakayama, [Absolute Derivations and Zeta Functions](https://ems.press/content/book-chapter-files/27329), Documenta Mathematica, Extra Volume Kato (2003), pp. 565–584. Background on absolute mathematics, the field with one element, arithmetic rings and zeta functions.
-- OpenAI, [Arithmetic tensor geometry (11 December 2026), preprint summary](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md). Describes tensors with indices associated with plane points and a geometric cost based on the convex hull of points sharing an index; the cost is additive under tensor product. The paper applies the framework to arithmetic approximation. See slides 9 and 11. The preprint summary does not establish independent acceptance of the claims or a direct relationship with absolute mathematics.
+- OpenAI, [Arithmetic tensor geometry (11 December 2026), preprint summary](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md). Describes tensors with indices associated with plane points and a geometric cost based on the convex hull of points sharing an index; the cost is additive under tensor product. The paper applies the framework to arithmetic approximation. See slides 10–13. The preprint summary does not establish independent acceptance of the claims or a direct relationship with absolute mathematics.
 
 ## Recent research: distinguish the two announcements
 
 - **Levent Alpöge**, [author's announcement](https://alpo.ge/remark.pdf), November 2026. The author reports discovering a proof of the Riemann hypothesis with Claude and formalizing the arguments.
 - **Clay Mathematics Institute**, [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/), 4 December 2026. CMI acknowledges the announcement and emphasizes the continuing process of rigorous human understanding. This is not a statement of prize acceptance.
-- **OpenAI**, [mathematics repository](https://github.com/openai/math), 11 December 2026: author-provided preprint summaries describe the following claims (see slide 12). These sources establish what was announced, not independent validation.
+- **OpenAI**, [mathematics repository](https://github.com/openai/math), 11 December 2026: author-provided preprint summaries describe the following claims (see slide 13). These sources establish what was announced, not independent validation.
   - [Algebraic independence of odd zeta values](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/README.md). Claims algebraic independence of pi and all odd zeta values at integers at least 3; this implies their transcendence and irrationality. The summary cites the monodromy orbit theorem for periods.
   - [Schanuel's conjecture](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md). States the conjecture and gives concrete examples of algebraic independence.
   - [The extended Riemann hypothesis for Dedekind zeta functions](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md). Claims the critical-line property for every number field, including the rational numbers.
@@ -70,7 +70,7 @@ The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic
 
 - [Business + IT, Anthropic publishes Rattle as a research preview](https://www.sbbit.jp/article/cont1/189471), 20 December 2026 (Japanese; public portion consulted). Introduces Rattle, AnTT, contracts, the verified backend and limitations.
 - Anthropic, [Rattle repository](https://github.com/anthropics/rattle), especially Overview, Demos and Security considerations. Describes the trusted frontend, MIR semantics, verified backend, and the reported AnTT check of a translated Lean GRH proof (not peer-reviewed). The project is a research preview, not recommended for production or untrusted code.
-- Anthropic, [Rattle language README](https://github.com/anthropics/rattle/blob/main/rattle/README.md). Clarifies the scope of backend verification for programs without foreign code, the trusted frontend, and limitations. See slide 14.
+- Anthropic, [Rattle language README](https://github.com/anthropics/rattle/blob/main/rattle/README.md). Clarifies the scope of backend verification for programs without foreign code, the trusted frontend, and limitations. See slide 15.
 
 ## Lean and presentation tooling
 

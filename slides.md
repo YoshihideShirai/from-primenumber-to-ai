@@ -53,6 +53,8 @@ style: |
   section.foundation.research-focus tbody tr:first-child td:last-child,
   section.foundation.research-focus tbody tr:nth-child(3) td:nth-child(2),
   section.foundation.research-focus tbody tr:nth-child(4) td:nth-child(2) { background: #fff0cb; box-shadow: inset 0 0 0 3px #b55a24; font-weight: bold; }
+  section.foundation.ai-focus tbody tr:nth-child(2) td:last-child,
+  section.foundation.ai-focus tbody tr:nth-child(5) td:nth-child(2) { background: #d5eeec; box-shadow: inset 0 0 0 3px #236e71; font-weight: bold; }
   section.prime-geometry h1 { margin-bottom: 24px; }
   section.prime-geometry table { display: table; width: 100%; table-layout: fixed; font-size: 28px; border-collapse: separate; border-spacing: 8px 0; }
   section.prime-geometry th { background: #183b50; color: #fbfaf6; border: 0; padding: 8px; }
@@ -272,13 +274,13 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 
 ## Extending the geometric viewpoint
 
-| Kurokawa: Absolute mathematics | OpenAI: Arithmetic tensor geometry (preprint) |
+| Kurokawa: Absolute mathematics | Mochizuki: IUT theory |
 |:---:|:---:|
-| Field with one element ($\mathbb F_1$) | Geometric cost of shared tensor indices |
+| Field with one element ($\mathbb F_1$) | abc conjecture (disputed proof) |
 
 **Can geometry reveal the structure of numbers?**
 
-<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
+<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and Mochizuki's IUT illustrate different arithmetic-geometric directions. IUT addresses the abc conjecture; its proposed proof is disputed. It is not a proof of RH. -->
 ---
 
 <!-- _class: foundation cross-field -->
@@ -327,6 +329,29 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 
 
 <!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
+
+---
+
+<!-- _class: foundation cross-field ai-focus -->
+
+# AI-assisted research
+
+| Algebra | Analysis | Geometry |
+|:---:|:---:|:---:|
+| Rings and fields | Euler product | Kurokawa: Absolute mathematics |
+| Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
+| | Riemann: complex analysis | Mochizuki: IUT theory |
+| | Kurokawa: Multiple sine functions | |
+| | Claude/Alpöge: RH proof claim | |
+| ↑ | ↑ | ↑ |
+
+**Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
+
+↑
+
+**Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
+
+<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
 
 ---
 

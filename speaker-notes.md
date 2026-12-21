@@ -98,10 +98,10 @@ Speaking cues:
 
 - Analysis revealed a link between prime distributions and zeta zeros. To understand arithmetic from another perspective, mathematicians also use geometry. What if prime numbers could be treated as points in a space?
 - Left: in classical algebraic geometry, the spectrum of the integers has a closed point $(p)$ for each prime $p$. The drawing is schematic and omits the generic point $(0)$; it does not depict the actual topology.
-- Right: start with two one-dimensional spaces. Combining them creates a two-dimensional space. The algebraic operation behind this example is a tensor product. The coordinate rings of two affine lines over $\mathbb R$ combine to give the coordinate ring of the affine plane. In algebraic geometry, a tensor product of coordinate rings over the common base corresponds to a product of affine spaces. This example is classical algebra, not the new OpenAI construction.
+- Right: start with two one-dimensional spaces. Combining them creates a two-dimensional space. The algebraic operation behind this example is a tensor product. The coordinate rings of two affine lines over $\mathbb R$ combine to give the coordinate ring of the affine plane. In algebraic geometry, a tensor product of coordinate rings over the common base corresponds to a product of affine spaces. This is a classical construction in algebraic geometry.
 - Kurokawa: absolute mathematics explores $\mathbb F_1$, the hypothetical or formal "field with one element," as a deeper foundation for arithmetic geometry and zeta functions.
-- OpenAI: its December 11 preprint studies tensors whose indices are placed at plane points. Sharing an index is assigned a geometric cost related to the convex hull of the points, and the costs add under tensor products. This connects geometric bounds with arithmetic approximation at different places of a number field.
-- These are distinct research directions sharing a broad motivation. Do not claim that OpenAI's construction follows from Kurokawa's theory or from the displayed polynomial-ring identity. The exact mathematical claims and review status of the recent preprints require separate verification.
+- Mochizuki: inter-universal Teichmüller theory (IUT) uses arithmetic-geometric ideas to address the abc conjecture, which relates addition and prime factorization. The proposed proof remains disputed.
+- These are distinct research directions. Do not present IUT as a proof of the Riemann hypothesis.
 
 Optional follow-up: Weil's theorem on the Riemann hypothesis for curves over finite fields illustrates why mathematicians look for geometric approaches to arithmetic. See references.md.
 
@@ -118,7 +118,7 @@ Speaking cues:
 - Euler product: links the sum over positive integers to the product over primes (see slide 5 and references.md).
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
 - Kurokawa: multiple sine functions generalize the classical sine function; particular values relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
-- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 12 and references.md.
+- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 13 and references.md.
 - Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. Reveal the personal connection on the next slide.
 - Mochizuki: IUT (inter-universal Teichmüller theory), a geometric approach to the ABC conjecture and the relationship between addition and prime factorization. The proposed proof remains disputed. Do not present IUT as a proof of the Riemann hypothesis (see references.md).
 
@@ -146,7 +146,16 @@ Personalization prompts (complete with the presenter before the lesson):
 
 Do not invent an institution, thesis, supervisor or research result.
 
-## 12. AI and mathematical research (3 min)
+## 12. AI-assisted research (1 min)
+
+- Return to the same map and highlight only two AI research entries. Point to Claude/Alpöge under analysis and OpenAI under geometry.
+- Claude/Alpöge: the reported RH proof uses Fourier-analytic ideas and theta lifts.
+- OpenAI: its arithmetic tensor geometry preprint places tensor indices at points in a plane, assigns a geometric cost to shared indices and claims applications to arithmetic approximation.
+- Explain the overlap with my research interests without claiming that OpenAI's construction is derived from absolute mathematics. Discuss the reported results and their verification status on the next slide.
+
+Speaking cue: "What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied."
+
+## 13. AI and mathematical research (2 min)
 
 Speaking cues:
 
@@ -160,7 +169,7 @@ Speaking cues:
 
 Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
 
-## 13. Lean: checking a mathematical proof (1 min)
+## 14. Lean: checking a mathematical proof (1 min)
 
 Speaking cues:
 
@@ -173,7 +182,7 @@ Speaking cues:
 
 Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
 
-## 14. Rattle: from proofs to software (brief introduction)
+## 15. Rattle: from proofs to software (brief introduction)
 
 Speaking cues:
 
@@ -186,7 +195,7 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 15. Discussion (10 min) and English feedback (5 min)
+## 16. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to ask questions first. Follow their interests rather than trying to cover every prompt. Use the keywords below to build answers spontaneously; they are not a script.
 
@@ -217,11 +226,11 @@ English feedback (5 min):
 
 Ask the teacher to comment on the clarity of my explanation, suggest more natural phrasing, and point out any vocabulary or grammar worth practising. Try explaining one key idea again using the feedback.
 
-## 16. References (after the lesson)
+## 17. References (after the lesson)
 
 Share the linked sources for further reading, including the research-status and verification notes.
 
-## 17. This presentation on GitHub (brief introduction)
+## 18. This presentation on GitHub (brief introduction)
 
 - Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
 - Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.

@@ -21,10 +21,10 @@ READMEの基本プランは説明25分、質疑応答10分、フィードバッ�
 | 0〜2分 | 学習目標の共有・題材の導入 |
 | 2〜10分 | スライド2〜8：素数、ガウス、オイラー、リーマン。図を中心に、細部は質問があれば説明。 |
 | 10〜15分 | スライド9〜11：幾何学的アプローチ、数学の分野間のつながり、自分の研究経験 |
-| 15〜20分 | スライド12〜14：AI研究、Lean、Rattle。先生の関心に応じて選ぶ。 |
-| 20〜35分 | スライド15：自由な質疑応答。必要ならスライドに戻る。 |
-| 35〜40分 | スライド15：フィードバックと短い再説明 |
-| レッスン後 | スライド16〜17：参考文献とGitHubリポジトリを共有し、役立つ表現を記録する。 |
+| 15〜20分 | スライド12〜15：AI研究、Lean、Rattle。先生の関心に応じて選ぶ。 |
+| 20〜35分 | スライド16：自由な質疑応答。必要ならスライドに戻る。 |
+| 35〜40分 | スライド16：フィードバックと短い再説明 |
+| レッスン後 | スライド17〜18：参考文献とGitHubリポジトリを共有し、役立つ表現を記録する。 |
 
 ### 最初に先生に伝える言葉
 
@@ -51,12 +51,13 @@ READMEの基本プランは説明25分、質疑応答10分、フィードバッ�
 | 9 | 抽象概念の平易な説明 | 直線と平面を身近な例として使い、研究手法そのものとは区別する。 | Imagine that ... / The point of this example is ... | Why does treating primes as points help? |
 | 10 | 分類・分野間の関係 | 分野の優劣を意味しないように図の関係を説明する。 | These approaches are connected through ... | Why does arithmetic lead to geometry? |
 | 11 | 経験・動機・感情 | 自分の研究で実際に難しかったことや印象に残ったことを選ぶ。 | What fascinated me was ... | What did you find most difficult at university? |
-| 12 | 研究発表・確実性 | 報告された主張、それが正しければ従うこと、独立した検証を区別する。 | The authors report that ... / If confirmed, ... | Has the result been independently verified? |
-| 13 | 手順・条件 | AIとLeanの検証サイクルを、エラーや人間の確認も含めて説明する。 | First ... / If the check fails, ... | What exactly does Lean check? |
-| 14 | 応用・仕事との関連 | 仕様の検証という考え方を仕事に結び付ける。細部は任意。 | This could be useful in my work because ... | What if the specification is wrong? |
-| 15 | 意見交換・質問応答 | 質問を促し、答え、さらに質問を返す。 | That's an interesting point. / What do you think? | What roles should humans and AI play in research? |
-| 16 | 参考資料・締めくくり | 参考資料のリンクを案内する。時間がなければレッスン後に。 | If you'd like to read more, ... | Where can I read the original research? |
-| 17 | 制作物・工程 | MarkdownからGitHub Pagesへの公開手順を短く説明する。 | I put this presentation together using ... | How did you build the slides? |
+| 12 | 研究分野を比較する | 自分の研究とAI研究の印を比較し、共通する関心と異なる方法を区別する。 | What fascinates me is that ... | How does this relate to your research? |
+| 13 | 研究発表・確実性 | 報告された主張、それが正しければ従うこと、独立した検証を区別する。 | The authors report that ... / If confirmed, ... | Has the result been independently verified? |
+| 14 | 手順・条件 | AIとLeanの検証サイクルを、エラーや人間の確認も含めて説明する。 | First ... / If the check fails, ... | What exactly does Lean check? |
+| 15 | 応用・仕事との関連 | 仕様の検証という考え方を仕事に結び付ける。細部は任意。 | This could be useful in my work because ... | What if the specification is wrong? |
+| 16 | 意見交換・質問応答 | 質問を促し、答え、さらに質問を返す。 | That's an interesting point. / What do you think? | What roles should humans and AI play in research? |
+| 17 | 参考資料・締めくくり | 参考資料のリンクを案内する。時間がなければレッスン後に。 | If you'd like to read more, ... | Where can I read the original research? |
+| 18 | 制作物・工程 | MarkdownからGitHub Pagesへの公開手順を短く説明する。 | I put this presentation together using ... | How did you build the slides? |
 
 ## 目的別・よく使える英語表現集
 
