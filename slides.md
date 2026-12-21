@@ -242,7 +242,7 @@ $
 
 ![w:1120 Smooth trend plus oscillations from zeros approximates the actual weighted prime count](assets/zeta-zero-oscillations.svg)
 
-$\rho=\beta+i\gamma,\quad x^\rho=x^\beta e^{i\gamma\log x}$ (oscillations in $\log x$)
+Non-trivial zeta zero $\rho=\beta+i\gamma$: $x^\rho=x^\beta e^{i\gamma\log x}$ (oscillations in $\log x$)
 
 <!-- Explicit formula for x > 1 away from prime powers. A(x) contains all the terms independent of the non-trivial zeros. B(x) is the full sum over zeros, taken symmetrically with multiplicity. B_20(x) uses the first 20 conjugate pairs only; A+B_20 approximates the actual count. The middle chart uses a separate vertical scale. At jumps the count shown is right-continuous; the explicit formula gives the midpoint. -->
 

@@ -242,7 +242,7 @@ $
 
 ![w:1120 滑らかな項と零点に由来する振動の和が、実際の重み付き素数計数を近似する](assets/zeta-zero-oscillations-ja.svg)
 
-$\rho=\beta+i\gamma,\quad x^\rho=x^\beta e^{i\gamma\log x}$ （$\log x$ 上の振動）
+非自明零点 $\rho=\beta+i\gamma$： $x^\rho=x^\beta e^{i\gamma\log x}$ （$\log x$ 上の振動）
 
 <!-- Explicit formula for x > 1 away from prime powers. A(x) contains all the terms independent of the non-trivial zeros. B(x) is the full sum over zeros, taken symmetrically with multiplicity. B_20(x) uses the first 20 conjugate pairs only; A+B_20 approximates the actual count. The middle chart uses a separate vertical scale. At jumps the count shown is right-continuous; the explicit formula gives the midpoint. -->
 
