@@ -27,10 +27,10 @@ style: |
   }
   table { font-size: 28px; }
   code { font-size: 0.84em; }
-  section.cover { background: #183b50; color: #fbfaf6; }
-  section.cover h1 { color: #fbfaf6; font-size: 64px; }
-  section.cover h2 { color: #a9ded5; font-weight: normal; }
-  section.cover p { color: #e1e9eb; }
+  section.cover { background: #102536; color: #fbfaf6; justify-content: flex-start; padding: 350px 80px 64px; }
+  section.cover h1 { color: #fbfaf6; font-size: 65px; line-height: 1.06; max-width: 690px; margin: 0 0 22px; letter-spacing: -0.02em; }
+  section.cover h2 { color: #a9ded5; font-size: 32px; line-height: 1.2; font-weight: normal; margin: 0; }
+  section.cover p { color: #cbdce2; font-size: 25px; position: absolute; left: 80px; bottom: 55px; margin: 0; }
   section.foundation h1 { margin-bottom: 28px; }
   section.foundation table { display: table; width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 12px 0; margin: 0 0 4px; text-align: center; font-size: 26px; }
   section.foundation th { background: #183b50; color: #fbfaf6; border: 0; font-size: 34px; padding: 12px 8px; }
@@ -114,6 +114,10 @@ style: |
 
 <!-- _class: cover -->
 <!-- _paginate: false -->
+
+![bg](assets/cover-primes-zeros.svg)
+
+<!-- Cover illustration: gold dots on the left mark primes among 1–55; the tapered waves use the first three positive zero ordinates as frequencies, and the right shows those zeros and their conjugates on the critical line. This is a schematic composition, not a quantitative explicit-formula plot. -->
 
 # From Prime Numbers to Artificial Intelligence
 
