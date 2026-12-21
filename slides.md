@@ -390,6 +390,7 @@ Anthropic research preview (December 2026)
 - [English and Japanese slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
 - Marp Markdown: [English source](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.md), [Japanese source](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.ja.md)
 - [Speaker notes](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/speaker-notes.md) and [references](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)
+- English learning notes: [English](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.md), [Japanese](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.ja.md)
 
 **Marp Markdown → GitHub Actions → GitHub Pages**
 
