@@ -260,6 +260,27 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 
 ---
 
+<!-- _class: geometry-motivation -->
+
+# From arithmetic to geometry
+
+| Prime numbers as points | Building geometric spaces |
+|:---:|:---:|
+| $p\leftrightarrow (p)\in\operatorname{Spec}\mathbb Z$ | $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$ |
+
+![w:1120 Prime numbers represented as closed points and the product of two lines forming a plane](assets/arithmetic-to-geometry.svg)
+
+## Extending the geometric viewpoint
+
+| Kurokawa: Absolute mathematics | OpenAI: Arithmetic tensor geometry (preprint) |
+|:---:|:---:|
+| Field with one element ($\mathbb F_1$) | Geometric cost of shared tensor indices |
+
+**Can geometry reveal the structure of numbers?**
+
+<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
+---
+
 <!-- _class: foundation cross-field -->
 
 # Number theory across mathematical disciplines
@@ -307,27 +328,6 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 
 <!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
 
----
-
-<!-- _class: geometry-motivation -->
-
-# From arithmetic to geometry
-
-| Prime numbers as points | Building geometric spaces |
-|:---:|:---:|
-| $p\leftrightarrow (p)\in\operatorname{Spec}\mathbb Z$ | $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$ |
-
-![w:1120 Prime numbers represented as closed points and the product of two lines forming a plane](assets/arithmetic-to-geometry.svg)
-
-## Extending the geometric viewpoint
-
-| Kurokawa: Absolute mathematics | OpenAI: Arithmetic tensor geometry (preprint) |
-|:---:|:---:|
-| Field with one element ($\mathbb F_1$) | Geometric cost of shared tensor indices |
-
-**Can geometry reveal the structure of numbers?**
-
-<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
 ---
 
 <!-- _class: ai-results -->

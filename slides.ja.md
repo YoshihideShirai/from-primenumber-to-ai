@@ -260,6 +260,27 @@ RHが成り立つなら： $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{
 
 ---
 
+<!-- _class: geometry-motivation -->
+
+# 算術から幾何学へ
+
+| 素数を点として捉える | 幾何学的空間を構成する |
+|:---:|:---:|
+| $p\leftrightarrow (p)\in\operatorname{Spec}\mathbb Z$ | $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$ |
+
+![w:1120 閉点としての素数と、2本の直線の積としての平面](assets/arithmetic-to-geometry-ja.svg)
+
+## 幾何学的視点の拡張
+
+| 黒川：絶対数学 | OpenAI：数論的テンソル幾何学（プレプリント） |
+|:---:|:---:|
+| 一元体 ($\mathbb F_1$) | 共有テンソル添字の幾何学的コスト |
+
+**幾何学で数の構造を解明できるか？**
+
+<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
+---
+
 <!-- _class: foundation cross-field -->
 
 # 数論と数学の諸分野
@@ -307,27 +328,6 @@ RHが成り立つなら： $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{
 
 <!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
 
----
-
-<!-- _class: geometry-motivation -->
-
-# 算術から幾何学へ
-
-| 素数を点として捉える | 幾何学的空間を構成する |
-|:---:|:---:|
-| $p\leftrightarrow (p)\in\operatorname{Spec}\mathbb Z$ | $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$ |
-
-![w:1120 閉点としての素数と、2本の直線の積としての平面](assets/arithmetic-to-geometry-ja.svg)
-
-## 幾何学的視点の拡張
-
-| 黒川：絶対数学 | OpenAI：数論的テンソル幾何学（プレプリント） |
-|:---:|:---:|
-| 一元体 ($\mathbb F_1$) | 共有テンソル添字の幾何学的コスト |
-
-**幾何学で数の構造を解明できるか？**
-
-<!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and OpenAI's tensor geometry are different directions sharing a motivation, not a claimed direct mathematical derivation or dependency. -->
 ---
 
 <!-- _class: ai-results -->

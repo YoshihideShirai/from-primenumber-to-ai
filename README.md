@@ -21,8 +21,8 @@ For the first deployment, open **Settings → Pages → Build and deployment**, 
 | 0–2 | 1 | Introduction |
 | 2–6 | 2–3 | Prime numbers and the limits of elementary methods |
 | 6–14 | 4–8 | Gauss, Euler and Riemann |
-| 14–18 | 9–10 | Connections across disciplines and personal experience |
-| 18–20 | 11 | From arithmetic to geometry |
+| 14–16 | 9 | From arithmetic to geometry |
+| 16–20 | 10–11 | Connections across disciplines and personal experience |
 | 20–25 | 12–14 | AI research, Lean and Rattle |
 | 25–35 | 15 | Questions and discussion |
 | 35–40 | 15 | English feedback |
@@ -64,7 +64,7 @@ PDF export requires a compatible browser. See [Marp CLI](https://github.com/marp
 
 ## Before presenting
 
-- [ ] Add the presenter's actual university research topic to slide 10 and its notes.
+- [ ] Add the presenter's actual university research topic to slide 11 and its notes.
 - [ ] Read the exact recent OpenAI preprint and confirm the mathematical statement, method, and proof status.
 - [ ] Confirm the corresponding Lean project, theorem statement, assumptions and verification scope, if available.
 - [ ] Confirm the latest status of the announced Riemann hypothesis proof.

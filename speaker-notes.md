@@ -92,12 +92,28 @@ Speaking cue: Gauss estimated the count; Riemann connected fluctuations to zeros
 
 Trivial zeros occur at the negative even integers (outside the figure). Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
 
-## 9. Number theory across mathematical disciplines (2 min)
+## 9. From arithmetic to geometry (2 min)
+
+Speaking cues:
+
+- Analysis revealed a link between prime distributions and zeta zeros. To understand arithmetic from another perspective, mathematicians also use geometry. What if prime numbers could be treated as points in a space?
+- Left: in classical algebraic geometry, the spectrum of the integers has a closed point $(p)$ for each prime $p$. The drawing is schematic and omits the generic point $(0)$; it does not depict the actual topology.
+- Right: start with two one-dimensional spaces. Combining them creates a two-dimensional space. The algebraic operation behind this example is a tensor product. The coordinate rings of two affine lines over $\mathbb R$ combine to give the coordinate ring of the affine plane. In algebraic geometry, a tensor product of coordinate rings over the common base corresponds to a product of affine spaces. This example is classical algebra, not the new OpenAI construction.
+- Kurokawa: absolute mathematics explores $\mathbb F_1$, the hypothetical or formal "field with one element," as a deeper foundation for arithmetic geometry and zeta functions.
+- OpenAI: its December 11 preprint studies tensors whose indices are placed at plane points. Sharing an index is assigned a geometric cost related to the convex hull of the points, and the costs add under tensor products. This connects geometric bounds with arithmetic approximation at different places of a number field.
+- These are distinct research directions sharing a broad motivation. Do not claim that OpenAI's construction follows from Kurokawa's theory or from the displayed polynomial-ring identity. The exact mathematical claims and review status of the recent preprints require separate verification.
+
+Optional follow-up: Weil's theorem on the Riemann hypothesis for curves over finite fields illustrates why mathematicians look for geometric approaches to arithmetic. See references.md.
+
+Ask: "Can geometry reveal the structure of numbers?"
+
+
+## 10. Number theory across mathematical disciplines (2 min)
 
 Speaking cues:
 
 - Return to the integers from slide 3: simple objects, deep questions.
-- Reveal the expanded diagram and ask: "Why did a problem about prime numbers lead mathematicians into so many different fields?"
+- Bring together the algebraic, analytic and geometric perspectives in one diagram. New approaches complement rather than replace earlier ones. Ask: "Why did a problem about prime numbers lead mathematicians into so many different fields?"
 - Three mathematical perspectives: algebra (structure), analysis (functions and limits), geometry (spaces).
 - Euler product: links the sum over positive integers to the product over primes (see slide 5 and references.md).
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
@@ -111,13 +127,13 @@ The arrows show how a question about elementary objects motivates the use of mor
 The OpenAI preprint series explicitly names arithmetic tensor geometry; the relationship to absolute mathematics is a topic for discussion, not a confirmed mathematical implication. See references.md.
 
 
-## 10. My university studies (2 min)
+## 11. My university studies (2 min)
 
 Speaking cues:
 
 - Point to the three highlighted items on the same diagram: Riemann's complex analysis, Kurokawa's multiple sine functions, and Kurokawa's absolute mathematics. These relate to my research area.
 - Explain the motivation: geometric approaches to arithmetic and the Riemann hypothesis.
-- The connection between my research interests and the recent AI-assisted work.
+- Transition from the highlighted research areas to the AI-assisted work on the next slide. Point to the analytic approach reported by Claude/Alpöge and OpenAI's geometric research direction on the diagram; distinguish shared research interests from an established connection between their methods.
 
 Absolute mathematics uses approaches inspired by the field with one element, often connecting number theory, geometry and zeta functions. Confirm the exact topics and methods studied by the presenter before adding specifics.
 
@@ -129,21 +145,6 @@ Personalization prompts (complete with the presenter before the lesson):
 - What did I find difficult or fascinating?
 
 Do not invent an institution, thesis, supervisor or research result.
-
-## 11. From arithmetic to geometry (2 min)
-
-Speaking cues:
-
-- Motivation: use geometric ideas to understand arithmetic. What if prime numbers could be treated as points in a space?
-- Left: in classical algebraic geometry, the spectrum of the integers has a closed point $(p)$ for each prime $p$. The drawing is schematic and omits the generic point $(0)$; it does not depict the actual topology.
-- Right: start with two one-dimensional spaces. Combining them creates a two-dimensional space. The algebraic operation behind this example is a tensor product. The coordinate rings of two affine lines over $\mathbb R$ combine to give the coordinate ring of the affine plane. In algebraic geometry, a tensor product of coordinate rings over the common base corresponds to a product of affine spaces. This example is classical algebra, not the new OpenAI construction.
-- Kurokawa: absolute mathematics explores $\mathbb F_1$, the hypothetical or formal "field with one element," as a deeper foundation for arithmetic geometry and zeta functions.
-- OpenAI: its December 11 preprint studies tensors whose indices are placed at plane points. Sharing an index is assigned a geometric cost related to the convex hull of the points, and the costs add under tensor products. This connects geometric bounds with arithmetic approximation at different places of a number field.
-- These are distinct research directions sharing a broad motivation. Do not claim that OpenAI's construction follows from Kurokawa's theory or from the displayed polynomial-ring identity. The exact mathematical claims and review status of the recent preprints require separate verification.
-
-Optional follow-up: Weil's theorem on the Riemann hypothesis for curves over finite fields illustrates why mathematicians look for geometric approaches to arithmetic. See references.md.
-
-Ask: "Can geometry reveal the structure of numbers?"
 
 ## 12. AI and mathematical research (3 min)
 
