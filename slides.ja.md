@@ -288,7 +288,7 @@ RHが成り立つなら： $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{
 
 # 算術から幾何学へ
 
-| 素数を点として捉える | テンソル積 |
+| 素数を点として捉える | 幾何学的空間を構成する |
 |:---:|:---:|
 | $p\leftrightarrow (p)\in\operatorname{Spec}\mathbb Z$ | $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$ |
 

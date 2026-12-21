@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="175" viewBox="0 0 1120 175" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="202" viewBox="0 0 1120 202" role="img" aria-labelledby="title desc">
 <title id="title">素数に対応する点とアフィン直線の積</title>
 <desc id="desc">左は閉点としての素数。右は独立した2つの座標軸からアフィン平面を構成する。</desc>
 <g font-family="Arial, Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif" fill="#183b50">
@@ -9,8 +9,8 @@
 <g text-anchor="middle" font-size="23">
 <text x="65" y="103">2</text><text x="140" y="103">3</text><text x="215" y="103">5</text><text x="290" y="103">7</text><text x="365" y="103">11</text><text x="440" y="103">13</text><text x="502" y="72">…</text>
 </g>
-<text x="279" y="170" text-anchor="middle" font-size="21">閉点</text>
-<line x1="560" y1="7" x2="560" y2="169" stroke="#d2dddd"/>
+<text x="279" y="196" text-anchor="middle" font-size="21">閉点</text>
+<line x1="560" y1="7" x2="560" y2="198" stroke="#d2dddd"/>
 <g stroke="#236e71" stroke-width="3" fill="none">
 <path d="M 592 79 H 708 m-9 -6 l9 6 -9 6"/>
 <path d="M 791 136 V 20 m-6 9 l6 -9 6 9"/>
@@ -26,5 +26,6 @@
 </g>
 <g stroke="#236e71" stroke-width="3" fill="none"><path d="M 906 78 H 1108 m-8 -6 l8 6 -8 6 M 1007 151 V 3 m-6 8 l6 -8 6 8"/></g>
 <g font-size="20" font-style="italic"><text x="1091" y="70">x</text><text x="1019" y="18">y</text></g>
+<text x="839" y="196" text-anchor="middle" font-size="21" fill="#183b50">テンソル積</text>
 </g>
 </svg>

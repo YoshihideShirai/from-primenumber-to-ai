@@ -288,7 +288,7 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 
 # From arithmetic to geometry
 
-| Prime numbers as points | Tensor products |
+| Prime numbers as points | Building geometric spaces |
 |:---:|:---:|
 | $p\leftrightarrow (p)\in\operatorname{Spec}\mathbb Z$ | $\mathbb R[x]\otimes_{\mathbb R}\mathbb R[y]\cong\mathbb R[x,y]$ |
 
