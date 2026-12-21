@@ -389,3 +389,16 @@ Anthropicの研究プレビュー（2026年12月）
 ## 英語のフィードバック
 
 説明の明瞭さ、語彙、自然な表現
+
+---
+
+# 参考文献
+
+- 数学史：[ガウスの書簡](https://math.nyu.edu/~tschinke/teaching/Fall10/nt10-2/nt-02.pdf#page=34)、[オイラーの原論文](https://scholarlycommons.pacific.edu/euler-works/72/)
+- ゼータ関数：[NIST DLMF](https://dlmf.nist.gov/25.2)、[リーマン予想（Clay）](https://www.claymath.org/millennium/Riemann-Hypothesis/)
+- 黒川信重：[多重正弦関数](https://doi.org/10.2206/kyushujm.58.141)、[絶対数学](https://ems.press/content/book-chapter-files/27329)
+- Claude：[Alpögeの発表](https://alpo.ge/remark.pdf)、[Clayの状況報告](https://www.claymath.org/news/millennium-prize-problems-update/)
+- OpenAI：[数学研究プレプリント](https://github.com/openai/math)
+- 形式検証：[Leanドキュメント](https://lean-lang.org/functional_programming_in_lean/Introduction)、[Anthropic Rattle](https://github.com/anthropics/rattle)
+
+**[参考文献・検証状況の詳細（GitHub）](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)**

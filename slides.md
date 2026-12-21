@@ -389,3 +389,16 @@ Anthropic research preview (December 2026)
 ## English feedback
 
 Clarity, vocabulary, natural phrasing
+
+---
+
+# References
+
+- History: [Gauss's letter](https://math.nyu.edu/~tschinke/teaching/Fall10/nt10-2/nt-02.pdf#page=34), [Euler's original paper](https://scholarlycommons.pacific.edu/euler-works/72/)
+- Zeta function: [NIST DLMF](https://dlmf.nist.gov/25.2), [Riemann hypothesis (Clay)](https://www.claymath.org/millennium/Riemann-Hypothesis/)
+- Kurokawa: [Multiple sine functions](https://doi.org/10.2206/kyushujm.58.141), [Absolute mathematics](https://ems.press/content/book-chapter-files/27329)
+- Claude: [Alpöge's announcement](https://alpo.ge/remark.pdf), [Clay status update](https://www.claymath.org/news/millennium-prize-problems-update/)
+- OpenAI: [Mathematics research preprints](https://github.com/openai/math)
+- Formal verification: [Lean documentation](https://lean-lang.org/functional_programming_in_lean/Introduction), [Anthropic Rattle](https://github.com/anthropics/rattle)
+
+**[Full references and verification notes (GitHub)](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)**
