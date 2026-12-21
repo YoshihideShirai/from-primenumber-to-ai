@@ -33,6 +33,7 @@ jobs:
           test -s dist/assets/gauss.jpg
           test -s dist/assets/euler.jpg
           test -s dist/assets/riemann.jpg
+          test -s dist/assets/cover-primes-zeros.svg
           test -s dist/index.html
           test -s dist/en.html
           test -s dist/ja.html
@@ -47,13 +48,14 @@ jobs:
           const crypto = require('node:crypto');
           const assets = 'dist/assets';
           const pages = ['dist/en.html', 'dist/ja.html'];
+          const htmlFiles = ['dist/index.html', ...pages];
           const landing = fs.readFileSync('dist/index.html', 'utf8');
           for (const page of pages) {
             if (!landing.includes('href="./' + path.basename(page) + '"') || !fs.existsSync(page)) {
               throw new Error('Missing language link or presentation: ' + page);
             }
           }
-          const htmls = Object.fromEntries(pages.map(p => [p, fs.readFileSync(p, 'utf8')]));
+          const htmls = Object.fromEntries(htmlFiles.map(p => [p, fs.readFileSync(p, 'utf8')]));
           for (const name of fs.readdirSync(assets)) {
             const ext = path.extname(name);
             if (!['.svg', '.jpg'].includes(ext)) continue;
@@ -61,9 +63,9 @@ jobs:
             const hash = crypto.createHash('sha256').update(data).digest('hex').slice(0, 16);
             const versioned = name.slice(0, -ext.length) + '-' + hash + ext;
             fs.writeFileSync(path.join(assets, versioned), data);
-            for (const page of pages) htmls[page] = htmls[page].replaceAll('assets/' + name, 'assets/' + versioned);
+            for (const page of htmlFiles) htmls[page] = htmls[page].replaceAll('assets/' + name, 'assets/' + versioned);
           }
-          for (const page of pages) fs.writeFileSync(page, htmls[page]);
+          for (const page of htmlFiles) fs.writeFileSync(page, htmls[page]);
           NODE
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
