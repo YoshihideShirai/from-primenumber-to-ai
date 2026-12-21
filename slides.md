@@ -156,7 +156,7 @@ An integer greater than 1 with exactly two positive divisors.
 
 <!-- _class: gauss -->
 
-# Gauss (around age 15): prime distribution
+# Gauss (1792–93, age ~15): prime distribution
 
 $
 \pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty)
@@ -166,7 +166,7 @@ $
 
 ---
 
-# Euler: the bridge to analysis
+# Euler (1737): the bridge to analysis
 
 ## Euler product
 

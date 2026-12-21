@@ -14,6 +14,8 @@ Working draft prepared on 20 December 2026. Update the research-status section b
 
 - Ricardo Pérez-Marco, [Notes on the Riemann Hypothesis, §2.6](https://webusers.imj-prg.fr/~ricardo.perez-marco/publications/articles/riemann.pdf), equations (2.4)–(2.5). Explains Riemann's weighted prime-power counting staircase, its Mellin transform, and the Fourier–Laplace interpretation in the logarithmic variable. See slide 6.
 
+- Leonhard Euler, [Variae observationes circa series infinitas (E72)](https://scholarlycommons.pacific.edu/euler-works/72/). The Euler Archive identifies this as the first paper containing Euler product expansions, written in 1737 and published in 1744. The date on slide 5 is the year of writing.
+
 ### Gauss's early observation (slide 4)
 
 - Carl Friedrich Gauss, letter to Johann Franz Encke (1849), [English translation, p. 34](https://math.nyu.edu/~tschinke/teaching/Fall10/nt10-2/nt-02.pdf#page=34). Gauss recalls beginning his investigation in 1792 or 1793, counting primes and conjecturing a mean density inversely proportional to the logarithm. His proposed approximation was the logarithmic integral.
