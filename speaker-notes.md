@@ -1,5 +1,7 @@
 # Speaker notes
 
+[日本語版の発表者ノート](speaker-notes.ja.md)
+
 Use the cues to speak naturally, rather than reading them word for word. Invite interruptions. The planned speaking time is 25 minutes, followed by 10 minutes of Q&A and 5 minutes of English feedback.
 
 ## 1. From Prime Numbers to Artificial Intelligence (2 min)

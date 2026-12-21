@@ -35,7 +35,8 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 - [index.html](index.html): language-selection home page.
 - [slides.md](slides.md): English Marp slides.
 - [slides.ja.md](slides.ja.md): Japanese Marp slides with localized diagrams.
-- [speaker-notes.md](speaker-notes.md): speaking cues, timing, vocabulary and suggested questions.
+- [speaker-notes.md](speaker-notes.md): English speaking cues, timing, vocabulary and suggested questions.
+- [speaker-notes.ja.md](speaker-notes.ja.md): Japanese speaker notes with English discussion prompts.
 - [references.md](references.md): sources, verification notes and research to complete.
 
 ## Preview in VS Code
