@@ -383,19 +383,6 @@ Anthropicの研究プレビュー（2026年12月）
 
 ---
 
-# GitHubリポジトリの紹介
-
-## [YoshihideShirai/from-primenumber-to-ai](https://github.com/YoshihideShirai/from-primenumber-to-ai)
-
-- [英語版・日本語版スライド](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
-- Marp Markdown：[英語版ソース](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.md)、[日本語版ソース](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.ja.md)
-- [発表者ノート](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/speaker-notes.md) と [参考文献](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)
-- 英語学習ノート：[英語版](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.md)、[日本語版](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.ja.md)
-
-**Marp Markdown → GitHub Actions → GitHub Pages**
-
----
-
 # ディスカッション
 
 - 数学について、最も驚いたことは何ですか？
@@ -419,3 +406,16 @@ Anthropicの研究プレビュー（2026年12月）
 - 形式検証：[Leanドキュメント](https://lean-lang.org/functional_programming_in_lean/Introduction)、[Anthropic Rattle](https://github.com/anthropics/rattle)
 
 **[参考文献・検証状況の詳細（GitHub）](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)**
+
+---
+
+# GitHubリポジトリの紹介
+
+## [YoshihideShirai/from-primenumber-to-ai](https://github.com/YoshihideShirai/from-primenumber-to-ai)
+
+- [英語版・日本語版スライド](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
+- Marp Markdown：[英語版ソース](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.md)、[日本語版ソース](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.ja.md)
+- [発表者ノート](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/speaker-notes.md) と [参考文献](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)
+- 英語学習ノート：[英語版](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.md)、[日本語版](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.ja.md)
+
+**Marp Markdown → GitHub Actions → GitHub Pages**

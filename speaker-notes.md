@@ -185,13 +185,7 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 15. This presentation on GitHub (brief introduction)
-
-- Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
-- Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.
-- Mention this briefly as part of the existing five-minute AI and software section, then move to discussion.
-
-## 16. Discussion (10 min) and English feedback (5 min)
+## 15. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to ask questions first. Follow their interests rather than trying to cover every prompt. Use the keywords below to build answers spontaneously; they are not a script.
 
@@ -222,9 +216,15 @@ English feedback (5 min):
 
 Ask the teacher to comment on the clarity of my explanation, suggest more natural phrasing, and point out any vocabulary or grammar worth practising. Try explaining one key idea again using the feedback.
 
-## 17. References (after the lesson)
+## 16. References (after the lesson)
 
 Share the linked sources for further reading, including the research-status and verification notes.
+
+## 17. This presentation on GitHub (brief introduction)
+
+- Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
+- Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.
+- Show this briefly at the end of the lesson, or share the repository link afterward if time is short.
 
 ## Vocabulary
 

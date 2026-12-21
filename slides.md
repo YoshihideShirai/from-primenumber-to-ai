@@ -383,19 +383,6 @@ Anthropic research preview (December 2026)
 
 ---
 
-# This presentation on GitHub
-
-## [YoshihideShirai/from-primenumber-to-ai](https://github.com/YoshihideShirai/from-primenumber-to-ai)
-
-- [English and Japanese slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
-- Marp Markdown: [English source](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.md), [Japanese source](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.ja.md)
-- [Speaker notes](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/speaker-notes.md) and [references](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)
-- English learning notes: [English](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.md), [Japanese](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.ja.md)
-
-**Marp Markdown → GitHub Actions → GitHub Pages**
-
----
-
 # Discussion
 
 - What surprised you most about the mathematics?
@@ -419,3 +406,16 @@ Clarity, vocabulary, natural phrasing
 - Formal verification: [Lean documentation](https://lean-lang.org/functional_programming_in_lean/Introduction), [Anthropic Rattle](https://github.com/anthropics/rattle)
 
 **[Full references and verification notes (GitHub)](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)**
+
+---
+
+# This presentation on GitHub
+
+## [YoshihideShirai/from-primenumber-to-ai](https://github.com/YoshihideShirai/from-primenumber-to-ai)
+
+- [English and Japanese slides](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
+- Marp Markdown: [English source](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.md), [Japanese source](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.ja.md)
+- [Speaker notes](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/speaker-notes.md) and [references](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)
+- English learning notes: [English](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.md), [Japanese](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/english-learning-notes.ja.md)
+
+**Marp Markdown → GitHub Actions → GitHub Pages**

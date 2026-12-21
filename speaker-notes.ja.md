@@ -239,13 +239,7 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > Could AI-generated software become more trustworthy if it comes with a machine-checked proof?
 
-## 15. このプレゼンテーションのGitHub（短い紹介）
-
-- [リポジトリ](https://github.com/YoshihideShirai/from-primenumber-to-ai)を開き、英語版と日本語版のスライド、Markdownソース、発表者ノート、参考文献がまとまっていることを示す。
-- MarpでMarkdownをHTMLスライドに変換し、GitHub ActionsでビルドしてGitHub Pagesで公開する。
-- AIとソフトウェアの紹介に割り当てた5分の枠内で短く触れ、ディスカッションへ進む。
-
-## 16. ディスカッション（10分）と英語のフィードバック（5分）
+## 15. ディスカッション（10分）と英語のフィードバック（5分）
 
 まず先生から質問してもらう。すべての質問を網羅しようとせず、先生の興味に合わせて話す。以下は回答をその場で組み立てるためのキーワードであり、読み上げ用の台本ではない。
 
@@ -278,9 +272,15 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 説明が分かりやすかったか、より自然な言い回しは何か、練習すべき語彙・文法はあるかを先生に聞く。フィードバックを使って、重要な考え方を一つ、もう一度自分の英語で説明する。
 
-## 17. 参考文献（レッスン後）
+## 16. 参考文献（レッスン後）
 
 さらに読みたい資料としてスライドのリンクを共有する。近年の研究の主張や検証状況の詳細は [references.md](references.md) も参照。
+
+## 17. このプレゼンテーションのGitHub（短い紹介）
+
+- [リポジトリ](https://github.com/YoshihideShirai/from-primenumber-to-ai)を開き、英語版と日本語版のスライド、Markdownソース、発表者ノート、参考文献がまとまっていることを示す。
+- MarpでMarkdownをHTMLスライドに変換し、GitHub ActionsでビルドしてGitHub Pagesで公開する。
+- レッスンの最後に短く紹介する。時間が足りなければ、レッスン後にリポジトリのリンクを共有する。
 
 ## 用語集
 
