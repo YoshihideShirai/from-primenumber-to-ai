@@ -379,6 +379,18 @@ Anthropicの研究プレビュー（2026年12月）
 
 ---
 
+# GitHubリポジトリの紹介
+
+## [YoshihideShirai/from-primenumber-to-ai](https://github.com/YoshihideShirai/from-primenumber-to-ai)
+
+- [英語版・日本語版スライド](https://yoshihideshirai.github.io/from-primenumber-to-ai/)
+- Marp Markdown：[英語版ソース](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.md)、[日本語版ソース](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/slides.ja.md)
+- [発表者ノート](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/speaker-notes.md) と [参考文献](https://github.com/YoshihideShirai/from-primenumber-to-ai/blob/main/references.md)
+
+**Marp Markdown → GitHub Actions → GitHub Pages**
+
+---
+
 # ディスカッション
 
 - 数学について、最も驚いたことは何ですか？
