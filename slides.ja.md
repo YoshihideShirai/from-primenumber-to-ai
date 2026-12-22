@@ -424,6 +424,7 @@ Anthropicの研究プレビュー（2026年12月）
 # 参考文献
 
 - 数学史：[ガウスの書簡](https://math.nyu.edu/~tschinke/teaching/Fall10/nt10-2/nt-02.pdf#page=34)、[オイラーの原論文](https://scholarlycommons.pacific.edu/euler-works/72/)
+- リーマン（1859年）：[原論文の英訳（Wilkins）](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf)
 - ゼータ関数：[NIST DLMF](https://dlmf.nist.gov/25.2)、[リーマン予想（Clay）](https://www.claymath.org/millennium/Riemann-Hypothesis/)
 - 黒川信重：[多重正弦関数](https://doi.org/10.2206/kyushujm.58.141)、[絶対数学](https://ems.press/content/book-chapter-files/27329)
 - Claude：[Alpögeの発表](https://alpo.ge/remark.pdf)、[Clayの状況報告](https://www.claymath.org/news/millennium-prize-problems-update/)

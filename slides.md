@@ -424,6 +424,7 @@ Clarity, vocabulary, natural phrasing
 # References
 
 - History: [Gauss's letter](https://math.nyu.edu/~tschinke/teaching/Fall10/nt10-2/nt-02.pdf#page=34), [Euler's original paper](https://scholarlycommons.pacific.edu/euler-works/72/)
+- Riemann (1859): [English translation of the original paper (Wilkins)](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf)
 - Zeta function: [NIST DLMF](https://dlmf.nist.gov/25.2), [Riemann hypothesis (Clay)](https://www.claymath.org/millennium/Riemann-Hypothesis/)
 - Kurokawa: [Multiple sine functions](https://doi.org/10.2206/kyushujm.58.141), [Absolute mathematics](https://ems.press/content/book-chapter-files/27329)
 - Claude: [Alpöge's announcement](https://alpo.ge/remark.pdf), [Clay status update](https://www.claymath.org/news/millennium-prize-problems-update/)
