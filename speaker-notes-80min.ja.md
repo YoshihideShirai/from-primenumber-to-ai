@@ -151,6 +151,8 @@ $\zeta$ はギリシャ文字の zeta、積は “the product over all primes”
 
 ## 11. リーマンの原論文（1859年）
 
+背景は、予想そのものが記された[ドイツ語原論文のスキャン](https://commons.wikimedia.org/wiki/File:Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf)のPDF4ページ目（論文集の印刷139ページ）。
+
 引用を音読し、probable は証明ではないことを説明。リーマンの記法 s=1/2+it では t が実数なら臨界線上にある。[Wilkins英訳](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf#page=5)の印刷4ページ（PDF5ページ目）。
 
 ## 12. リーマン予想

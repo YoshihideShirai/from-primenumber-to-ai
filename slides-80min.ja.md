@@ -78,6 +78,9 @@ style: |
   section.zeta-zeros { padding-top: 42px; padding-bottom: 42px; }
   section.zeta-zeros h1 { margin-bottom: 10px; }
   section.zeta-zeros p { margin: 5px 0; font-size: 28px; }
+  section.riemann-paper h1 { font-size: 42px; margin-bottom: 36px; }
+  section.riemann-paper p:has(> a) { font-size: 26px; }
+  section.riemann-paper p:has(> strong) { font-size: 30px; }
   section.riemann-hypothesis h1 { margin-bottom: 10px; }
   section.riemann-hypothesis p { margin: 10px 0; }
   section.geometry-motivation { padding-top: 42px; padding-bottom: 42px; }
@@ -281,6 +284,10 @@ $
 <!-- Explicit formula for x > 1 away from prime powers. A(x) contains all the terms independent of the non-trivial zeros. B(x) is the full sum over zeros, taken symmetrically with multiplicity. B_20(x) uses the first 20 conjugate pairs only; A+B_20 approximates the actual count. The middle chart uses a separate vertical scale. At jumps the count shown is right-continuous; the explicit formula gives the midpoint. -->
 
 ---
+
+<!-- _class: riemann-paper -->
+
+![bg right:38% fit opacity:0.72](assets/riemann-paper-1859.jpg)
 
 # リーマンの原論文（1859年）
 

@@ -114,6 +114,8 @@ Technical detail: the explicit formula holds for real $x>1$ away from prime powe
 
 ## 11. Riemann's original paper (1859)
 
+The background is a [scan of the original German text](https://commons.wikimedia.org/wiki/File:Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf), PDF page 4 (printed p. 139 of the collected edition), containing the conjecture itself.
+
 Read the short quotation aloud; 'probable' is not a proof. In Riemann’s notation s=1/2+it; real t corresponds to the critical line. Printed p. 4 (PDF p. 5) of [Wilkins’s translation](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf#page=5).
 
 ## 12. The Riemann hypothesis

@@ -37,6 +37,7 @@ jobs:
           test -s dist/assets/gauss.jpg
           test -s dist/assets/euler.jpg
           test -s dist/assets/riemann.jpg
+          test -s dist/assets/riemann-paper-1859.jpg
           test -s dist/assets/cover-primes-zeros.svg
           test -s dist/index.html
           test -s dist/en.html
