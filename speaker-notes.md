@@ -108,7 +108,7 @@ Optional follow-up: Weil's theorem on the Riemann hypothesis for curves over fin
 Ask: "Can geometry reveal the structure of numbers?"
 
 
-## 10. Number theory across mathematical disciplines (2 min)
+## 10. Number theory across mathematical disciplines (5 min)
 
 Speaking cues:
 
@@ -118,22 +118,21 @@ Speaking cues:
 - Euler product: links the sum over positive integers to the product over primes (see slide 5 and references.md).
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
 - Kurokawa: multiple sine functions generalize the classical sine function; particular values relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
-- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 13 and references.md.
-- Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. Reveal the personal connection on the next slide.
+- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 12 and references.md.
+- Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. The green entries mark my research interests; the blue entries mark AI-assisted research.
 - Mochizuki: IUT (inter-universal Teichmüller theory), a geometric approach to the ABC conjecture and the relationship between addition and prime factorization. The proposed proof remains disputed. Do not present IUT as a proof of the Riemann hypothesis (see references.md).
 
 The arrows show how a question about elementary objects motivates the use of more abstract mathematical tools. They do not rank the disciplines by importance or claim that all mathematics is formally constructed from the integers. Prime factorization concerns multiplication; prime numbers do not explain all questions about addition and subtraction.
 
 The OpenAI preprint series explicitly names arithmetic tensor geometry; the relationship to absolute mathematics is a topic for discussion, not a confirmed mathematical implication. See references.md.
 
-
-## 11. My university studies (2 min)
+### My research (green)
 
 Speaking cues:
 
-- Point to the three highlighted items on the same diagram: Riemann's complex analysis, Kurokawa's multiple sine functions, and Kurokawa's absolute mathematics. These relate to my research area.
+- Point to the three green entries on the diagram: Riemann's complex analysis, Kurokawa's multiple sine functions, and Kurokawa's absolute mathematics. These relate to my research area.
 - Explain the motivation: geometric approaches to arithmetic and the Riemann hypothesis.
-- Transition from the highlighted research areas to the AI-assisted work on the next slide. Point to the analytic approach reported by Claude/Alpöge and OpenAI's geometric research direction on the diagram; distinguish shared research interests from an established connection between their methods.
+- Transition from the highlighted research areas to the blue AI-assisted research entries on the same slide. Point to the analytic approach reported by Claude/Alpöge and OpenAI's geometric research direction on the diagram; distinguish shared research interests from an established connection between their methods.
 
 Absolute mathematics uses approaches inspired by the field with one element, often connecting number theory, geometry and zeta functions. Confirm the exact topics and methods studied by the presenter before adding specifics.
 
@@ -146,16 +145,16 @@ Personalization prompts (complete with the presenter before the lesson):
 
 Do not invent an institution, thesis, supervisor or research result.
 
-## 12. AI-assisted research (1 min)
+### AI-assisted research (blue)
 
-- Return to the same map and highlight only two AI research entries. Point to Claude/Alpöge under analysis and OpenAI under geometry.
+- Move to the two blue entries on the same map. Point to Claude/Alpöge under analysis and OpenAI under geometry.
 - Claude/Alpöge: the reported RH proof uses Fourier-analytic ideas and theta lifts.
 - OpenAI: its arithmetic tensor geometry preprint places tensor indices at points in a plane, assigns a geometric cost to shared indices and claims applications to arithmetic approximation.
-- Explain the overlap with my research interests without claiming that OpenAI's construction is derived from absolute mathematics. Discuss the reported results and their verification status on the next slide.
+- Explain the overlap with my research interests without claiming that OpenAI's construction is derived from absolute mathematics. Discuss the reported results and their verification status on the following tensor-geometry and AI results slides.
 
 Speaking cue: "What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied."
 
-## 13. From computational complexity to number theory (1 min)
+## 11. From computational complexity to number theory (1 min)
 
 - In the November 24, 2026 preprint, OpenAI places tensor indices at geometric sites and describes the cost of shared information using distances and related quantities.
 - Left: the companion matrix multiplication paper claims that the optimal exponent is $9/4$. Right: the December arithmetic tensor geometry preprint applies related ideas over number fields and their completions, underpinning reported number-theoretic results. The diagram indicates a research connection, not a derivation of one theorem from another. The zeros are schematic.
@@ -164,7 +163,7 @@ Speaking cue: "What fascinates me is that AI-assisted research is exploring some
 
 Useful phrase: "Interestingly, the same geometric ideas appear in both computational complexity and number theory."
 
-## 14. AI and mathematical research (1 min)
+## 12. AI and mathematical research (1 min)
 
 Speaking cues:
 
@@ -178,7 +177,7 @@ Speaking cues:
 
 Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
 
-## 15. Lean: checking a mathematical proof (1 min)
+## 13. Lean: checking a mathematical proof (1 min)
 
 Speaking cues:
 
@@ -191,7 +190,7 @@ Speaking cues:
 
 Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
 
-## 16. Rattle: from proofs to software (brief introduction)
+## 14. Rattle: from proofs to software (brief introduction)
 
 Speaking cues:
 
@@ -204,7 +203,7 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 17. Discussion (10 min) and English feedback (5 min)
+## 15. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to share their impressions first. There is no right answer and no mathematical knowledge test. Follow their interests, ask why, and exchange your own views rather than covering every prompt.
 
@@ -235,11 +234,11 @@ English feedback (5 min):
 
 Ask the teacher to comment on the clarity of my explanation, suggest more natural phrasing, and point out any vocabulary or grammar worth practising. Try explaining one key idea again using the feedback.
 
-## 18. References (after the lesson)
+## 16. References (after the lesson)
 
 Share the linked sources for further reading, including the research-status and verification notes.
 
-## 19. This presentation on GitHub (brief introduction)
+## 17. This presentation on GitHub (brief introduction)
 
 - Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
 - Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.

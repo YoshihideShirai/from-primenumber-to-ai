@@ -1,4 +1,5 @@
 ---
+
 marp: true
 theme: default
 size: 16:9
@@ -52,9 +53,19 @@ style: |
   section.foundation.cross-field tr:last-child td { padding: 0; }
   section.foundation.research-focus tbody tr:first-child td:last-child,
   section.foundation.research-focus tbody tr:nth-child(3) td:nth-child(2),
-  section.foundation.research-focus tbody tr:nth-child(4) td:nth-child(2) { background: #fff0cb; box-shadow: inset 0 0 0 3px #b55a24; font-weight: bold; }
+  section.foundation.research-focus tbody tr:nth-child(4) td:nth-child(2) { background: #daefe2; color: #246b49; box-shadow: inset 0 0 0 3px #43805b; font-weight: bold; }
   section.foundation.ai-focus tbody tr:nth-child(2) td:last-child,
-  section.foundation.ai-focus tbody tr:nth-child(5) td:nth-child(2) { background: #d5eeec; box-shadow: inset 0 0 0 3px #236e71; font-weight: bold; }
+  section.foundation.ai-focus tbody tr:nth-child(5) td:nth-child(2) { background: #dfeaf9; color: #275a9d; box-shadow: inset 0 0 0 3px #507bb6; font-weight: bold; }
+  section.foundation.combined-map h1 { margin-bottom: 8px; }
+  section.foundation.combined-map table { font-size: 23px; }
+  section.foundation.combined-map th:first-child { width: 26%; }
+  section.foundation.combined-map th:nth-child(2), section.foundation.combined-map th:nth-child(3) { width: 37%; }
+  section.foundation.combined-map tr:last-child td { font-size: 32px; }
+  section.foundation.combined-map p:not(:has(> strong)) { font-size: 32px; }
+  section.foundation.combined-map p:first-of-type { background: transparent; border: 0; padding: 0; margin: 0 0 12px; font-size: 22px; line-height: 1.4; }
+  section.foundation.combined-map p:first-of-type strong { display: inline-block; padding: 3px 12px; border: 2px solid; border-radius: 4px; }
+  section.foundation.combined-map p:first-of-type strong:first-child { background: #daefe2; color: #246b49; border-color: #43805b; }
+  section.foundation.combined-map p:first-of-type strong:last-child { background: #dfeaf9; color: #275a9d; border-color: #507bb6; }
   section.prime-geometry h1 { margin-bottom: 24px; }
   section.prime-geometry table { display: table; width: 100%; table-layout: fixed; font-size: 28px; border-collapse: separate; border-spacing: 8px 0; }
   section.prime-geometry th { background: #183b50; color: #fbfaf6; border: 0; padding: 8px; }
@@ -287,58 +298,11 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 <!-- The prime-point correspondence and tensor product of the two polynomial rings are classical algebraic geometry. The picture represents only selected closed points of Spec Z, not its topology or generic point. Kurokawa's F_1 approach and Mochizuki's IUT illustrate different arithmetic-geometric directions. IUT addresses the abc conjecture; its proposed proof is disputed. It is not a proof of RH. -->
 ---
 
-<!-- _class: foundation cross-field -->
+<!-- _class: foundation cross-field research-focus ai-focus combined-map -->
 
 # Number theory across mathematical disciplines
 
-| Algebra | Analysis | Geometry |
-|:---:|:---:|:---:|
-| Rings and fields | Euler product | Kurokawa: Absolute mathematics |
-| Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
-| | Riemann: complex analysis | Mochizuki: IUT theory |
-| | Kurokawa: Multiple sine functions | |
-| | Claude/Alpöge: RH proof claim | |
-| ↑ | ↑ | ↑ |
-
-**Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
-
-↑
-
-**Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
-
-<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
-
----
-
-<!-- _class: foundation cross-field research-focus -->
-
-# My university studies
-
-| Algebra | Analysis | Geometry |
-|:---:|:---:|:---:|
-| Rings and fields | Euler product | Kurokawa: Absolute mathematics |
-| Algebraic number theory | Gauss: prime counting | Arithmetic tensor geometry (OpenAI preprint) |
-| | Riemann: complex analysis | Mochizuki: IUT theory |
-| | Kurokawa: Multiple sine functions | |
-| | Claude/Alpöge: RH proof claim | |
-| ↑ | ↑ | ↑ |
-
-**Number theory: prime numbers** $\quad 2,3,5,7,11,\ldots$
-
-↑
-
-**Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
-
-<!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
-
-
-<!-- TODO: Add the precise research question and methods after the presenter confirms them. -->
-
----
-
-<!-- _class: foundation cross-field ai-focus -->
-
-# AI-assisted research
+**My research**　 **AI-assisted research**
 
 | Algebra | Analysis | Geometry |
 |:---:|:---:|:---:|

@@ -20,11 +20,11 @@ The original lesson plan in the README is 25 minutes of explanation, 10 minutes 
 |---|---|
 | 0–2 min | Explain the learning goal and introduce the topic. |
 | 2–10 min | Slides 2–8: primes, Gauss, Euler and Riemann. Use the graphs; skip technical details unless asked. |
-| 10–15 min | Slides 9–11: geometry, connections across mathematics and your own experience. |
-| 15–20 min | Slides 12–16: AI research, tensor geometry, Lean and Rattle. Prioritize the teacher's interests. |
-| 20–35 min | Slide 17: interactive discussion. Return to any slide if useful. |
-| 35–40 min | Slide 17: feedback and one short re-explanation. |
-| After class | Slides 18–19: share references and the GitHub repository; record useful expressions. |
+| 10–15 min | Slides 9–10: geometry, connections across mathematics and your own experience. |
+| 15–20 min | Slides 11–14: AI research, tensor geometry, Lean and Rattle. Prioritize the teacher's interests. |
+| 20–35 min | Slide 15: interactive discussion. Return to any slide if useful. |
+| 35–40 min | Slide 15: feedback and one short re-explanation. |
+| After class | Slides 16–17: share references and the GitHub repository; record useful expressions. |
 
 Try telling the teacher at the start:
 
@@ -48,14 +48,15 @@ Choose **one** speaking function for each slide. The phrase is a cue, not an obl
 | 8 | State a hypothesis and consequence | Distinguish the critical line from the conditional error bound. | If the hypothesis holds, ... | Would it tell us where the next prime is? |
 | 9 | Simplify an abstraction | Use a line and plane as a familiar analogy; distinguish it from the research approaches. | Imagine that ... / The point of this example is ... | Why does treating primes as points help? |
 | 10 | Classify and connect | Explain the diagram without implying a hierarchy of disciplines. | These approaches are connected through ... | Why does arithmetic lead to geometry? |
-| 11 | Tell a personal story | Choose a real difficulty or memorable insight from your own studies. | What fascinated me was ... | What did you find most difficult at university? |
-| 12 | Compare research directions | Compare the highlighted AI entries with your own research; distinguish shared interests from identical methods. | What fascinates me is that ... | How does this relate to your research? |
-| 13 | Qualify reported results | Distinguish reported claims, conditional implications and independent verification. | The authors report that ... / If confirmed, ... | Has the result been independently verified? |
-| 14 | Describe a process | Explain the AI–Lean loop, including errors and human review. | First ... / If the check fails, ... | What exactly does Lean check? |
-| 15 | Connect ideas to engineering | Explain the idea of verifying a specification before trusting software; technical details are optional. | This could be useful in my work because ... | What if the specification is wrong? |
-| 16 | Discuss and respond | Invite a question, respond, and ask one follow-up. | That's an interesting point. / What do you think? | What roles should humans and AI play in research? |
-| 17 | Offer sources and close | Offer a link or further reading; use after class if time is short. | If you'd like to read more, ... | Where can I read the original research? |
-| 18 | Introduce your own project | Briefly explain the Markdown-to-GitHub-Pages workflow. | I put this presentation together using ... | How did you build the slides? |
+| 10 | Tell a personal story | Choose a real difficulty or memorable insight from your own studies. | What fascinated me was ... | What did you find most difficult at university? |
+| 10 | Compare research directions | Compare the highlighted AI entries with your own research; distinguish shared interests from identical methods. | What fascinates me is that ... | How does this relate to your research? |
+| 11 | Compare applications | Explain the geometric framework connecting matrix multiplication and number theory. | Both approaches use ... | Why does this matter for machine learning? |
+| 12 | Qualify reported results | Distinguish reported claims, conditional implications and independent verification. | The authors report that ... / If confirmed, ... | Has the result been independently verified? |
+| 13 | Describe a process | Explain the AI–Lean loop, including errors and human review. | First ... / If the check fails, ... | What exactly does Lean check? |
+| 14 | Connect ideas to engineering | Explain the idea of verifying a specification before trusting software; technical details are optional. | This could be useful in my work because ... | What if the specification is wrong? |
+| 15 | Discuss and respond | Invite a question, respond, and ask one follow-up. | That's an interesting point. / What do you think? | What roles should humans and AI play in research? |
+| 16 | Offer sources and close | Offer a link or further reading; use after class if time is short. | If you'd like to read more, ... | Where can I read the original research? |
+| 17 | Introduce your own project | Briefly explain the Markdown-to-GitHub-Pages workflow. | I put this presentation together using ... | How did you build the slides? |
 
 ## Reusable expression bank
 
@@ -320,7 +321,7 @@ Substitute a different topic every time, such as primes, Fourier analysis, proof
 
 ### Before the lesson (10–15 minutes)
 
-1. Choose three core slides, for example 4, 8 and 11. Speak for 30–60 seconds per slide without reading a script.
+1. Choose three core slides, for example 4, 8 and 10. Speak for 30–60 seconds per slide without reading a script.
 2. Explain one concept at three levels (layperson, technically informed listener, specialist).
 3. Choose five expressions from the bank, and try using each naturally once.
 4. Practise a shortened version of the story. Do not prepare answers to every question.

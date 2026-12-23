@@ -16,13 +16,13 @@ Two 40-minute lessons. Speak from the diagrams, terms and equations rather than 
 | 37–40 | 13 | English feedback |
 | 40–43 | 14 | Recap |
 | 43–49 | 15–16 | Geometry |
-| 49–55 | 17–19 | Research fields and personal experience |
-| 55–62 | 20–23 | AI research, tensor geometry and complexity |
-| 62–67 | 24–26 | Discovery, verification, demo |
-| 67–70 | 27 | Rattle |
-| 70–77 | 28 | Discussion |
-| 77–80 | 28 | English feedback |
-| After class | 29–30 | References and GitHub |
+| 49–55 | 17–18 | Research fields and personal experience |
+| 55–62 | 19–21 | AI research, tensor geometry and complexity |
+| 62–67 | 22–24 | Discovery, verification, demo |
+| 67–70 | 25 | Rattle |
+| 70–77 | 26 | Discussion |
+| 77–80 | 26 | English feedback |
+| After class | 27–28 | References and GitHub |
 
 ## 1. From Prime Numbers to Artificial Intelligence — Part I
 
@@ -178,20 +178,20 @@ Speaking cues:
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
 - Kurokawa: multiple sine functions generalize the classical sine function; particular values relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
 - Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 21 and references.md.
-- Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. Reveal the personal connection on the next slide.
+- Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. The green entries mark my research interests; the blue entries mark AI-assisted research.
 - Mochizuki: IUT (inter-universal Teichmüller theory), a geometric approach to the ABC conjecture and the relationship between addition and prime factorization. The proposed proof remains disputed. Do not present IUT as a proof of the Riemann hypothesis (see references.md).
 
 The arrows show how a question about elementary objects motivates the use of more abstract mathematical tools. They do not rank the disciplines by importance or claim that all mathematics is formally constructed from the integers. Prime factorization concerns multiplication; prime numbers do not explain all questions about addition and subtraction.
 
 The OpenAI preprint series explicitly names arithmetic tensor geometry; the relationship to absolute mathematics is a topic for discussion, not a confirmed mathematical implication. See references.md.
 
-## 18. My university studies
+### My research (green)
 
 Speaking cues:
 
-- Point to the three highlighted items on the same diagram: Riemann's complex analysis, Kurokawa's multiple sine functions, and Kurokawa's absolute mathematics. These relate to my research area.
+- Point to the three green entries on the diagram: Riemann's complex analysis, Kurokawa's multiple sine functions, and Kurokawa's absolute mathematics. These relate to my research area.
 - Explain the motivation: geometric approaches to arithmetic and the Riemann hypothesis.
-- Transition from the highlighted research areas to the AI-assisted work on the next slide. Point to the analytic approach reported by Claude/Alpöge and OpenAI's geometric research direction on the diagram; distinguish shared research interests from an established connection between their methods.
+- Transition from the highlighted research areas to the blue AI-assisted research entries on the same slide. Point to the analytic approach reported by Claude/Alpöge and OpenAI's geometric research direction on the diagram; distinguish shared research interests from an established connection between their methods.
 
 Absolute mathematics uses approaches inspired by the field with one element, often connecting number theory, geometry and zeta functions. Confirm the exact topics and methods studied by the presenter before adding specifics.
 
@@ -204,20 +204,20 @@ Personalization prompts (complete with the presenter before the lesson):
 
 Do not invent an institution, thesis, supervisor or research result.
 
-## 19. My research motivation
+### AI-assisted research (blue)
 
-Choose one genuine personal memory: a question, an unexpected connection, or why the area appealed to you. Explain what you actually studied; do not invent results or thesis details. Ask the teacher how they would explain their own intellectual motivation.
-
-## 20. AI-assisted research
-
-- Return to the same map and highlight only two AI research entries. Point to Claude/Alpöge under analysis and OpenAI under geometry.
+- Move to the two blue entries on the same map. Point to Claude/Alpöge under analysis and OpenAI under geometry.
 - Claude/Alpöge: the reported RH proof uses Fourier-analytic ideas and theta lifts.
 - OpenAI: its arithmetic tensor geometry preprint places tensor indices at points in a plane, assigns a geometric cost to shared indices and claims applications to arithmetic approximation.
-- Explain the overlap with my research interests without claiming that OpenAI's construction is derived from absolute mathematics. Discuss the reported results and their verification status on the next slide.
+- Explain the overlap with my research interests without claiming that OpenAI's construction is derived from absolute mathematics. Discuss the reported results and their verification status on the following tensor-geometry and AI results slides.
 
 Speaking cue: "What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied."
 
-## 21. From computational complexity to number theory
+## 18. My research motivation
+
+Choose one genuine personal memory: a question, an unexpected connection, or why the area appealed to you. Explain what you actually studied; do not invent results or thesis details. Ask the teacher how they would explain their own intellectual motivation.
+
+## 19. From computational complexity to number theory
 
 - In the November 24, 2026 preprint, OpenAI places tensor indices at geometric sites and describes the cost of shared information using distances and related quantities.
 - Left: the companion matrix multiplication paper claims that the optimal exponent is $9/4$. Right: the December arithmetic tensor geometry preprint applies related ideas over number fields and their completions, underpinning reported number-theoretic results. The diagram indicates a research connection, not a derivation of one theorem from another. The zeros are schematic.
@@ -226,7 +226,7 @@ Speaking cue: "What fascinates me is that AI-assisted research is exploring some
 
 Useful phrase: "Interestingly, the same geometric ideas appear in both computational complexity and number theory."
 
-## 22. How fast can we multiply matrices?
+## 20. How fast can we multiply matrices?
 
 - There are $n^2$ output entries in the product of two $n\times n$ matrices. The usual algorithm uses about $n$ operations per entry, giving exponent 3. The theoretical lower bound is 2.
 - $\omega$ is the infimum of exponents $r$ permitting $O(n^r)$ arithmetic operations. OpenAI's preprint claims $\omega=9/4$ over every field. Its reported Lean scope is division-free circuits computing formal polynomial identities. This does not establish independent acceptance, an exact $O(n^{9/4})$ algorithm, or a practical GPU speedup.
@@ -235,7 +235,7 @@ Useful phrase: "Interestingly, the same geometric ideas appear in both computati
 
 Ask: "Were you surprised that geometry could help us understand the limits of computation?"
 
-## 23. AI and mathematical research
+## 21. AI and mathematical research
 
 Speaking cues:
 
@@ -249,11 +249,11 @@ Speaking cues:
 
 Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
 
-## 24. Discovery vs. verification
+## 22. Discovery vs. verification
 
 Distinguish proposing a proof, formalizing it, checking it, and judging whether it solves the intended mathematical problem. A kernel checks a formal statement under its assumptions; it does not automatically establish that the statement matches the informal conjecture. Ask which stage AI is best at.
 
-## 25. Lean: formal verification
+## 23. Lean: formal verification
 
 Speaking cues:
 
@@ -266,11 +266,11 @@ Speaking cues:
 
 Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
 
-## 26. Live demonstration: Lean
+## 24. Live demonstration: Lean
 
 Open [Lean playground](https://live.lean-lang.org/), paste [demo](examples/lean-demo.lean), and inspect `#print axioms`. Replace `exact Nat.add_comm a b` with `rfl`, observe failure for arbitrary a and b, then restore it. Explain this uses a known lemma, not a new AI discovery. If live access fails, use the code on the slide.
 
-## 27. Rattle: from proofs to software
+## 25. Rattle: from proofs to software
 
 Speaking cues:
 
@@ -283,7 +283,7 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 28. Discussion
+## 26. Discussion
 
 Invite the teacher to share their impressions first. There is no right answer and no mathematical knowledge test. Follow their interests, ask why, and exchange your own views rather than covering every prompt.
 
@@ -316,11 +316,11 @@ Ask the teacher to comment on the clarity of my explanation, suggest more natura
 
 Reserve the last three minutes for one re-explanation and a next-session goal.
 
-## 29. References
+## 27. References
 
 Share the linked sources for further reading, including the research-status and verification notes.
 
-## 30. This presentation on GitHub
+## 28. This presentation on GitHub
 
 - Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
 - Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.
