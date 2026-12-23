@@ -37,7 +37,7 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 
 | Minutes | Slides | Activity |
 |---|---|---|
-| 0–30 | 1–12 | Part I: primes, limits of arithmetic, Gauss, Euler, waves, Riemann and RH |
+| 0–30 | 1–12 | Part I: primes, limits of arithmetic, Gauss, Euler, Riemann, waves and RH |
 | 30–40 | 13 | Discussion (7 min) and feedback (3 min) |
 | 40–55 | 14–19 | Part II: recap, geometry, finite-field point counting, personal research |
 | 55–70 | 20–25 | AI research, discovery vs. verification, Lean demo and Rattle |

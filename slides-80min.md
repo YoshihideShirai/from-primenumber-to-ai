@@ -229,16 +229,6 @@ $$\underbrace{\frac1{2^{2s}}}_{2^2}\times\underbrace{\frac1{3^s}}_{3}=\boxed{\fr
 
 ---
 
-# Understanding a signal through waves
-
-![w:1120 Two sinusoidal components and their sum](assets/wave-components-80.svg)
-
-**Can a complicated signal hide simpler oscillations?**
-
-<!-- A finite sum of two waves is an illustration of superposition, not Riemann's explicit formula. -->
-
----
-
 <!-- _class: riemann-transform historical -->
 
 # Riemann (1859)
@@ -258,7 +248,17 @@ $
 \qquad x^{-s}=x^{-\sigma}\underbrace{e^{-it\log x}}_{\text{Fourier kernel}}
 $
 
-<!-- Riemann's 1859 formula uses the prime-power counting function J(x), not the Chebyshev function psi(x) on slide 7. The log of zeta here is the branch given by its Euler-product series for Re(s)>1. With u=log x the integral is the Fourier transform of J(e^u)e^{-sigma u} on u>=0. The displayed sinusoidal kernels are illustrative, not measured zeta data. The signal interpretation is a modern analogy; Riemann actually invoked Fourier inversion. -->
+<!-- Riemann's 1859 formula uses the prime-power counting function J(x), not the Chebyshev function psi(x) on slide 10. The log of zeta here is the branch given by its Euler-product series for Re(s)>1. With u=log x the integral is the Fourier transform of J(e^u)e^{-sigma u} on u>=0. The displayed sinusoidal kernels are illustrative, not measured zeta data. The signal interpretation is a modern analogy; Riemann actually invoked Fourier inversion. -->
+---
+
+# Understanding a signal through waves
+
+![w:1120 Two sinusoidal components and their sum](assets/wave-components-80.svg)
+
+**Can a complicated signal hide simpler oscillations?**
+
+<!-- A finite sum of two waves is an illustration of superposition, not Riemann's explicit formula. -->
+
 ---
 
 <!-- _class: zeta-zeros -->

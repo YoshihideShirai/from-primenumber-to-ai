@@ -10,7 +10,7 @@ Two 40-minute lessons. Speak from the diagrams, terms and equations rather than 
 | 3–8 | 2–4 | Prime challenge and arithmetic limits |
 | 8–13 | 5 | Gauss |
 | 13–18 | 6–7 | Euler |
-| 18–24 | 8–9 | Waves and Riemann |
+| 18–24 | 8–9 | Riemann and waves |
 | 24–30 | 10–12 | Explicit formula, paper, RH |
 | 30–37 | 13 | Discussion |
 | 37–40 | 13 | English feedback |
@@ -80,11 +80,7 @@ Read zeta as the name of the Greek letter and read the product as "the product o
 
 Point out the geometric series for 2 and 3. Select the terms for 2² and 3 to obtain 12⁻ˢ. Explain unique factorization and why each positive integer appears exactly once. The product and sum converge absolutely for Re(s)>1.
 
-## 8. Understanding a signal through waves
-
-Trace the first two curves and their sum. Relate to the listener’s signal processing or machine learning knowledge. This is a superposition analogy, not an actual prime-counting formula: the zero terms oscillate in log x with varying amplitudes.
-
-## 9. Riemann (1859)
+## 8. Riemann (1859)
 
 Speaking cues:
 
@@ -92,10 +88,14 @@ Speaking cues:
 - Riemann actually used a related weighted prime-power staircase $J(x)=\sum_{p^k\le x}1/k$. Its Mellin transform is $\log\zeta(s)/s$ for $\operatorname{Re}(s)>1$ (the logarithm defined by the Euler product).
 - Set $u=\log x$. Then $x^{-s}=e^{-\sigma u}e^{-itu}$. The integral becomes the Fourier transform of the exponentially weighted signal $J(e^u)e^{-\sigma u}$ for $u\ge0$, extended by zero for $u<0$. Fourier inversion recovers the staircase at continuity points, with the midpoint convention at jumps.
 - The center plot gives examples of oscillatory Fourier kernels. It is illustrative, not a plot of the zeta function or an exact spectrum.
-- Riemann used complex analysis and analytic continuation of zeta to connect the zeros with fluctuations in prime distribution. The next slide uses the related Chebyshev function $\psi(x)$, whose prime-power weights are $\log p$ rather than $1/k$.
+- Riemann used complex analysis and analytic continuation of zeta to connect the zeros with fluctuations in prime distribution. Slide 10 uses the related Chebyshev function $\psi(x)$, whose prime-power weights are $\log p$ rather than $1/k$.
 - The signal-processing viewpoint is a modern way to explain the mathematics, not a claim about Riemann's private historical motivation.
 
 Ask: "Does this remind you of Fourier analysis for a signal?"
+
+## 9. Understanding a signal through waves
+
+Trace the first two curves and their sum. Relate to the listener’s signal processing or machine learning knowledge. This is a superposition analogy, not an actual prime-counting formula: the zero terms oscillate in log x with varying amplitudes.
 
 ## 10. Prime distribution and zeta zeros
 
