@@ -108,7 +108,7 @@ Optional follow-up: Weil's theorem on the Riemann hypothesis for curves over fin
 Ask: "Can geometry reveal the structure of numbers?"
 
 
-## 10. Number theory across mathematical disciplines (5 min)
+## 10. Number theory across mathematical disciplines (4 min)
 
 Speaking cues:
 
@@ -203,7 +203,15 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 15. Discussion (10 min) and English feedback (5 min)
+## 15. The quest continues (1 min)
+
+- Recap how perspectives on arithmetic expanded through analysis and geometry, and how AI adds another research tool. These approaches complement one another.
+- Emphasize that AI research claims need verification and that proof remains essential.
+- Summarize in your own words in 30–60 seconds. Say “Thank you for listening” to end the presentation, then move to the discussion slide.
+
+Example closing: “We started with a simple question about prime numbers. New perspectives opened new ways to study them. AI may help us explore further, but proof remains essential.”
+
+## 16. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to share their impressions first. There is no right answer and no mathematical knowledge test. Follow their interests, ask why, and exchange your own views rather than covering every prompt.
 
@@ -234,11 +242,11 @@ English feedback (5 min):
 
 Ask the teacher to comment on the clarity of my explanation, suggest more natural phrasing, and point out any vocabulary or grammar worth practising. Try explaining one key idea again using the feedback.
 
-## 16. References (after the lesson)
+## 17. References (after the lesson)
 
 Share the linked sources for further reading, including the research-status and verification notes.
 
-## 17. This presentation on GitHub (brief introduction)
+## 18. This presentation on GitHub (brief introduction)
 
 - Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
 - Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.

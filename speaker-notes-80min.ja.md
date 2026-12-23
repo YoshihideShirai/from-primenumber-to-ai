@@ -19,10 +19,11 @@
 | 49–55 | 17–18 | 研究分野と自身の経験 |
 | 55–62 | 19–21 | AI研究、テンソル幾何学と計算量 |
 | 62–67 | 22–24 | 発見・形式検証・実演 |
-| 67–70 | 25 | Rattle |
-| 70–77 | 26 | 質疑 |
-| 77–80 | 26 | 英語フィードバック |
-| レッスン後 | 27–28 | 参考文献・GitHub |
+| 67–69 | 25 | Rattle |
+| 69–70 | 26 | 締めくくり |
+| 70–77 | 27 | 質疑 |
+| 77–80 | 27 | 英語フィードバック |
+| レッスン後 | 28–29 | 参考文献・GitHub |
 
 ## 1. 素数から人工知能へ（第1部）
 
@@ -338,7 +339,17 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > Could AI-generated software become more trustworthy if it comes with a machine-checked proof?
 
-## 26. ディスカッション
+## 26. 数の謎への挑戦は続く
+
+- 算術から解析・幾何学へと研究の視点が広がり、AIが新たな研究の道具として加わったという全体の流れを振り返る。これらの手法は互いを置き換えるものではない。
+- AIの研究成果は検証が必要であり、証明の重要性は変わらないと結ぶ。
+- 自分の言葉で30〜60秒でまとめ、最後に「Thank you for listening.」と言ってプレゼンを終了する。次のスライドから質疑応答に移る。
+
+英語の表現例：
+
+> We started with a simple question about prime numbers. New perspectives opened new ways to study them. AI may help us explore further, but proof remains essential.
+
+## 27. ディスカッション
 
 まず先生の感想や意見を聞く。数学の知識を試す場ではなく、正解のない会話として進める。すべての問いを網羅せず、先生の興味に合わせて話を広げる。以下はその場で会話を組み立てるためのヒント。
 
@@ -373,11 +384,11 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 最後3分：一つ言い直し、次の練習目標を決める。
 
-## 27. 参考文献
+## 28. 参考文献
 
 さらに読みたい資料としてスライドのリンクを共有する。近年の研究の主張や検証状況の詳細は [references.md](references.md) も参照。
 
-## 28. GitHubリポジトリの紹介
+## 29. GitHubリポジトリの紹介
 
 - [リポジトリ](https://github.com/YoshihideShirai/from-primenumber-to-ai)を開き、英語版と日本語版のスライド、Markdownソース、発表者ノート、参考文献がまとまっていることを示す。
 - MarpでMarkdownをHTMLスライドに変換し、GitHub ActionsでビルドしてGitHub Pagesで公開する。

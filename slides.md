@@ -32,6 +32,12 @@ style: |
   section.cover h1 { color: #fbfaf6; font-size: 65px; line-height: 1.06; max-width: 690px; margin: 0 0 22px; letter-spacing: -0.02em; }
   section.cover h2 { color: #a9ded5; font-size: 32px; line-height: 1.2; font-weight: normal; margin: 0; }
   section.cover p { color: #cbdce2; font-size: 25px; position: absolute; left: 80px; bottom: 55px; margin: 0; }
+  section.closing { background: #102536; color: #fbfaf6; justify-content: flex-start; padding: 350px 80px 64px; }
+  section.closing h1 { color: #fbfaf6; font-size: 65px; line-height: 1.08; margin: 0 0 24px; letter-spacing: -0.02em; }
+  section.closing h2 { color: #efbf72; font-size: 32px; font-weight: normal; line-height: 1.3; margin: 0 0 18px; }
+  section.closing p { color: #a9ded5; font-size: 31px; line-height: 1.3; margin: 0; }
+  section.closing p:last-of-type { color: #cbdce2; font-size: 25px; position: absolute; left: 80px; bottom: 55px; margin: 0; }
+  section.closing::after { color: #cbdce2; }
   section.foundation h1 { margin-bottom: 28px; }
   section.foundation table { display: table; width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 12px 0; margin: 0 0 4px; text-align: center; font-size: 26px; }
   section.foundation th { background: #183b50; color: #fbfaf6; border: 0; font-size: 34px; padding: 12px 8px; }
@@ -383,6 +389,20 @@ Anthropic research preview (December 2026)
 *Research preview, not for production use. Guarantees depend on assumptions.*
 
 <!-- Rattle's backend theorem applies to the formal MIR semantics and executable of programs without foreign code, with environmental assumptions. The source-to-MIR frontend is trusted for correctness; AnTT is not Lean and is currently unverified. Anthropic reports checking a translated Lean proof of GRH, which has not been peer-reviewed. --> 
+
+---
+
+<!-- _class: closing -->
+
+![bg](assets/cover-primes-zeros.svg)
+
+# The quest continues
+
+## Arithmetic → Analysis → Geometry → AI-assisted research
+
+New tools for discovery. Proof remains essential.
+
+Thank you for listening.
 
 ---
 

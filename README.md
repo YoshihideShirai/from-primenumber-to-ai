@@ -25,11 +25,12 @@ For the first deployment, open **Settings → Pages → Build and deployment**, 
 | 2–6 | 2–3 | Prime numbers and the limits of elementary methods |
 | 6–14 | 4–8 | Gauss, Euler and Riemann |
 | 14–16 | 9 | From arithmetic to geometry |
-| 16–21 | 10 | Connections across disciplines, personal experience and AI research directions |
-| 21–25 | 11–14 | AI research, tensor geometry, Lean and Rattle |
-| 25–35 | 15 | Questions and discussion |
-| 35–40 | 15 | English feedback |
-| After the lesson | 16–17 | References and presentation repository |
+| 16–20 | 10 | Connections across disciplines, personal experience and AI research directions |
+| 20–24 | 11–14 | AI research, tensor geometry, Lean and Rattle |
+| 24–25 | 15 | Closing |
+| 25–35 | 16 | Questions and discussion |
+| 35–40 | 16 | English feedback |
+| After the lesson | 17–18 | References and presentation repository |
 
 The listener is encouraged to interrupt with questions. Shorten the mathematical details if the discussion takes longer than expected.
 
@@ -40,9 +41,10 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 | 0–30 | 1–12 | Part I: primes, limits of arithmetic, Gauss, Euler, Riemann, waves and RH |
 | 30–40 | 13 | Discussion (7 min) and feedback (3 min) |
 | 40–55 | 14–18 | Part II: recap, geometry, finite-field point counting, personal research |
-| 55–70 | 19–25 | AI research, tensor geometry and complexity, discovery vs. verification, Lean demo and Rattle |
-| 70–80 | 26 | Discussion (7 min) and feedback (3 min) |
-| After class | 27–28 | References and GitHub |
+| 55–69 | 19–25 | AI research, tensor geometry and complexity, discovery vs. verification, Lean demo and Rattle |
+| 69–70 | 26 | Closing |
+| 70–80 | 27 | Discussion (7 min) and feedback (3 min) |
+| After class | 28–29 | References and GitHub |
 
 The 80-minute lesson uses the same narrative in two parts, with extra interactive examples. The [speaker notes](speaker-notes-80min.md) give detailed timing. The slides remain minimal so the presenter can speak spontaneously.
 

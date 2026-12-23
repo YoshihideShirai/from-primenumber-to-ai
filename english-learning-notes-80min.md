@@ -14,7 +14,8 @@ Speak from visual cues, not a memorized script. Adapt the level of detail to the
 | 14–16 | Recap, then explain abstraction with a point-counting example |
 | 17–18 | Describe genuine personal experience and motivation |
 | 19–25 | Qualify claims and explain a live technical demonstration |
-| 26 | Express a reasoned opinion and ask for the teacher's view |
+| 26 | Summarize the central message in your own words and thank the listener |
+| 27 | Express a reasoned opinion and ask for the teacher's view |
 
 ## Useful expressions
 

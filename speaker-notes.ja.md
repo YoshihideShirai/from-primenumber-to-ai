@@ -151,7 +151,7 @@ $\zeta$ はギリシャ文字の zeta、積は “the product over all primes”
 > Can geometry reveal the structure of numbers?
 
 
-## 10. 数論と数学の諸分野（5分）
+## 10. 数論と数学の諸分野（4分）
 
 説明のポイント：
 
@@ -258,7 +258,17 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > Could AI-generated software become more trustworthy if it comes with a machine-checked proof?
 
-## 15. ディスカッション（10分）と英語のフィードバック（5分）
+## 15. 数の謎への挑戦は続く（1分）
+
+- 算術から解析・幾何学へと研究の視点が広がり、AIが新たな研究の道具として加わったという全体の流れを振り返る。これらの手法は互いを置き換えるものではない。
+- AIの研究成果は検証が必要であり、証明の重要性は変わらないと結ぶ。
+- 自分の言葉で30〜60秒でまとめ、最後に「Thank you for listening.」と言ってプレゼンを終了する。次のスライドから質疑応答に移る。
+
+英語の表現例：
+
+> We started with a simple question about prime numbers. New perspectives opened new ways to study them. AI may help us explore further, but proof remains essential.
+
+## 16. ディスカッション（10分）と英語のフィードバック（5分）
 
 まず先生の感想や意見を聞く。数学の知識を試す場ではなく、正解のない会話として進める。すべての問いを網羅せず、先生の興味に合わせて話を広げる。以下はその場で会話を組み立てるためのヒント。
 
@@ -291,11 +301,11 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 説明が分かりやすかったか、より自然な言い回しは何か、練習すべき語彙・文法はあるかを先生に聞く。フィードバックを使って、重要な考え方を一つ、もう一度自分の英語で説明する。
 
-## 16. 参考文献（レッスン後）
+## 17. 参考文献（レッスン後）
 
 さらに読みたい資料としてスライドのリンクを共有する。近年の研究の主張や検証状況の詳細は [references.md](references.md) も参照。
 
-## 17. このプレゼンテーションのGitHub（短い紹介）
+## 18. このプレゼンテーションのGitHub（短い紹介）
 
 - [リポジトリ](https://github.com/YoshihideShirai/from-primenumber-to-ai)を開き、英語版と日本語版のスライド、Markdownソース、発表者ノート、参考文献がまとまっていることを示す。
 - MarpでMarkdownをHTMLスライドに変換し、GitHub ActionsでビルドしてGitHub Pagesで公開する。

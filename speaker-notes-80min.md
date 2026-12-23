@@ -19,10 +19,11 @@ Two 40-minute lessons. Speak from the diagrams, terms and equations rather than 
 | 49–55 | 17–18 | Research fields and personal experience |
 | 55–62 | 19–21 | AI research, tensor geometry and complexity |
 | 62–67 | 22–24 | Discovery, verification, demo |
-| 67–70 | 25 | Rattle |
-| 70–77 | 26 | Discussion |
-| 77–80 | 26 | English feedback |
-| After class | 27–28 | References and GitHub |
+| 67–69 | 25 | Rattle |
+| 69–70 | 26 | Closing |
+| 70–77 | 27 | Discussion |
+| 77–80 | 27 | English feedback |
+| After class | 28–29 | References and GitHub |
 
 ## 1. From Prime Numbers to Artificial Intelligence — Part I
 
@@ -283,7 +284,15 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 26. Discussion
+## 26. The quest continues
+
+- Recap how perspectives on arithmetic expanded through analysis and geometry, and how AI adds another research tool. These approaches complement one another.
+- Emphasize that AI research claims need verification and that proof remains essential.
+- Summarize in your own words in 30–60 seconds. Say “Thank you for listening” to end the presentation, then move to the discussion slide.
+
+Example closing: “We started with a simple question about prime numbers. New perspectives opened new ways to study them. AI may help us explore further, but proof remains essential.”
+
+## 27. Discussion
 
 Invite the teacher to share their impressions first. There is no right answer and no mathematical knowledge test. Follow their interests, ask why, and exchange your own views rather than covering every prompt.
 
@@ -316,11 +325,11 @@ Ask the teacher to comment on the clarity of my explanation, suggest more natura
 
 Reserve the last three minutes for one re-explanation and a next-session goal.
 
-## 27. References
+## 28. References
 
 Share the linked sources for further reading, including the research-status and verification notes.
 
-## 28. This presentation on GitHub
+## 29. This presentation on GitHub
 
 - Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
 - Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.
