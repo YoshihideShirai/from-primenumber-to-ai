@@ -115,9 +115,11 @@ style: |
   section.riemann-transform h2 { margin: 8px 0; font-size: 32px; }
   section.riemann-transform p { margin: 8px 0; font-size: 29px; }
   section::after { color: #647781; font-size: 19px; }
-  section.part-divider { background: #102536; color: #fbfaf6; }
-  section.part-divider h1 { color: #efbf72; font-size: 42px; margin-bottom: 16px; }
-  section.part-divider h2 { color: #fbfaf6; font-size: 57px; max-width: 750px; margin: 0 0 30px; }
+  section.part-divider { background: #102536; color: #fbfaf6; justify-content: flex-start; padding: 340px 80px 48px; }
+  section.part-divider h1 { color: #efbf72; font-size: 36px; margin: 0 0 12px; }
+  section.part-divider h2 { color: #fbfaf6; font-size: 57px; max-width: 750px; line-height: 1.06; margin: 0 0 18px; }
+  section.part-divider p { font-size: 28px; margin: 6px 0; }
+  section.part-divider::after { color: #cbdce2; }
   section.part-divider strong { color: #a9ded5; }
 ---
 
@@ -330,6 +332,8 @@ Clarity, vocabulary, one re-explanation
 ---
 
 <!-- _class: part-divider -->
+
+![bg](assets/cover-primes-zeros.svg)
 
 # Part II
 
