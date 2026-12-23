@@ -114,7 +114,7 @@ style: |
   section::after { color: #647781; font-size: 19px; }
   section.part-divider { background: #102536; color: #fbfaf6; }
   section.part-divider h1 { color: #efbf72; font-size: 42px; margin-bottom: 16px; }
-  section.part-divider h2 { color: #fbfaf6; font-size: 57px; margin: 0 0 30px; }
+  section.part-divider h2 { color: #fbfaf6; font-size: 57px; max-width: 750px; margin: 0 0 30px; }
   section.part-divider strong { color: #a9ded5; }
 ---
 
