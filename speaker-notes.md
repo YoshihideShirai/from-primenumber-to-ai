@@ -197,14 +197,14 @@ Ask: "Could AI-generated software become more trustworthy if it comes with a mac
 
 ## 16. Discussion (10 min) and English feedback (5 min)
 
-Invite the teacher to ask questions first. Follow their interests rather than trying to cover every prompt. Use the keywords below to build answers spontaneously; they are not a script.
+Invite the teacher to share their impressions first. There is no right answer and no mathematical knowledge test. Follow their interests, ask why, and exchange your own views rather than covering every prompt.
 
 | Discussion prompt | Optional follow-up cues |
 |---|---|
-| What surprised you most about the mathematics? | Simple objects, irregular primes, Fourier analysis, different perspectives; ask which connection was unexpected. |
-| Can AI discover genuinely new mathematical ideas? | Discovery vs. verification, changing representation, human creativity, choice of research questions. Ask for an example or a counterexample. |
-| When would you trust a machine-checked proof? | Precise statement, assumptions, proof checker, independent review, human understanding. What would make you change your mind? |
-| How could formal verification change AI-generated software? | Specification, implementation, contracts, verified backend, safety limits. Relate to my experience as a software engineer if useful. |
+| Which part of the story did you find most interesting? | Ask what stood out and why. Offer your own perspective and invite curiosity. |
+| How do you feel about AI making new discoveries? | Explore excitement, concerns and expectations. Ask for a concrete example. |
+| What would make you trust an AI-generated result more? | Ask what evidence or checks the teacher would find reassuring in daily life. Relate to Lean if useful. |
+| How has AI affected the way you teach or learn? | Invite the teacher to share classroom or learning experiences, then compare them with your work as an engineer. |
 
 Possible questions from the teacher (optional):
 

@@ -410,10 +410,10 @@ Anthropic research preview (December 2026)
 
 # Discussion
 
-- What surprised you most about the mathematics?
-- Can AI discover genuinely new mathematical ideas?
-- When would you trust a machine-checked proof?
-- How could formal verification change AI-generated software?
+- Which part of the story did you find most interesting?
+- How do you feel about AI making new discoveries?
+- What would make you trust an AI-generated result more?
+- How has AI affected the way you teach or learn?
 
 ## English feedback
 

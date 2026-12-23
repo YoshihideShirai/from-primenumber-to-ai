@@ -319,9 +319,9 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 
 # Discussion: primes and analysis
 
-- Why study distributions rather than individual primes?
-- Why do complex numbers appear?
-- What would RH tell us about primes?
+- What surprised you most about prime numbers?
+- What did you find interesting about Riemann's approach?
+- Has this story changed how you see mathematics?
 
 ## English feedback
 
@@ -542,10 +542,10 @@ Anthropic research preview (December 2026)
 
 # Discussion
 
-- What surprised you most about the mathematics?
-- Can AI discover genuinely new mathematical ideas?
-- When would you trust a machine-checked proof?
-- How could formal verification change AI-generated software?
+- Which part of the story did you find most interesting?
+- How do you feel about AI making new discoveries?
+- What would make you trust an AI-generated result more?
+- How has AI affected the way you teach or learn?
 
 ## English feedback
 
