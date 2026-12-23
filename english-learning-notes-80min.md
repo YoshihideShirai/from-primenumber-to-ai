@@ -13,8 +13,8 @@ Speak from visual cues, not a memorized script. Adapt the level of detail to the
 | 13 | Summarize in 60 seconds and invite questions |
 | 14–16 | Recap, then explain abstraction with a point-counting example |
 | 17–19 | Describe genuine personal experience and motivation |
-| 20–25 | Qualify claims and explain a live technical demonstration |
-| 26 | Express a reasoned opinion and ask for the teacher's view |
+| 20–27 | Qualify claims and explain a live technical demonstration |
+| 28 | Express a reasoned opinion and ask for the teacher's view |
 
 ## Useful expressions
 

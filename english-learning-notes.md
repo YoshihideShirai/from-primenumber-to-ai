@@ -21,10 +21,10 @@ The original lesson plan in the README is 25 minutes of explanation, 10 minutes 
 | 0–2 min | Explain the learning goal and introduce the topic. |
 | 2–10 min | Slides 2–8: primes, Gauss, Euler and Riemann. Use the graphs; skip technical details unless asked. |
 | 10–15 min | Slides 9–11: geometry, connections across mathematics and your own experience. |
-| 15–20 min | Slides 12–15: AI research, Lean and Rattle. Prioritize the teacher's interests. |
-| 20–35 min | Slide 16: interactive discussion. Return to any slide if useful. |
-| 35–40 min | Slide 16: feedback and one short re-explanation. |
-| After class | Slides 17–18: share references and the GitHub repository; record useful expressions. |
+| 15–20 min | Slides 12–16: AI research, tensor geometry, Lean and Rattle. Prioritize the teacher's interests. |
+| 20–35 min | Slide 17: interactive discussion. Return to any slide if useful. |
+| 35–40 min | Slide 17: feedback and one short re-explanation. |
+| After class | Slides 18–19: share references and the GitHub repository; record useful expressions. |
 
 Try telling the teacher at the start:
 

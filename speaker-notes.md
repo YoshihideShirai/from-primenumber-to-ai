@@ -155,7 +155,16 @@ Do not invent an institution, thesis, supervisor or research result.
 
 Speaking cue: "What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied."
 
-## 13. AI and mathematical research (2 min)
+## 13. From computational complexity to number theory (1 min)
+
+- In the November 24, 2026 preprint, OpenAI places tensor indices at geometric sites and describes the cost of shared information using distances and related quantities.
+- Left: the companion matrix multiplication paper claims that the optimal exponent is $9/4$. Right: the December arithmetic tensor geometry preprint applies related ideas over number fields and their completions, underpinning reported number-theoretic results. The diagram indicates a research connection, not a derivation of one theorem from another. The zeros are schematic.
+- Relate matrix multiplication to the teacher's familiarity with machine learning. Distinguish theoretical complexity from practical speed. Lead into the reported number theory results.
+- Sources: [Euclidean tensor geometry](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md), [matrix multiplication](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md), [arithmetic tensor geometry](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md), [Bryant and Tupper's related research](https://arxiv.org/abs/2612.34058).
+
+Useful phrase: "Interestingly, the same geometric ideas appear in both computational complexity and number theory."
+
+## 14. AI and mathematical research (1 min)
 
 Speaking cues:
 
@@ -169,7 +178,7 @@ Speaking cues:
 
 Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
 
-## 14. Lean: checking a mathematical proof (1 min)
+## 15. Lean: checking a mathematical proof (1 min)
 
 Speaking cues:
 
@@ -182,7 +191,7 @@ Speaking cues:
 
 Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
 
-## 15. Rattle: from proofs to software (brief introduction)
+## 16. Rattle: from proofs to software (brief introduction)
 
 Speaking cues:
 
@@ -195,7 +204,7 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 16. Discussion (10 min) and English feedback (5 min)
+## 17. Discussion (10 min) and English feedback (5 min)
 
 Invite the teacher to share their impressions first. There is no right answer and no mathematical knowledge test. Follow their interests, ask why, and exchange your own views rather than covering every prompt.
 
@@ -226,11 +235,11 @@ English feedback (5 min):
 
 Ask the teacher to comment on the clarity of my explanation, suggest more natural phrasing, and point out any vocabulary or grammar worth practising. Try explaining one key idea again using the feedback.
 
-## 17. References (after the lesson)
+## 18. References (after the lesson)
 
 Share the linked sources for further reading, including the research-status and verification notes.
 
-## 18. This presentation on GitHub (brief introduction)
+## 19. This presentation on GitHub (brief introduction)
 
 - Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
 - Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.

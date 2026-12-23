@@ -87,6 +87,10 @@ style: |
   section.geometry-motivation th { background: #183b50; color: #fbfaf6; padding: 9px 5px; border: 0; font-size: 24px; }
   section.geometry-motivation td { background: #e8efed; border: 0; padding: 8px 5px; }
   section.geometry-motivation p { text-align: center; margin: 10px 0 0; font-size: 30px; }
+  section.tensor-bridge, section.matrix-exponent { padding: 42px 80px; }
+  section.tensor-bridge h1, section.matrix-exponent h1 { margin-bottom: 14px; font-size: 43px; }
+  section.tensor-bridge p, section.matrix-exponent p { margin: 9px 0; }
+  section.tensor-bridge p:last-of-type, section.matrix-exponent p:last-of-type { font-size: 23px; color: #647781; }
   section.ai-results { padding-top: 44px; padding-bottom: 44px; }
   section.ai-results h1 { margin-bottom: 13px; }
   section.ai-results h2 { font-size: 32px; margin: 12px 0 5px; }
@@ -352,6 +356,16 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 **Integers: elementary arithmetic** $\quad \ldots,-2,-1,0,1,2,\ldots$
 
 <!-- Conceptual map of research approaches, not a formal hierarchy of mathematical disciplines. The OpenAI label identifies a preprint research direction, not independent acceptance of its results or a derivation from absolute mathematics. -->
+
+---
+
+<!-- _class: tensor-bridge -->
+
+# From computational complexity to number theory
+
+![w:1120 Euclidean tensor geometry links computational complexity and number theory](assets/tensor-geometry-bridge.svg)
+
+*Reported preprint results, subject to independent review.*
 
 ---
 

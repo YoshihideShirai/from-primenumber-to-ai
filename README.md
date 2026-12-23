@@ -26,10 +26,10 @@ For the first deployment, open **Settings → Pages → Build and deployment**, 
 | 6–14 | 4–8 | Gauss, Euler and Riemann |
 | 14–16 | 9 | From arithmetic to geometry |
 | 16–20 | 10–11 | Connections across disciplines and personal experience |
-| 20–25 | 12–15 | AI research, Lean and Rattle |
-| 25–35 | 16 | Questions and discussion |
-| 35–40 | 16 | English feedback |
-| After the lesson | 17–18 | References and presentation repository |
+| 20–25 | 12–16 | AI research, tensor geometry, Lean and Rattle |
+| 25–35 | 17 | Questions and discussion |
+| 35–40 | 17 | English feedback |
+| After the lesson | 18–19 | References and presentation repository |
 
 The listener is encouraged to interrupt with questions. Shorten the mathematical details if the discussion takes longer than expected.
 
@@ -40,9 +40,9 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 | 0–30 | 1–12 | Part I: primes, limits of arithmetic, Gauss, Euler, Riemann, waves and RH |
 | 30–40 | 13 | Discussion (7 min) and feedback (3 min) |
 | 40–55 | 14–19 | Part II: recap, geometry, finite-field point counting, personal research |
-| 55–70 | 20–25 | AI research, discovery vs. verification, Lean demo and Rattle |
-| 70–80 | 26 | Discussion (7 min) and feedback (3 min) |
-| After class | 27–28 | References and GitHub |
+| 55–70 | 20–27 | AI research, tensor geometry and complexity, discovery vs. verification, Lean demo and Rattle |
+| 70–80 | 28 | Discussion (7 min) and feedback (3 min) |
+| After class | 29–30 | References and GitHub |
 
 The 80-minute lesson uses the same narrative in two parts, with extra interactive examples. The [speaker notes](speaker-notes-80min.md) give detailed timing. The slides remain minimal so the presenter can speak spontaneously.
 

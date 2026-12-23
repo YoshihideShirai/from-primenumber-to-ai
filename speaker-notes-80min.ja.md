@@ -17,12 +17,12 @@
 | 40–43 | 14 | 振り返り |
 | 43–49 | 15–16 | 幾何学 |
 | 49–55 | 17–19 | 研究分野と自身の経験 |
-| 55–62 | 20–21 | AI研究 |
-| 62–67 | 22–24 | 発見・形式検証・実演 |
-| 67–70 | 25 | Rattle |
-| 70–77 | 26 | 質疑 |
-| 77–80 | 26 | 英語フィードバック |
-| レッスン後 | 27–28 | 参考文献・GitHub |
+| 55–62 | 20–23 | AI研究、テンソル幾何学と計算量 |
+| 62–67 | 24–26 | 発見・形式検証・実演 |
+| 67–70 | 27 | Rattle |
+| 70–77 | 28 | 質疑 |
+| 77–80 | 28 | 英語フィードバック |
+| レッスン後 | 29–30 | 参考文献・GitHub |
 
 ## 1. 素数から人工知能へ（第1部）
 
@@ -264,7 +264,25 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied.
 
-## 21. AIと数学研究
+## 21. 計算量理論から数論へ
+
+- 2026年11月24日のOpenAIのユークリッド・テンソル幾何学では、テンソルの添字を幾何学的な点に配置し、情報を共有するコストを距離などで表すという方法が提案された。
+- 左：行列乗算の計算量の最適な指数が $9/4$ だと主張。右：12月版の数論的テンソル幾何学は、関連する考え方を数体とその完備化に適用する。ゼータ関数などの成果の主張につながる。図は概念的な関係を示すもので、各定理の証明や直接の導出を示すものではない。零点の図は臨界線の模式図。
+- 行列乗算は機械学習でもなじみ深い。理論的な計算量の成果と実際の処理速度を区別し、次の数論の成果につなげる。
+- 出典：[ユークリッド・テンソル幾何学](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md)、[行列乗算](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md)、[数論的テンソル幾何学](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md)、[Bryant・Tupperの関連研究](https://arxiv.org/abs/2612.34058)。
+
+> Interestingly, the same geometric ideas appear in both computational complexity and number theory.
+
+## 22. 行列はどこまで速く掛け算できるか？
+
+- 行列のサイズを $n\times n$ とする。素朴な計算は $n^2$ 個の出力それぞれに約 $n$ 回の演算が必要なので指数は3。理論上の下限は2。
+- $\omega$ は、算術演算数が $O(n^r)$ となる指数 $r$ の下限（infimum）。OpenAIのプレプリントは任意の体上で $\omega=9/4$ を主張する。形式化の対象は除算なしの形式多項式回路であり、独立検証の状況は別途確認する。指数が厳密に $9/4$ の実用アルゴリズムやGPU上での速さを保証するものではない。
+- 機械学習と科学技術計算との接点を示す。聞き手に感想を聞く。
+- 出典：[行列乗算のプレプリント](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md)。
+
+> Were you surprised that geometry could help us understand the limits of computation?
+
+## 23. AIと数学研究
 
 説明のポイント：
 
@@ -282,11 +300,11 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 ここからLeanの説明につなげる。
 
-## 22. 発見と検証
+## 24. 発見と検証
 
 証明候補の発見、形式化、検証、意図した数学の問題に対応しているかの確認を区別。カーネルは形式化された命題を仮定の下で検査するが、元の予想との一致を自動で保証しない。
 
-## 23. Lean：形式検証
+## 25. Lean：形式検証
 
 説明のポイント：
 
@@ -301,11 +319,11 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > If AI can generate a proof and Lean can verify it, what role should mathematicians play?
 
-## 24. Leanの実演
+## 26. Leanの実演
 
 [Lean playground](https://live.lean-lang.org/) に[デモ](examples/lean-demo.lean)を貼り付け、`#print axioms`を見る。証明を`rfl`に変えると任意のa,bでは失敗することを確認し、戻す。既知の補題の使用でありAIによる新発見ではない。接続できない場合はスライドで説明。
 
-## 25. Rattle：証明からソフトウェアへ
+## 27. Rattle：証明からソフトウェアへ
 
 説明のポイント：
 
@@ -320,7 +338,7 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > Could AI-generated software become more trustworthy if it comes with a machine-checked proof?
 
-## 26. ディスカッション
+## 28. ディスカッション
 
 まず先生の感想や意見を聞く。数学の知識を試す場ではなく、正解のない会話として進める。すべての問いを網羅せず、先生の興味に合わせて話を広げる。以下はその場で会話を組み立てるためのヒント。
 
@@ -355,11 +373,11 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 最後3分：一つ言い直し、次の練習目標を決める。
 
-## 27. 参考文献
+## 29. 参考文献
 
 さらに読みたい資料としてスライドのリンクを共有する。近年の研究の主張や検証状況の詳細は [references.md](references.md) も参照。
 
-## 28. GitHubリポジトリの紹介
+## 30. GitHubリポジトリの紹介
 
 - [リポジトリ](https://github.com/YoshihideShirai/from-primenumber-to-ai)を開き、英語版と日本語版のスライド、Markdownソース、発表者ノート、参考文献がまとまっていることを示す。
 - MarpでMarkdownをHTMLスライドに変換し、GitHub ActionsでビルドしてGitHub Pagesで公開する。

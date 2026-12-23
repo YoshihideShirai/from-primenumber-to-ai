@@ -17,12 +17,12 @@ Two 40-minute lessons. Speak from the diagrams, terms and equations rather than 
 | 40–43 | 14 | Recap |
 | 43–49 | 15–16 | Geometry |
 | 49–55 | 17–19 | Research fields and personal experience |
-| 55–62 | 20–21 | AI research |
-| 62–67 | 22–24 | Discovery, verification, demo |
-| 67–70 | 25 | Rattle |
-| 70–77 | 26 | Discussion |
-| 77–80 | 26 | English feedback |
-| After class | 27–28 | References and GitHub |
+| 55–62 | 20–23 | AI research, tensor geometry and complexity |
+| 62–67 | 24–26 | Discovery, verification, demo |
+| 67–70 | 27 | Rattle |
+| 70–77 | 28 | Discussion |
+| 77–80 | 28 | English feedback |
+| After class | 29–30 | References and GitHub |
 
 ## 1. From Prime Numbers to Artificial Intelligence — Part I
 
@@ -217,7 +217,25 @@ Choose one genuine personal memory: a question, an unexpected connection, or why
 
 Speaking cue: "What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied."
 
-## 21. AI and mathematical research
+## 21. From computational complexity to number theory
+
+- In the November 24, 2026 preprint, OpenAI places tensor indices at geometric sites and describes the cost of shared information using distances and related quantities.
+- Left: the companion matrix multiplication paper claims that the optimal exponent is $9/4$. Right: the December arithmetic tensor geometry preprint applies related ideas over number fields and their completions, underpinning reported number-theoretic results. The diagram indicates a research connection, not a derivation of one theorem from another. The zeros are schematic.
+- Relate matrix multiplication to the teacher's familiarity with machine learning. Distinguish theoretical complexity from practical speed. Lead into the reported number theory results.
+- Sources: [Euclidean tensor geometry](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md), [matrix multiplication](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md), [arithmetic tensor geometry](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md), [Bryant and Tupper's related research](https://arxiv.org/abs/2612.34058).
+
+Useful phrase: "Interestingly, the same geometric ideas appear in both computational complexity and number theory."
+
+## 22. How fast can we multiply matrices?
+
+- There are $n^2$ output entries in the product of two $n\times n$ matrices. The usual algorithm uses about $n$ operations per entry, giving exponent 3. The theoretical lower bound is 2.
+- $\omega$ is the infimum of exponents $r$ permitting $O(n^r)$ arithmetic operations. OpenAI's preprint claims $\omega=9/4$ over every field. Its reported Lean scope is division-free circuits computing formal polynomial identities. This does not establish independent acceptance, an exact $O(n^{9/4})$ algorithm, or a practical GPU speedup.
+- Connect to machine learning and scientific computing. Ask for the teacher's impression rather than a mathematical answer.
+- Source: [matrix multiplication preprint](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md).
+
+Ask: "Were you surprised that geometry could help us understand the limits of computation?"
+
+## 23. AI and mathematical research
 
 Speaking cues:
 
@@ -231,11 +249,11 @@ Speaking cues:
 
 Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
 
-## 22. Discovery vs. verification
+## 24. Discovery vs. verification
 
 Distinguish proposing a proof, formalizing it, checking it, and judging whether it solves the intended mathematical problem. A kernel checks a formal statement under its assumptions; it does not automatically establish that the statement matches the informal conjecture. Ask which stage AI is best at.
 
-## 23. Lean: formal verification
+## 25. Lean: formal verification
 
 Speaking cues:
 
@@ -248,11 +266,11 @@ Speaking cues:
 
 Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
 
-## 24. Live demonstration: Lean
+## 26. Live demonstration: Lean
 
 Open [Lean playground](https://live.lean-lang.org/), paste [demo](examples/lean-demo.lean), and inspect `#print axioms`. Replace `exact Nat.add_comm a b` with `rfl`, observe failure for arbitrary a and b, then restore it. Explain this uses a known lemma, not a new AI discovery. If live access fails, use the code on the slide.
 
-## 25. Rattle: from proofs to software
+## 27. Rattle: from proofs to software
 
 Speaking cues:
 
@@ -265,7 +283,7 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 26. Discussion
+## 28. Discussion
 
 Invite the teacher to share their impressions first. There is no right answer and no mathematical knowledge test. Follow their interests, ask why, and exchange your own views rather than covering every prompt.
 
@@ -298,11 +316,11 @@ Ask the teacher to comment on the clarity of my explanation, suggest more natura
 
 Reserve the last three minutes for one re-explanation and a next-session goal.
 
-## 27. References
+## 29. References
 
 Share the linked sources for further reading, including the research-status and verification notes.
 
-## 28. This presentation on GitHub
+## 30. This presentation on GitHub
 
 - Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
 - Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.

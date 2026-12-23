@@ -49,6 +49,10 @@ jobs:
           test -s dist/assets/wave-components-80.svg
           test -s dist/assets/finite-field-80.svg
           test -s dist/assets/finite-field-80-ja.svg
+          test -s dist/assets/tensor-geometry-bridge.svg
+          test -s dist/assets/tensor-geometry-bridge-ja.svg
+          test -s dist/assets/matrix-multiplication-exponent.svg
+          test -s dist/assets/matrix-multiplication-exponent-ja.svg
           # Fingerprint image URLs so browsers/CDNs never reuse an older asset.
           node <<'NODE'
           const fs = require('node:fs');

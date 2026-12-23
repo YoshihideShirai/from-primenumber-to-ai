@@ -201,7 +201,16 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied.
 
-## 13. AIと数学研究（2分）
+## 13. 計算量理論から数論へ（1分）
+
+- 2026年11月24日のOpenAIのユークリッド・テンソル幾何学では、テンソルの添字を幾何学的な点に配置し、情報を共有するコストを距離などで表すという方法が提案された。
+- 左：行列乗算の計算量の最適な指数が $9/4$ だと主張。右：12月版の数論的テンソル幾何学は、関連する考え方を数体とその完備化に適用する。ゼータ関数などの成果の主張につながる。図は概念的な関係を示すもので、各定理の証明や直接の導出を示すものではない。零点の図は臨界線の模式図。
+- 行列乗算は機械学習でもなじみ深い。理論的な計算量の成果と実際の処理速度を区別し、次の数論の成果につなげる。
+- 出典：[ユークリッド・テンソル幾何学](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md)、[行列乗算](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md)、[数論的テンソル幾何学](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md)、[Bryant・Tupperの関連研究](https://arxiv.org/abs/2612.34058)。
+
+> Interestingly, the same geometric ideas appear in both computational complexity and number theory.
+
+## 14. AIと数学研究（1分）
 
 説明のポイント：
 
@@ -219,7 +228,7 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 ここからLeanの説明につなげる。
 
-## 14. Lean：数学の証明を検証する（1分）
+## 15. Lean：数学の証明を検証する（1分）
 
 説明のポイント：
 
@@ -234,7 +243,7 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > If AI can generate a proof and Lean can verify it, what role should mathematicians play?
 
-## 15. Rattle：証明からソフトウェアへ（短い紹介）
+## 16. Rattle：証明からソフトウェアへ（短い紹介）
 
 説明のポイント：
 
@@ -249,7 +258,7 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > Could AI-generated software become more trustworthy if it comes with a machine-checked proof?
 
-## 16. ディスカッション（10分）と英語のフィードバック（5分）
+## 17. ディスカッション（10分）と英語のフィードバック（5分）
 
 まず先生の感想や意見を聞く。数学の知識を試す場ではなく、正解のない会話として進める。すべての問いを網羅せず、先生の興味に合わせて話を広げる。以下はその場で会話を組み立てるためのヒント。
 
@@ -282,11 +291,11 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 説明が分かりやすかったか、より自然な言い回しは何か、練習すべき語彙・文法はあるかを先生に聞く。フィードバックを使って、重要な考え方を一つ、もう一度自分の英語で説明する。
 
-## 17. 参考文献（レッスン後）
+## 18. 参考文献（レッスン後）
 
 さらに読みたい資料としてスライドのリンクを共有する。近年の研究の主張や検証状況の詳細は [references.md](references.md) も参照。
 
-## 18. このプレゼンテーションのGitHub（短い紹介）
+## 19. このプレゼンテーションのGitHub（短い紹介）
 
 - [リポジトリ](https://github.com/YoshihideShirai/from-primenumber-to-ai)を開き、英語版と日本語版のスライド、Markdownソース、発表者ノート、参考文献がまとまっていることを示す。
 - MarpでMarkdownをHTMLスライドに変換し、GitHub ActionsでビルドしてGitHub Pagesで公開する。
