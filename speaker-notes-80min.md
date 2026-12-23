@@ -24,7 +24,7 @@ Two 40-minute lessons. Speak from the diagrams, terms and equations rather than 
 | 77–80 | 26 | English feedback |
 | After class | 27–28 | References and GitHub |
 
-## 1. From Prime Numbers to Artificial Intelligence
+## 1. From Prime Numbers to Artificial Intelligence — Part I
 
 "I studied mathematics at university, and recently I have seen some exciting developments in areas connected to my studies. Today, I'd like to explain why prime numbers are so interesting, how mathematicians have approached them, and how AI may change mathematical research."
 
@@ -132,7 +132,7 @@ Trivial zeros occur at the negative even integers (outside the figure). Distingu
 
 Give a 60-second summary without reading. Invite questions and let the teacher choose one of the three prompts. At 37 minutes, ask for one clarity correction and one more natural expression; re-explain the idea. If needed, skip technical details to protect discussion time.
 
-## 14. Part II
+## 14. From Prime Numbers to Artificial Intelligence — Part II
 
 Ask the teacher to recall two ideas from Part I. Restate the turning point: arithmetic → analysis → geometry. Explain that the second lesson explores your own connection and present-day approaches.
 

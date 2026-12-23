@@ -129,7 +129,7 @@ style: |
 
 ## Humanity's quest to understand numbers
 
-Yoshihide Shirai · 80-minute edition
+Yoshihide Shirai · Part I · 80-minute edition
 
 ---
 
@@ -326,7 +326,7 @@ Clarity, vocabulary, one re-explanation
 
 # Part II
 
-## From Geometry to Artificial Intelligence
+## From Prime Numbers to Artificial Intelligence
 
 **Recap:** primes, functions, zeros
 

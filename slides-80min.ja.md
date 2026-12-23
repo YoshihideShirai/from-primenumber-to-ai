@@ -129,7 +129,7 @@ style: |
 
 ## 人類は数の謎にどう挑んできたか
 
-Yoshihide Shirai · 80分（2コマ）
+Yoshihide Shirai · 第1部 · 80分（2コマ）
 
 ---
 
@@ -326,7 +326,7 @@ RHが成り立つなら： $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{
 
 # 第2部
 
-## 幾何学から人工知能へ
+## 素数から人工知能へ
 
 **振り返り：** 素数、関数、零点
 
