@@ -1,0 +1,314 @@
+# Speaker notes (80-minute edition)
+
+[日本語](speaker-notes-80min.ja.md) · [English training](english-learning-notes-80min.md)
+
+Two 40-minute lessons. Speak from the diagrams, terms and equations rather than memorizing a script. Invite interruptions and prioritize questions. Recheck the status of AI research claims before class.
+
+| Minutes | Slides | Activity |
+|---|---|---|
+| 0–3 | 1 | Introduction |
+| 3–8 | 2–4 | Prime challenge and arithmetic limits |
+| 8–13 | 5 | Gauss |
+| 13–18 | 6–7 | Euler |
+| 18–24 | 8–9 | Waves and Riemann |
+| 24–30 | 10–12 | Explicit formula, paper, RH |
+| 30–37 | 13 | Discussion |
+| 37–40 | 13 | English feedback |
+| 40–43 | 14 | Recap |
+| 43–49 | 15–16 | Geometry |
+| 49–55 | 17–19 | Research fields and personal experience |
+| 55–62 | 20–21 | AI research |
+| 62–67 | 22–24 | Discovery, verification, demo |
+| 67–70 | 25 | Rattle |
+| 70–77 | 26 | Discussion |
+| 77–80 | 26 | English feedback |
+| After class | 27–28 | References and GitHub |
+
+## 1. From Prime Numbers to Artificial Intelligence
+
+"I studied mathematics at university, and recently I have seen some exciting developments in areas connected to my studies. Today, I'd like to explain why prime numbers are so interesting, how mathematicians have approached them, and how AI may change mathematical research."
+
+Ask: "What have you heard about AI solving mathematical problems?"
+
+## 2. Prime numbers
+
+Speaking cues:
+
+- Definition: an integer greater than one whose only positive divisors are one and itself. In other words, it can be divided evenly only by one and itself.
+- Point to the integers from 1 to 100; primes are highlighted. Compare unequal gaps such as 2 to 3, 23 to 29, and 89 to 97.
+- Simple definition, complex distribution. Primes have patterns, but the spacing is irregular.
+
+Ask: "Can you see a simple pattern in the gaps between prime numbers?"
+
+## 3. Can you find the next prime?
+
+Let the teacher guess 37. Ask why 32–36 are composite. Compare two gaps; a local pattern does not give a universal prediction. Explain in one sentence, then ask the listener to paraphrase.
+
+## 4. Integers at the foundation of mathematics
+
+Speaking cues:
+
+- The previous slide showed an elementary definition but an irregular distribution.
+- Integers and basic arithmetic are among the most fundamental mathematical objects. Number theory studies their properties, and algebra offers tools for understanding their structure.
+- Many deep questions about prime distribution resisted direct elementary approaches. The dashed boundary represents the difficulty of moving beyond the familiar arithmetic and algebraic viewpoint.
+- This is not a claim that earlier number theory made no progress or that elementary methods can never prove deep results. The motivating question is why new ways of looking at the problem became valuable.
+- Transition: Gauss changed the perspective from the location of individual primes to the number of primes below a given limit.
+
+At this stage focus only on algebra and number theory. Introduce the other mathematical perspectives after stating the Riemann hypothesis.
+
+Ask: "What if we stopped trying to find individual primes and looked at their overall distribution instead?"
+
+## 5. Gauss (1792–93, age ~15): prime distribution
+
+"Rather than trying to predict individual primes, Gauss considered how many primes there are below a given limit. This is a powerful change of perspective. The approximation becomes better in relative terms as x grows. It does not mean the absolute difference becomes smaller."
+
+Historical cue: Gauss was around 15 years old (1792–1793), according to his recollection in an 1849 letter to Johann Franz Encke. He counted primes using prime tables and conjectured an average density of $1/\log x$, leading to the logarithmic integral $\int_2^x dt/\log t$. The precise date is uncertain. This was an empirical conjecture, not a proof. See references.md.
+
+The solid staircase gives the exact number of primes less than or equal to x. The dashed curve shows x / log x (natural logarithm), plotted for x from 2 to 100. At x = 100, the exact count is 25 and the approximation is about 21.7. Ask: "How can such a smooth curve describe an irregular distribution?" The plot illustrates the approximation, while the formula describes its asymptotic behavior. Gauss investigated approximations including the logarithmic integral. Hadamard and de la Vallée Poussin proved the prime number theorem in 1896.
+
+## 6. Euler (1737): the bridge to analysis
+
+"Look at the two sides of this equation. The first side contains all positive integers. The second side contains only primes. This works because of unique prime factorization. It connects arithmetic to the study of functions."
+
+Point to 12 in the left panel and 2 and 3 in the right panel. The factor for each prime is a geometric series: for example, the factor for 2 contains terms for powers of 2, and the factor for 3 contains terms for powers of 3. Multiplying these factors produces the term for 12 exactly once, from 2 squared times 3. The same idea applies to every positive integer. The diagrams show only the first few numbers; both the sum and product are infinite. Ask: "How can a product involving only primes represent all positive integers?"
+
+Historical cue: Euler's paper introducing Euler products was written in 1737 and published in 1744 (Euler Archive, E72). The date on the slide refers to the year of writing. The complex-variable notation on the slide is modern.
+
+Read zeta as the name of the Greek letter and read the product as "the product over all primes." Keep the region of convergence visible.
+
+## 7. Why does the Euler product work?
+
+Point out the geometric series for 2 and 3. Select the terms for 2² and 3 to obtain 12⁻ˢ. Explain unique factorization and why each positive integer appears exactly once. The product and sum converge absolutely for Re(s)>1.
+
+## 8. Understanding a signal through waves
+
+Trace the first two curves and their sum. Relate to the listener’s signal processing or machine learning knowledge. This is a superposition analogy, not an actual prime-counting formula: the zero terms oscillate in log x with varying amplitudes.
+
+## 9. Riemann (1859)
+
+Speaking cues:
+
+- Think of the prime-counting staircase as a signal. Can we study its irregular variation using tools for analyzing waves?
+- Riemann actually used a related weighted prime-power staircase $J(x)=\sum_{p^k\le x}1/k$. Its Mellin transform is $\log\zeta(s)/s$ for $\operatorname{Re}(s)>1$ (the logarithm defined by the Euler product).
+- Set $u=\log x$. Then $x^{-s}=e^{-\sigma u}e^{-itu}$. The integral becomes the Fourier transform of the exponentially weighted signal $J(e^u)e^{-\sigma u}$ for $u\ge0$, extended by zero for $u<0$. Fourier inversion recovers the staircase at continuity points, with the midpoint convention at jumps.
+- The center plot gives examples of oscillatory Fourier kernels. It is illustrative, not a plot of the zeta function or an exact spectrum.
+- Riemann used complex analysis and analytic continuation of zeta to connect the zeros with fluctuations in prime distribution. The next slide uses the related Chebyshev function $\psi(x)$, whose prime-power weights are $\log p$ rather than $1/k$.
+- The signal-processing viewpoint is a modern way to explain the mathematics, not a claim about Riemann's private historical motivation.
+
+Ask: "Does this remind you of Fourier analysis for a signal?"
+
+## 10. Prime distribution and zeta zeros
+
+Speaking cues:
+
+- Weighted prime count: each prime power contributes the logarithm of its underlying prime.
+- Left: $A(x)$ is the smooth trend, containing all the terms that are independent of the non-trivial zeros.
+- Middle: $B(x)$ is the oscillatory contribution of the non-trivial zeros. The graph shows the approximation $B_{20}(x)$ calculated from the first 20 conjugate pairs. Its vertical scale is different from the other two plots to make the fluctuations visible.
+- Right: adding the first two curves gives the dashed reconstruction $A(x)+B_{20}(x)$. The solid staircase is the exact weighted prime count. A finite sum is not exact; adding more zero terms refines the reconstruction away from jumps.
+- No randomness or simulated primes: the staircase is calculated from actual prime powers and the curve from numerically computed zeta zeros.
+- Ask: "Does this remind you of reconstructing a signal from frequencies?"
+- For a zero $\rho=\beta+i\gamma$, the real part controls the scale $x^\beta$, and the imaginary part gives an oscillation in $\log x$. This is a connection to the idea of frequencies in Fourier analysis.
+- Under the Riemann hypothesis, all non-trivial zeros have real part one half.
+
+Technical detail: the explicit formula holds for real $x>1$ away from prime powers. At a prime power the left-hand side is replaced by the average of the two one-sided limits. Sum over non-trivial zeros with multiplicities, using a symmetric cutoff in the absolute imaginary part. The function is a weighted count of prime powers, not the unweighted prime count $\pi(x)$. See the explicit formula reference in references.md.
+
+## 11. Riemann's original paper (1859)
+
+Read the short quotation aloud; 'probable' is not a proof. In Riemann’s notation s=1/2+it; real t corresponds to the critical line. Printed p. 4 (PDF p. 5) of [Wilkins’s translation](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf#page=5).
+
+## 12. The Riemann hypothesis
+
+"Imagine plotting complex numbers on a plane. The hypothesis states that all the non-trivial zeros are on a vertical line whose real coordinate is one half. The locations of the zeros are related to how much the actual prime count differs from our approximation."
+
+Point to the shaded critical strip $0<\operatorname{Re}(s)<1$ and the highlighted critical line $\operatorname{Re}(s)=1/2$. The dots show the first three numerically known conjugate pairs of non-trivial zeros; the real and imaginary axes have different scales for readability. The hypothesis concerns all non-trivial zeros, not just the six plotted points.
+
+Point to the right panel: the solid curve is $\pi(x)-\operatorname{Li}(x)$, where $\operatorname{Li}(x)$ is the logarithmic integral (principal value from 0 to $x$), the more accurate Gauss approximation. The dashed curves show the explicit conditional bound $\pm\sqrt{x}\log x/(8\pi)$ for $x\ge2657$ (Schoenfeld 1976, Corollary 1). Actual prime counts were computed with a sieve and compared with numerical values of $\operatorname{Li}(x)$ at $2657$ and every 100 integers from 2700 to 100000. The shaded area represents the permitted error if RH holds, not a statistical confidence interval.
+
+Speaking cue: Gauss estimated the count; Riemann connected fluctuations to zeros; RH guarantees how large the error can be. On the critical line, the scale of each zero term is $x^{1/2}$ (slide 10); controlling the full sum gives the prime-counting error bound, including the logarithmic factor. Finite numerical checks do not prove RH. RH does not tell us the location of every individual prime.
+
+Trivial zeros occur at the negative even integers (outside the figure). Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
+
+## 13. Discussion: primes and analysis
+
+Give a 60-second summary without reading. Invite questions and let the teacher choose one of the three prompts. At 37 minutes, ask for one clarity correction and one more natural expression; re-explain the idea. If needed, skip technical details to protect discussion time.
+
+## 14. Part II
+
+Ask the teacher to recall two ideas from Part I. Restate the turning point: arithmetic → analysis → geometry. Explain that the second lesson explores your own connection and present-day approaches.
+
+## 15. From arithmetic to geometry
+
+Speaking cues:
+
+- Analysis revealed a link between prime distributions and zeta zeros. To understand arithmetic from another perspective, mathematicians also use geometry. What if prime numbers could be treated as points in a space?
+- Left: in classical algebraic geometry, the spectrum of the integers has a closed point $(p)$ for each prime $p$. The drawing is schematic and omits the generic point $(0)$; it does not depict the actual topology.
+- Right: start with two one-dimensional spaces. Combining them creates a two-dimensional space. The algebraic operation behind this example is a tensor product. The coordinate rings of two affine lines over $\mathbb R$ combine to give the coordinate ring of the affine plane. In algebraic geometry, a tensor product of coordinate rings over the common base corresponds to a product of affine spaces. This is a classical construction in algebraic geometry.
+- Kurokawa: absolute mathematics explores $\mathbb F_1$, the hypothetical or formal "field with one element," as a deeper foundation for arithmetic geometry and zeta functions.
+- Mochizuki: inter-universal Teichmüller theory (IUT) uses arithmetic-geometric ideas to address the abc conjecture, which relates addition and prime factorization. The proposed proof remains disputed.
+- These are distinct research directions. Do not present IUT as a proof of the Riemann hypothesis.
+
+Optional follow-up: Weil's theorem on the Riemann hypothesis for curves over finite fields illustrates why mathematicians look for geometric approaches to arithmetic. See references.md.
+
+Ask: "Can geometry reveal the structure of numbers?"
+
+## 16. Why geometry?
+
+Count the eight affine points modulo 5 and one point at infinity: 9. The discriminant −16(4+27) is nonzero modulo 5. Hasse gives |9−6|≤2√5. This illustrates how an arithmetic counting problem can become a geometric one. The RH analogue for curves over finite fields was proved by Weil; it does not settle classical RH. [Lecture notes](https://people.math.harvard.edu/~lurie/205notes/Lecture1-Overview.pdf).
+
+## 17. Number theory across mathematical disciplines
+
+Speaking cues:
+
+- Return to the integers from slide 4: simple objects, deep questions.
+- Bring together the algebraic, analytic and geometric perspectives in one diagram. New approaches complement rather than replace earlier ones. Ask: "Why did a problem about prime numbers lead mathematicians into so many different fields?"
+- Three mathematical perspectives: algebra (structure), analysis (functions and limits), geometry (spaces).
+- Euler product: links the sum over positive integers to the product over primes (see slide 6 and references.md).
+- Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
+- Kurokawa: multiple sine functions generalize the classical sine function; particular values relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
+- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 21 and references.md.
+- Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. Reveal the personal connection on the next slide.
+- Mochizuki: IUT (inter-universal Teichmüller theory), a geometric approach to the ABC conjecture and the relationship between addition and prime factorization. The proposed proof remains disputed. Do not present IUT as a proof of the Riemann hypothesis (see references.md).
+
+The arrows show how a question about elementary objects motivates the use of more abstract mathematical tools. They do not rank the disciplines by importance or claim that all mathematics is formally constructed from the integers. Prime factorization concerns multiplication; prime numbers do not explain all questions about addition and subtraction.
+
+The OpenAI preprint series explicitly names arithmetic tensor geometry; the relationship to absolute mathematics is a topic for discussion, not a confirmed mathematical implication. See references.md.
+
+## 18. My university studies
+
+Speaking cues:
+
+- Point to the three highlighted items on the same diagram: Riemann's complex analysis, Kurokawa's multiple sine functions, and Kurokawa's absolute mathematics. These relate to my research area.
+- Explain the motivation: geometric approaches to arithmetic and the Riemann hypothesis.
+- Transition from the highlighted research areas to the AI-assisted work on the next slide. Point to the analytic approach reported by Claude/Alpöge and OpenAI's geometric research direction on the diagram; distinguish shared research interests from an established connection between their methods.
+
+Absolute mathematics uses approaches inspired by the field with one element, often connecting number theory, geometry and zeta functions. Confirm the exact topics and methods studied by the presenter before adding specifics.
+
+Personalization prompts (complete with the presenter before the lesson):
+
+- What was the precise subject of my study?
+- Which analytical or geometric method did I investigate?
+- Was there a particular question, theorem or mathematician that influenced me?
+- What did I find difficult or fascinating?
+
+Do not invent an institution, thesis, supervisor or research result.
+
+## 19. My research motivation
+
+Choose one genuine personal memory: a question, an unexpected connection, or why the area appealed to you. Explain what you actually studied; do not invent results or thesis details. Ask the teacher how they would explain their own intellectual motivation.
+
+## 20. AI-assisted research
+
+- Return to the same map and highlight only two AI research entries. Point to Claude/Alpöge under analysis and OpenAI under geometry.
+- Claude/Alpöge: the reported RH proof uses Fourier-analytic ideas and theta lifts.
+- OpenAI: its arithmetic tensor geometry preprint places tensor indices at points in a plane, assigns a geometric cost to shared indices and claims applications to arithmetic approximation.
+- Explain the overlap with my research interests without claiming that OpenAI's construction is derived from absolute mathematics. Discuss the reported results and their verification status on the next slide.
+
+Speaking cue: "What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied."
+
+## 21. AI and mathematical research
+
+Speaking cues:
+
+- 20 November 2026: Levent Alpöge announced a proof of the Riemann hypothesis found in collaboration with Claude, reporting that the arguments had been formalized. He also claimed an extension to the generalized Riemann hypothesis. The Clay Mathematics Institute acknowledged the announcement on 4 December and emphasized the ongoing process of mathematical understanding and evaluation.
+- 11 December 2026: OpenAI released preprints in its arithmetic tensor geometry, periods and transcendence series. Treat the following as claims in the authors' preprints, not independently established theorems.
+- Odd zeta values: the paper claims algebraic independence of $\pi,\zeta(3),\zeta(5),\ldots$ over the algebraic numbers. In particular, its claim implies that $\zeta(5)$ and every other odd zeta value $\zeta(2k+1)$ for $k\ge1$ are transcendental, hence irrational. Compare Apéry's earlier irrationality theorem for $\zeta(3)$.
+- Schanuel's conjecture: for $n$ complex numbers $z_1,\ldots,z_n$ linearly independent over $\mathbb Q$, the conjecture asserts that the field generated by those numbers and $e^{z_1},\ldots,e^{z_n}$ has transcendence degree at least $n$. The preprint states consequences including algebraic independence of $e,\pi,\log\pi,e^\pi,\pi^e$.
+- Extended Riemann hypothesis: a separate OpenAI preprint claims that every non-trivial zero of each Dedekind zeta function $\zeta_K(s)$ is on the critical line, for every number field $K$. Taking $K=\mathbb Q$ gives the classical Riemann hypothesis.
+- Algebraic independence: no nonzero polynomial with rational (or equivalently algebraic) coefficients vanishes on any finite sublist. Transcendental numbers are not roots of nonzero polynomials with rational coefficients.
+- Do not infer that the OpenAI framework is derived from absolute mathematics. Do not attribute Alpöge's announcement to OpenAI. The preprint summaries and author announcement establish what was claimed, not the correctness or full formal verification of the proofs.
+
+Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
+
+## 22. Discovery vs. verification
+
+Distinguish proposing a proof, formalizing it, checking it, and judging whether it solves the intended mathematical problem. A kernel checks a formal statement under its assumptions; it does not automatically establish that the statement matches the informal conjecture. Ask which stage AI is best at.
+
+## 23. Lean: formal verification
+
+Speaking cues:
+
+- A mathematician starts with a mathematical problem. AI proposes a proof and produces formal Lean code.
+- Lean elaborates the code and the kernel checks the resulting proof term against the formal statement. If Lean reports errors or unsolved goals, the AI can revise the code and try again.
+- A checked theorem is valid relative to its axioms and dependencies. Check for admitted proofs (such as `sorry`) or additional assumptions; successful processing alone does not establish that the intended theorem has been proved.
+- Humans review the precise statement, the assumptions, and the mathematical meaning. The formal statement must match the original question.
+- Example: addition of natural numbers is commutative. Lean checks the proof using the existing theorem `Nat.add_comm`.
+- This is a conceptual AI-assisted workflow, not evidence of formal verification for every result on the previous slide.
+
+Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
+
+## 24. Live demonstration: Lean
+
+Open [Lean playground](https://live.lean-lang.org/), paste [demo](examples/lean-demo.lean), and inspect `#print axioms`. Replace `exact Nat.add_comm a b` with `rfl`, observe failure for arbitrary a and b, then restore it. Explain this uses a known lemma, not a new AI discovery. If live access fails, use the code on the slide.
+
+## 25. Rattle: from proofs to software
+
+Speaking cues:
+
+- In the previous slide, AI and Lean were used to discuss mathematical proofs. Can the same idea carry over to AI-generated software?
+- Anthropic's December 2026 research preview Rattle uses Rust-like code with function contracts (requires and ensures) in AnTT, a separate proof assistant.
+- The front end translates code to MIR (mid-level intermediate representation) and is trusted for correctness. AnTT checks proof obligations over MIR; verified backend theorems connect those semantics to the executable bytes running under a formal x86-64 Linux model for programs without foreign code, subject to assumptions.
+- The official repository reports a further link to mathematics: an existing Lean proof of the generalized Riemann hypothesis was translated to AnTT and checked. The authors note that the proof has not been peer-reviewed. This report does not establish independent acceptance.
+- The research preview is not security-audited or suitable for production, and the project lists known gaps. Formal proofs are only as useful as their specifications, model and trusted base.
+- Relate this to my work as a software engineer: specifying correctness before asking AI to implement a program.
+
+Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
+
+## 26. Discussion
+
+Invite the teacher to ask questions first. Follow their interests rather than trying to cover every prompt. Use the keywords below to build answers spontaneously; they are not a script.
+
+| Discussion prompt | Optional follow-up cues |
+|---|---|
+| What surprised you most about the mathematics? | Simple objects, irregular primes, Fourier analysis, different perspectives; ask which connection was unexpected. |
+| Can AI discover genuinely new mathematical ideas? | Discovery vs. verification, changing representation, human creativity, choice of research questions. Ask for an example or a counterexample. |
+| When would you trust a machine-checked proof? | Precise statement, assumptions, proof checker, independent review, human understanding. What would make you change your mind? |
+| How could formal verification change AI-generated software? | Specification, implementation, contracts, verified backend, safety limits. Relate to my experience as a software engineer if useful. |
+
+Possible questions from the teacher (optional):
+
+- Why use complex numbers to study prime numbers?
+- Does the Riemann hypothesis predict the next prime?
+- How can a new mathematical idea come from AI?
+- What parts of a software system are still trusted rather than verified?
+- How might this affect the way I work as a software engineer?
+
+Useful phrases for spontaneous conversation:
+
+- "Let me think about that for a moment."
+- "The way I see it is..."
+- "What makes you say that?"
+- "Could you give me an example?"
+- "I haven't checked all the details yet."
+
+English feedback (3 min):
+
+Ask the teacher to comment on the clarity of my explanation, suggest more natural phrasing, and point out any vocabulary or grammar worth practising. Try explaining one key idea again using the feedback.
+
+Reserve the last three minutes for one re-explanation and a next-session goal.
+
+## 27. References
+
+Share the linked sources for further reading, including the research-status and verification notes.
+
+## 28. This presentation on GitHub
+
+- Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
+- Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.
+- Show this briefly at the end of the lesson, or share the repository link afterward if time is short.
+
+## Vocabulary
+
+| English | Meaning in this talk |
+|---|---|
+| integer | A whole number, including zero and negative whole numbers |
+| prime number | An integer greater than one with exactly two positive divisors |
+| factorization | Expressing a number as a product of factors |
+| distribution | How objects are spread out |
+| approximation | A value close to the exact value |
+| conjecture | A mathematical statement proposed but not yet established as a theorem |
+| analytic continuation | Extending a function beyond its original domain |
+| non-trivial zero | A zero other than the negative even integers, for the Riemann zeta function |
+| irrational | Not expressible as a ratio of integers |
+| transcendental | Not algebraic over the rational numbers |
+| proof assistant | Software for writing and checking formal proofs |
+| formal verification | Checking a formal statement and proof under specified logical rules |

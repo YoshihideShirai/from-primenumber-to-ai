@@ -27,6 +27,8 @@ jobs:
           mkdir -p dist
           npx --yes @marp-team/marp-cli@4.5.1 slides.md --output dist/en.html
           npx --yes @marp-team/marp-cli@4.5.1 slides.ja.md --output dist/ja.html
+          npx --yes @marp-team/marp-cli@4.5.1 slides-80min.md --output dist/en-80min.html
+          npx --yes @marp-team/marp-cli@4.5.1 slides-80min.ja.md --output dist/ja-80min.html
           cp index.html dist/index.html
           mkdir -p dist/assets
           cp assets/*.svg assets/*.jpg assets/*.png dist/assets/
@@ -43,13 +45,16 @@ jobs:
           test -s dist/assets/zeta-zero-oscillations-ja.svg
           test -s dist/assets/gauss-prime-count.svg
           test -s dist/assets/zeta-zero-oscillations.svg
+          test -s dist/assets/wave-components-80.svg
+          test -s dist/assets/finite-field-80.svg
+          test -s dist/assets/finite-field-80-ja.svg
           # Fingerprint image URLs so browsers/CDNs never reuse an older asset.
           node <<'NODE'
           const fs = require('node:fs');
           const path = require('node:path');
           const crypto = require('node:crypto');
           const assets = 'dist/assets';
-          const pages = ['dist/en.html', 'dist/ja.html'];
+          const pages = ['dist/en.html', 'dist/ja.html', 'dist/en-80min.html', 'dist/ja-80min.html'];
           const htmlFiles = ['dist/index.html', ...pages];
           const landing = fs.readFileSync('dist/index.html', 'utf8');
           for (const page of pages) {

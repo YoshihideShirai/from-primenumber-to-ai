@@ -78,3 +78,14 @@ The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic
 - [Marp](https://marp.app/): Markdown presentations and math syntax.
 - [Marp for VS Code](https://github.com/marp-team/marp-vscode): authoring and preview.
 - [Marp CLI](https://github.com/marp-team/marp-cli): export.
+
+
+## Additional sources and worked examples for the 80-minute edition
+
+Earlier slide numbers in these references refer to the 40-minute edition.
+
+- Slide 7: Euler product by expanding absolutely convergent geometric series; see Euler's original paper and the NIST DLMF sources above. Unique factorization accounts for each integer exactly once.
+- Slide 8: original illustrative sine-wave plots (not data from the explicit formula).
+- Slide 11: [Wilkins's Riemann translation](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf#page=5), printed p. 4 (PDF p. 5); the short quotation is in the discussion of the roots of ξ(t). The original notation uses s = 1/2 + it.
+- Slide 16: [Jacob Lurie, Lecture 1: Overview](https://people.math.harvard.edu/~lurie/205notes/Lecture1-Overview.pdf), Example 1, finite-field zeta functions and the analogy with classical RH. For the original worked example E: y² = x³ + x + 1 over F₅, direct enumeration gives eight affine points: (0,1), (0,4), (2,1), (2,4), (3,1), (3,4), (4,2), (4,3). With the point at infinity, the count is 9. The discriminant is nonzero modulo 5, and Hasse's bound gives |9 − 6| = 3 ≤ 2√5. This illustrates the geometric analogue; it is not a proof of classical RH.
+- Slide 24: [Lean playground](https://live.lean-lang.org/), [Lean natural numbers lemmas, Nat.add_comm](https://lean-lang.org/doc/api/Init/Data/Nat/Lemmas.html), and the [local demonstration source](examples/lean-demo.lean). The sample uses an existing theorem rather than claiming a new mathematical discovery. Check the live environment before the lesson.
