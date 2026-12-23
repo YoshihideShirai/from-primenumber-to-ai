@@ -357,13 +357,11 @@ RHが成り立つなら： $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{
 
 # なぜ幾何学なのか？
 
-## ハッセとヴェイユ：有限体上の点の個数
+![w:1120 方程式の解を点として表現し、幾何学の定理で数え上げる](assets/geometry-bridge-80-ja.svg)
 
-$E: y^2=x^3+x+1\quad (\mathbb F_5)$
+**ヴェイユ：有限体上の曲線に対するリーマン予想の類似（証明済み）**
 
-![w:1100 F5上の楕円曲線の点とハッセの評価](assets/finite-field-80-ja.svg)
-
-曲線に対するリーマン予想の類似（証明済み）
+<!-- The grid shows all eight affine solutions of y² = x³ + x + 1 modulo 5. The full elliptic curve also has a point at infinity. The plotted dots are solutions, not prime numbers. Details and Hasse's bound are in the speaker notes. -->
 
 ---
 

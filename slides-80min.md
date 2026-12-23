@@ -357,13 +357,11 @@ What if numbers could be studied as geometric objects?
 
 # Why geometry?
 
-## Hasse and Weil: point counts over finite fields
+![w:1120 Arithmetic solutions become geometric points that can be counted using geometric theorems](assets/geometry-bridge-80.svg)
 
-$E: y^2=x^3+x+1\quad (\mathbb F_5)$
+**Weil: RH analogue for curves over finite fields (proved)**
 
-![w:1100 Points on the elliptic curve over F5 and the Hasse bound](assets/finite-field-80.svg)
-
-A geometric analogue of RH for curves (proved)
+<!-- The grid shows all eight affine solutions of y² = x³ + x + 1 modulo 5. The full elliptic curve also has a point at infinity. The plotted dots are solutions, not prime numbers. Details and Hasse's bound are in the speaker notes. -->
 
 ---
 

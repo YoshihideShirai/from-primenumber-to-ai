@@ -153,7 +153,13 @@ Ask: "Can geometry reveal the structure of numbers?"
 
 ## 16. Why geometry?
 
-Count the eight affine points modulo 5 and one point at infinity: 9. The discriminant −16(4+27) is nonzero modulo 5. Hasse gives |9−6|≤2√5. This illustrates how an arithmetic counting problem can become a geometric one. The RH analogue for curves over finite fields was proved by Weil; it does not settle classical RH. [Lecture notes](https://people.math.harvard.edu/~lurie/205notes/Lecture1-Overview.pdf).
+- Explain the diagram from left to right: represent the number pairs that solve an equation as points, then apply geometric theorems to the arithmetic problem.
+- The example uses arithmetic modulo 5 (remainders after division by 5). The plotted dots are solutions, not primes themselves. Ask the teacher to count the points.
+- If asked for details: consider the elliptic curve $E:y^2=x^3+x+1$ over $\mathbb F_5$. There are eight affine points plus one point at infinity, giving nine points. The discriminant $-16(4+27)$ is nonzero modulo 5. Hasse gives $|9-6|\le 2\sqrt5$. [Detailed point-count and Hasse-bound diagram](assets/finite-field-80.svg).
+- Weil proved the Riemann hypothesis analogue for curves over finite fields, not classical RH. [Lecture notes](https://people.math.harvard.edu/~lurie/205notes/Lecture1-Overview.pdf).
+- Transition to the next slide: geometry gives us new tools to investigate arithmetic, leading into the overview of research approaches.
+
+Speaking example: Instead of studying numbers directly, we can represent the solutions of equations as geometric points. This allows us to use geometric tools to study arithmetic problems.
 
 ## 17. Number theory across mathematical disciplines
 
