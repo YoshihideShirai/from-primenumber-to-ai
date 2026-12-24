@@ -200,7 +200,7 @@ The OpenAI preprint series explicitly names arithmetic tensor geometry; the rela
 Speaking cues:
 
 - Point to the three green entries on the diagram: Riemann's complex analysis, Kurokawa's multiple sine functions, and Kurokawa's absolute mathematics. These relate to my research area.
-- Explain the motivation: geometric approaches to arithmetic and the Riemann hypothesis.
+- Explain the motivation: pure curiosity about primes and the opportunity to understand them from different mathematical perspectives.
 - Transition from the highlighted research areas to the blue AI-assisted research entries on the same slide. Point to the analytic approach reported by Claude/Alpöge and OpenAI's geometric research direction on the diagram; distinguish shared research interests from an established connection between their methods.
 
 Absolute mathematics uses approaches inspired by the field with one element, often connecting number theory, geometry and zeta functions. Confirm the exact topics and methods studied by the presenter before adding specifics.
@@ -225,7 +225,14 @@ Speaking cue: "What fascinates me is that AI-assisted research is exploring some
 
 ## 19. My research motivation
 
-Choose one genuine personal memory: a question, an unexpected connection, or why the area appealed to you. Explain what you actually studied; do not invent results or thesis details. Ask the teacher how they would explain their own intellectual motivation.
+- Start with pure curiosity: I wanted to understand what governs the distribution of prime numbers.
+- Algebra, analysis and geometry offer different ways to approach that question. I find it fascinating that they reveal different aspects of the same mathematical object: the structure of integers, fluctuations in prime distribution and primes as geometric points.
+- Refer back to complex analysis, multiple sine functions and absolute mathematics on the previous slide as areas of personal interest. Do not invent thesis details or results.
+- Connect this motivation to the next topic: AI-assisted research exploring mathematical problems from different perspectives.
+
+Speaking cue (adapt in your own words rather than memorizing):
+
+> I simply wanted to understand how prime numbers behave. What fascinated me was that different branches of mathematics reveal different aspects of the same problem.
 
 ## 20. From computational complexity to number theory
 

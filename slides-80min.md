@@ -438,15 +438,16 @@ What if numbers could be studied as geometric objects?
 
 # My research motivation
 
-| Research interests | Questions to explore |
-|:---|:---|
-| Complex analysis | Why study zeta functions? |
-| Multiple sine functions | What do special values tell us? |
-| Absolute mathematics | Can arithmetic have a geometric foundation? |
+## Pure curiosity
 
-**What changed the way I saw mathematics?**
+**What governs the distribution of prime numbers?**
 
-<!-- These are prompts, not assertions about the presenter's exact thesis or results. -->
+## Different ways to understand primes
+
+| Algebra | Analysis | Geometry |
+|:---:|:---:|:---:|
+| Structure of integers | Distribution and fluctuations | Primes as points |
+
 
 ---
 
