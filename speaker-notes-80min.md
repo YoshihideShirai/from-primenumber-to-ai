@@ -11,19 +11,20 @@ Two 40-minute lessons. Speak from the diagrams, terms and equations rather than 
 | 8–13 | 5 | Gauss |
 | 13–18 | 6–7 | Euler |
 | 18–24 | 8–9 | Riemann and waves |
-| 24–30 | 10–12 | Explicit formula, paper, RH |
-| 30–37 | 13 | Discussion |
-| 37–40 | 13 | English feedback |
-| 40–43 | 14 | Recap |
-| 43–49 | 15–16 | Geometry |
-| 49–55 | 17–18 | Research fields and personal experience |
-| 55–62 | 19–21 | AI research, tensor geometry and complexity |
-| 62–67 | 22–24 | Discovery, verification, demo |
-| 67–69 | 25 | Rattle |
-| 69–70 | 26 | Closing |
-| 70–77 | 27 | Discussion |
-| 77–80 | 27 | English feedback |
-| After class | 28–29 | References and GitHub |
+| 24–29 | 10–12 | Explicit formula, paper, RH |
+| 29–30 | 13 | Part I closing |
+| 30–37 | 14 | Discussion |
+| 37–40 | 14 | English feedback |
+| 40–43 | 15 | Recap |
+| 43–49 | 16–17 | Geometry |
+| 49–55 | 18–19 | Research fields and personal experience |
+| 55–62 | 20–22 | AI research, tensor geometry and complexity |
+| 62–67 | 23–25 | Discovery, verification, demo |
+| 67–69 | 26 | Rattle |
+| 69–70 | 27 | Closing |
+| 70–77 | 28 | Discussion |
+| 77–80 | 28 | English feedback |
+| After class | 29–30 | References and GitHub |
 
 ## 1. From Prime Numbers to Artificial Intelligence — Part I
 
@@ -131,7 +132,15 @@ Speaking cue: Gauss estimated the count; Riemann connected fluctuations to zeros
 
 Trivial zeros occur at the negative even integers (outside the figure). Distinguish finite numerical checks from a proof covering infinitely many zeros. See the later slide for the dated proof announcement.
 
-## 13. Discussion: primes and analysis
+## 13. A new way to study primes (1 min)
+
+- Recall how Euler, Gauss and Riemann used different perspectives to study primes.
+- In your own words, explain how zeta zeros are linked to fluctuations in prime distribution and why the Riemann hypothesis matters for estimating them.
+- Summarize in 30–60 seconds and thank the listener. Then move to the Part I discussion.
+
+Example closing: “We began with prime numbers. By studying the zeta function, we gained a new understanding of their distribution. Thank you for listening.”
+
+## 14. Discussion: primes and analysis
 
 Give a 60-second summary without reading. Let the teacher choose one of the three prompts and share their impressions. Ask what stood out and why, without expecting a mathematical answer. At 37 minutes, ask for one clarity correction and one more natural expression; re-explain the idea. If needed, skip technical details to protect discussion time.
 
@@ -139,11 +148,11 @@ Give a 60-second summary without reading. Let the teacher choose one of the thre
 - What did you find interesting about Riemann's approach?
 - Has this story changed how you see mathematics?
 
-## 14. From Prime Numbers to Artificial Intelligence — Part II
+## 15. From Prime Numbers to Artificial Intelligence — Part II
 
 Ask what stayed with the teacher from Part I. Restate the turning point: arithmetic → analysis → geometry. Explain that the second lesson explores your own connection and present-day approaches.
 
-## 15. From arithmetic to geometry
+## 16. From arithmetic to geometry
 
 Speaking cues:
 
@@ -158,7 +167,7 @@ Optional follow-up: Weil's theorem on the Riemann hypothesis for curves over fin
 
 Ask: "Can geometry reveal the structure of numbers?"
 
-## 16. Why geometry?
+## 17. Why geometry?
 
 - Explain the diagram from left to right: represent the number pairs that solve an equation as points, then apply geometric theorems to the arithmetic problem.
 - The example uses arithmetic modulo 5 (remainders after division by 5). The plotted dots are solutions, not primes themselves. Ask the teacher to count the points.
@@ -168,7 +177,7 @@ Ask: "Can geometry reveal the structure of numbers?"
 
 Speaking example: Instead of studying numbers directly, we can represent the solutions of equations as geometric points. This allows us to use geometric tools to study arithmetic problems.
 
-## 17. Number theory across mathematical disciplines
+## 18. Number theory across mathematical disciplines
 
 Speaking cues:
 
@@ -178,7 +187,7 @@ Speaking cues:
 - Euler product: links the sum over positive integers to the product over primes (see slide 6 and references.md).
 - Gauss: prime counting and the search for distribution laws. Riemann: complex analysis of the zeta function.
 - Kurokawa: multiple sine functions generalize the classical sine function; particular values relate to odd zeta values, including $\zeta(3)$. This is another analytic direction in his broader work on zeta functions and absolute mathematics (see references.md).
-- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 21 and references.md.
+- Alpöge and Claude: the announced Riemann hypothesis proof draws on Fourier-analytic ideas and theta lifts; its review and human understanding are ongoing. See slide 22 and references.md.
 - Geometry: Kurokawa's absolute mathematics; recent OpenAI preprints on arithmetic tensor geometry. The green entries mark my research interests; the blue entries mark AI-assisted research.
 - Mochizuki: IUT (inter-universal Teichmüller theory), a geometric approach to the ABC conjecture and the relationship between addition and prime factorization. The proposed proof remains disputed. Do not present IUT as a proof of the Riemann hypothesis (see references.md).
 
@@ -214,11 +223,11 @@ Do not invent an institution, thesis, supervisor or research result.
 
 Speaking cue: "What fascinates me is that AI-assisted research is exploring some of the same mathematical areas that I studied."
 
-## 18. My research motivation
+## 19. My research motivation
 
 Choose one genuine personal memory: a question, an unexpected connection, or why the area appealed to you. Explain what you actually studied; do not invent results or thesis details. Ask the teacher how they would explain their own intellectual motivation.
 
-## 19. From computational complexity to number theory
+## 20. From computational complexity to number theory
 
 - In the November 24, 2026 preprint, OpenAI places tensor indices at geometric sites and describes the cost of shared information using distances and related quantities.
 - Left: the companion matrix multiplication paper claims that the optimal exponent is $9/4$. Right: the December arithmetic tensor geometry preprint applies related ideas over number fields and their completions, underpinning reported number-theoretic results. The diagram indicates a research connection, not a derivation of one theorem from another. The zeros are schematic.
@@ -227,7 +236,7 @@ Choose one genuine personal memory: a question, an unexpected connection, or why
 
 Useful phrase: "Interestingly, the same geometric ideas appear in both computational complexity and number theory."
 
-## 20. How fast can we multiply matrices?
+## 21. How fast can we multiply matrices?
 
 - There are $n^2$ output entries in the product of two $n\times n$ matrices. The usual algorithm uses about $n$ operations per entry, giving exponent 3. The theoretical lower bound is 2.
 - $\omega$ is the infimum of exponents $r$ permitting $O(n^r)$ arithmetic operations. OpenAI's preprint claims $\omega=9/4$ over every field. Its reported Lean scope is division-free circuits computing formal polynomial identities. This does not establish independent acceptance, an exact $O(n^{9/4})$ algorithm, or a practical GPU speedup.
@@ -236,7 +245,7 @@ Useful phrase: "Interestingly, the same geometric ideas appear in both computati
 
 Ask: "Were you surprised that geometry could help us understand the limits of computation?"
 
-## 21. AI and mathematical research
+## 22. AI and mathematical research
 
 Speaking cues:
 
@@ -250,11 +259,11 @@ Speaking cues:
 
 Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
 
-## 22. Discovery vs. verification
+## 23. Discovery vs. verification
 
 Distinguish proposing a proof, formalizing it, checking it, and judging whether it solves the intended mathematical problem. A kernel checks a formal statement under its assumptions; it does not automatically establish that the statement matches the informal conjecture. Ask which stage AI is best at.
 
-## 23. Lean: formal verification
+## 24. Lean: formal verification
 
 Speaking cues:
 
@@ -267,11 +276,11 @@ Speaking cues:
 
 Ask: "If AI can generate a proof and Lean can verify it, what role should mathematicians play?"
 
-## 24. Live demonstration: Lean
+## 25. Live demonstration: Lean
 
 Open [Lean playground](https://live.lean-lang.org/), paste [demo](examples/lean-demo.lean), and inspect `#print axioms`. Replace `exact Nat.add_comm a b` with `rfl`, observe failure for arbitrary a and b, then restore it. Explain this uses a known lemma, not a new AI discovery. If live access fails, use the code on the slide.
 
-## 25. Rattle: from proofs to software
+## 26. Rattle: from proofs to software
 
 Speaking cues:
 
@@ -284,7 +293,7 @@ Speaking cues:
 
 Ask: "Could AI-generated software become more trustworthy if it comes with a machine-checked proof?"
 
-## 26. The quest continues
+## 27. The quest continues
 
 - Recap how perspectives on arithmetic expanded through analysis and geometry, and how AI adds another research tool. These approaches complement one another.
 - Emphasize that AI research claims need verification and that proof remains essential.
@@ -292,7 +301,7 @@ Ask: "Could AI-generated software become more trustworthy if it comes with a mac
 
 Example closing: “We started with a simple question about prime numbers. New perspectives opened new ways to study them. AI may help us explore further, but proof remains essential.”
 
-## 27. Discussion
+## 28. Discussion
 
 Invite the teacher to share their impressions first. There is no right answer and no mathematical knowledge test. Follow their interests, ask why, and exchange your own views rather than covering every prompt.
 
@@ -325,11 +334,11 @@ Ask the teacher to comment on the clarity of my explanation, suggest more natura
 
 Reserve the last three minutes for one re-explanation and a next-session goal.
 
-## 28. References
+## 29. References
 
 Share the linked sources for further reading, including the research-status and verification notes.
 
-## 29. This presentation on GitHub
+## 30. This presentation on GitHub
 
 - Open the repository to show that the English and Japanese slides, Markdown source, notes and references are available together.
 - Marp converts Markdown into HTML slides. GitHub Actions builds and deploys them to GitHub Pages.

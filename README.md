@@ -38,13 +38,14 @@ The listener is encouraged to interrupt with questions. Shorten the mathematical
 
 | Minutes | Slides | Activity |
 |---|---|---|
-| 0–30 | 1–12 | Part I: primes, limits of arithmetic, Gauss, Euler, Riemann, waves and RH |
-| 30–40 | 13 | Discussion (7 min) and feedback (3 min) |
-| 40–55 | 14–18 | Part II: recap, geometry, finite-field point counting, personal research |
-| 55–69 | 19–25 | AI research, tensor geometry and complexity, discovery vs. verification, Lean demo and Rattle |
-| 69–70 | 26 | Closing |
-| 70–80 | 27 | Discussion (7 min) and feedback (3 min) |
-| After class | 28–29 | References and GitHub |
+| 0–29 | 1–12 | Part I: primes, limits of arithmetic, Gauss, Euler, Riemann, waves and RH |
+| 29–30 | 13 | Part I closing |
+| 30–40 | 14 | Discussion (7 min) and feedback (3 min) |
+| 40–55 | 15–19 | Part II: recap, geometry, finite-field point counting, personal research |
+| 55–69 | 20–26 | AI research, tensor geometry and complexity, discovery vs. verification, Lean demo and Rattle |
+| 69–70 | 27 | Closing |
+| 70–80 | 28 | Discussion (7 min) and feedback (3 min) |
+| After class | 29–30 | References and GitHub |
 
 The 80-minute lesson uses the same narrative in two parts, with extra interactive examples. The [speaker notes](speaker-notes-80min.md) give detailed timing. The slides remain minimal so the presenter can speak spontaneously.
 
@@ -88,7 +89,7 @@ PDF export requires a compatible browser. See [Marp CLI](https://github.com/marp
 
 ## Before presenting
 
-- [ ] Add the presenter's actual university research topic to slide 10 (40 min) or slides 17–18 (80 min) and the corresponding notes.
+- [ ] Add the presenter's actual university research topic to slide 10 (40 min) or slides 18–19 (80 min) and the corresponding notes.
 - [ ] Read the exact recent OpenAI preprint and confirm the mathematical statement, method, and proof status.
 - [ ] Confirm the corresponding Lean project, theorem statement, assumptions and verification scope, if available.
 - [ ] Confirm the latest status of the announced Riemann hypothesis proof.

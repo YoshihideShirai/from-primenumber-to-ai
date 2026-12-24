@@ -340,6 +340,20 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 
 ---
 
+<!-- _class: closing -->
+
+![bg](assets/cover-primes-zeros.svg)
+
+# A new way to study primes
+
+## Arithmetic → Analysis → The Riemann hypothesis
+
+Zeta zeros reveal fluctuations in prime distribution.
+
+Thank you for listening.
+
+---
+
 # Discussion: primes and analysis
 
 - What surprised you most about prime numbers?
