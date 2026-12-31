@@ -480,16 +480,16 @@ $A_{n\times n}B_{n\times n}=C_{n\times n}$
 
 # AI and mathematical research
 
-| Reported result (2026) | Main fields and methods | Verification |
+| Reported result (2026) | Key innovation (field) | Verification |
 |:---|:---|:---|
-| Nov 20 · **Alpöge + Claude:** Riemann hypothesis, Dirichlet GRH | **Algebra + Analysis + Geometry:** theta lifts, Hermitian lattices | Lean checks pass |
-| Dec 11 · **OpenAI:** odd zeta values ($\zeta(5)$ transcendental), Schanuel | **Geometry + Algebra:** periods, monodromy, arithmetic tensor geometry | Preprint claims |
-| Dec 11 · **OpenAI:** extended RH for $\zeta_K(s)$ (all number fields) | **Geometry + Analysis:** arithmetic tensor geometry, explicit formula | Lean checks pass |
-| Dec 19 · **OpenAI:** RH for elliptic curves and symmetric powers | **Geometry + Analysis:** Frobenius intersection theory, height bounds | Elliptic RH checks pass |
-| Dec 25 · **OpenAI:** Artin holomorphy, BSD | **Analysis + Geometry + Algebra:** positive Fourier interpolation; synthetic arithmetic cohomology | BSD checks pass (patched) |
-| Dec 29 · **constantterm (anon.):** Grand RH, Langlands reciprocity | **Geometry + Analysis:** numerical shtukas, automorphic forms | 6/8 pass, 2 no verdict |
+| Nov 20 · **Alpöge + Claude:** Riemann hypothesis, Dirichlet GRH | **Algebra:** new Gram determinant bounds via automorphic forms | Lean checks pass |
+| Dec 11 · **OpenAI:** odd zeta values ($\zeta(5)$ transcendental), Schanuel | **Geometry:** arithmetic tensor geometry, adelic period comparison | Preprint claims |
+| Dec 11 · **OpenAI:** extended RH for $\zeta_K(s)$ (all number fields) | **Geometry:** arithmetic tensor geometry, new tensor bounds | Lean checks pass |
+| Dec 19 · **OpenAI:** RH for elliptic curves and symmetric powers | **Geometry:** arithmetic analogue of Frobenius intersection theory | Elliptic RH checks pass |
+| Dec 25 · **OpenAI:** Artin holomorphy, BSD | Artin — **Analysis:** positive Fourier interpolation; BSD — **Geometry:** synthetic arithmetic cohomology | BSD checks pass (patched) |
+| Dec 29 · **constantterm (anon.):** Grand RH, Langlands reciprocity | RH — **Geometry (tentative):** numerical shtuka intersections | 6/8 pass, 2 no verdict |
 
-*As of 31 Dec 2026. Lean checks are independent, not peer review. Fields are non-exclusive.*
+*As of 31 Dec 2026. Key innovations are an editorial assessment. Lean checks are not peer review.*
 
 <!-- Dates refer to the original announcement or dated preprint. Independent verification refers to the formal statements and checked scope, not peer review or prize acceptance. The 19 Dec symmetric-power claim and 25 Dec Artin claim are not established by the specific checks summarized here. For the anonymous claim, the mathematical adequacy of the custom definitions remains a separate question. See references.md. -->
 ---

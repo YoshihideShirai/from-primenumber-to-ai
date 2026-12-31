@@ -265,6 +265,14 @@ Speaking cues (status as of 31 December 2026):
 - [Clay Mathematics Institute, 23 December](https://www.claymath.org/news/millennium-prize-problems-update-2/): human understanding and broad acceptance matter in addition to correctness. Formal checks are distinct from peer review or prize acceptance. Do not infer a direct derivation of OpenAI's framework from absolute mathematics.
 
 
+
+**Why these fields are highlighted:** the slide identifies the branch of mathematics associated with the reported new construction or bottleneck estimate, rather than listing every ingredient. It is an interpretive choice, not a consensus ranking of originality.
+- Claude: the [reading guide's “What is classical and what is new” section](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/outline_versions/rh-outline-v1.5.6.pdf#page=41) identifies the new global Gram determinant construction from iterated theta lifts and its lower bound (Theorem C), with crucial inputs from Galois representations and Euler systems. Use **Algebra** as a shorthand for this arithmetic/automorphic machinery; automorphic theory crosses all three fields, including Shimura varieties and analysis.
+- Odd zeta/Schanuel: highlight **Geometry** because the new adelic comparison theorem originating in arithmetic tensor geometry enables the period/monodromy arguments, rather than treating period theory itself as newly invented.
+- Extended RH: highlight **Geometry** because the innovation is the tensor analogue of Chebyshev's arithmetic bound, not the classical explicit formula. Elliptic RH: highlight **Geometry** for the proposed arithmetic analogue of Frobenius graph intersection theory.
+- Artin: highlight **Analysis** for the reported positive Fourier interpolation approach; BSD: highlight **Geometry** for the proposed synthetic arithmetic cohomology. The classification is about the reported techniques, not a claim that all proofs or novelty have been independently established.
+- Anonymous: **Geometry (tentative)** is applied to the Grand RH argument only (numerical shtuka intersections and positivity); no single breakthrough field is assigned to the broader Langlands reciprocity claims, and the formal definitions still need comparison with the classical conjectures.
+
 **Main mathematical methods (representative fields, not exclusive categories):**
 
 - **Alpöge + Claude — algebra, analysis and geometry:** the shortened proof uses theta lifts on Hermitian lattices; the challenging lower bound involves automorphic forms, Euler systems and Galois representations. See the [Rubinstein-directed reading guide](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), Theorems A–C and the lattice construction. Some inputs are only outlined or taken from the formal proof.

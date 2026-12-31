@@ -67,7 +67,7 @@ The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic
 
 ### Main mathematical approaches in the AI research slide
 
-These references support representative classifications of reported proof methods, not independent proofs or exclusive divisions of mathematics.
+These references support the editorial classification of the reported key innovation or bottleneck-breaking technique, not a consensus ranking of originality or an independent proof. For Alpöge/Claude, the [guide's explicit comparison of classical and new components](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/outline_versions/rh-outline-v1.5.6.pdf#page=41) identifies the global Gram determinant construction via theta lifts and its lower bound; Algebra is shorthand for the arithmetic/automorphic portion, which crosses disciplines. The anonymous Geometry label is tentative and limited to the Grand RH argument, not the entire reciprocity claim.
 
 - Alpöge/Claude: [shortened RH proof reading guide](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), v1.5.15, Theorems A–C (Hermitian lattices, theta lifts and automorphic methods). The guide identifies which steps are outlined and depend on the Lean development.
 - OpenAI: [Monodromy and algebraic relations among periods](https://github.com/openai/math/tree/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026); [odd zeta manuscript source](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/build/main.tex) and [Schanuel manuscript source](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/build/main.tex). Periods, algebraic monodromy and adelic comparison.
