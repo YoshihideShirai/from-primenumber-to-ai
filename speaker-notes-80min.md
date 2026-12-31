@@ -264,6 +264,19 @@ Speaking cues (status as of 31 December 2026):
 - 29 December: the anonymous [constantterm/gln](https://github.com/constantterm/gln) library claims Grand RH for automorphic $L$-functions and Langlands reciprocity for general linear groups over number fields. [MIT verification](https://math.mit.edu/~drew/gln/) as of 30 December: six of eight checks passed, two gave no verdict because of export size, none rejected. The author's 37,779 lines of custom challenge definitions must still be checked against the intended mathematical questions. Do not attribute this anonymous work to a particular AI company or describe it as solving the entire Langlands program.
 - [Clay Mathematics Institute, 23 December](https://www.claymath.org/news/millennium-prize-problems-update-2/): human understanding and broad acceptance matter in addition to correctness. Formal checks are distinct from peer review or prize acceptance. Do not infer a direct derivation of OpenAI's framework from absolute mathematics.
 
+
+**Main mathematical methods (representative fields, not exclusive categories):**
+
+- **Alpöge + Claude — algebra, analysis and geometry:** the shortened proof uses theta lifts on Hermitian lattices; the challenging lower bound involves automorphic forms, Euler systems and Galois representations. See the [Rubinstein-directed reading guide](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), Theorems A–C and the lattice construction. Some inputs are only outlined or taken from the formal proof.
+- **Odd zeta values and Schanuel — geometry and algebra:** periods are integrals of algebraic differential forms. The [monodromy paper](https://github.com/openai/math/tree/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026) uses an adelic comparison theorem from arithmetic tensor geometry to constrain algebraic relations via monodromy orbits. The odd-zeta manuscript uses motivic multiple zeta values; the Schanuel paper uses comparison systems and a fixed-line test.
+- **Extended RH — geometry and analysis:** the [OpenAI RH reading guide](https://math.uwaterloo.ca/~mrubinst/openai_erh/) explains a tensor analogue of Chebyshev's method. An off-line zero would imply an excess of primes through the explicit formula; geometric tensor bounds contradict that excess. Galois/Frobenius classes distinguish how primes split in number fields.
+- **Elliptic-curve RH — geometry and analysis:** global height lower bounds and local intersection upper bounds for arithmetic analogues of Frobenius graphs are compared to obtain cancellation in weighted Frobenius trace sums. Connect this to Weil's finite-field analogy.
+- **Artin and BSD — analysis, geometry and algebra:** Artin uses positive interpolation of Fourier matrices at zeros; BSD uses volume comparison in the proposed synthetic arithmetic cohomology, involving periods, heights and Selmer complexes, with analytic Frobenius-trace estimates. These are distinct methods in papers from the same date.
+- **Anonymous Grand RH/Langlands — geometry and analysis:** the [reading guide](https://math.uwaterloo.ca/~mrubinst/langlands_gln/) describes numerical shtukas and intersection pairings for the RH argument (§6), and automorphic and Galois techniques for reciprocity (§8). This is a provisional interpretation of the formal development; equivalence of custom definitions and AI attribution remain unconfirmed.
+
+Speaking bridge: *The problem is about prime numbers, but the tools come from several different areas of mathematics. Recent proofs use geometric ideas as well as analysis.*
+
+
 Ask: "What does it take to trust a mathematical result discovered with AI?" Transition to Lean.
 
 ## 23. Discovery vs. verification

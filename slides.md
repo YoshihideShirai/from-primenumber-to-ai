@@ -112,12 +112,12 @@ style: |
   section.ai-results h1 { margin-bottom: 13px; }
   section.ai-results h2 { font-size: 32px; margin: 12px 0 5px; }
   section.ai-results p { margin: 5px 0; font-size: 28px; }
-  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 25px; }
+  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 22px; }
   section.ai-results th { background: #183b50; color: #fbfaf6; }
-  section.ai-results th:first-child { width: 13%; }
-  section.ai-results th:nth-child(2) { width: 56%; }
-  section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; line-height: 1.25; }
-  section.ai-results p:last-of-type { font-size: 23px; color: #647781; }
+  section.ai-results th:first-child { width: 35%; }
+  section.ai-results th:nth-child(2) { width: 43%; }
+  section.ai-results th, section.ai-results td { padding: 6px 10px; border-color: #d3dddd; line-height: 1.22; }
+  section.ai-results p:last-of-type { font-size: 20px; color: #647781; }
   section.lean-workflow { padding-top: 45px; padding-bottom: 45px; }
   section.lean-workflow h1 { margin-bottom: 12px; }
   section.lean-workflow p { margin: 5px 0 12px; }
@@ -344,16 +344,16 @@ If RH holds: $|\pi(x)-\operatorname{Li}(x)|<\frac{\sqrt{x}\log x}{8\pi}\quad(x\g
 
 # AI and mathematical research
 
-| 2026 | Reported mathematical results | Verification status |
+| Reported result (2026) | Main fields and methods | Verification |
 |:---|:---|:---|
-| Nov 20 | **Alpöge + Claude:** Riemann hypothesis, Dirichlet GRH | Independent Lean checks pass |
-| Dec 11 | **OpenAI:** odd zeta values ($\zeta(5)$ transcendental), Schanuel's conjecture | Preprint claims |
-| Dec 11 | **OpenAI:** extended RH for $\zeta_K(s)$ (all number fields $K$) | Independent Lean checks pass |
-| Dec 19 | **OpenAI:** RH for elliptic curves and symmetric powers | Elliptic-curve RH checks pass |
-| Dec 25 | **OpenAI:** Artin holomorphy, BSD conjecture | BSD checks pass (with patches) |
-| Dec 29 | **constantterm (anonymous):** Grand RH, Langlands reciprocity | 6/8 pass, 2 no verdict |
+| Nov 20 · **Alpöge + Claude:** Riemann hypothesis, Dirichlet GRH | **Algebra + Analysis + Geometry:** theta lifts, Hermitian lattices | Lean checks pass |
+| Dec 11 · **OpenAI:** odd zeta values ($\zeta(5)$ transcendental), Schanuel | **Geometry + Algebra:** periods, monodromy, arithmetic tensor geometry | Preprint claims |
+| Dec 11 · **OpenAI:** extended RH for $\zeta_K(s)$ (all number fields) | **Geometry + Analysis:** arithmetic tensor geometry, explicit formula | Lean checks pass |
+| Dec 19 · **OpenAI:** RH for elliptic curves and symmetric powers | **Geometry + Analysis:** Frobenius intersection theory, height bounds | Elliptic RH checks pass |
+| Dec 25 · **OpenAI:** Artin holomorphy, BSD | **Analysis + Geometry + Algebra:** positive Fourier interpolation; synthetic arithmetic cohomology | BSD checks pass (patched) |
+| Dec 29 · **constantterm (anon.):** Grand RH, Langlands reciprocity | **Geometry + Analysis:** numerical shtukas, automorphic forms | 6/8 pass, 2 no verdict |
 
-*As of 31 Dec 2026. Formal checks do not settle the validity of definitions or human understanding.*
+*As of 31 Dec 2026. Lean checks are independent, not peer review. Fields are non-exclusive.*
 
 <!-- Dates refer to the original announcement or dated preprint. Independent verification refers to the formal statements and checked scope, not peer review or prize acceptance. The 19 Dec symmetric-power claim and 25 Dec Artin claim are not established by the specific checks summarized here. For the anonymous claim, the mathematical adequacy of the custom definitions remains a separate question. See references.md. -->
 ---

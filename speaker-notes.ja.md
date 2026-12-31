@@ -222,6 +222,21 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 - 12月29日：匿名の [constantterm/gln](https://github.com/constantterm/gln) が保型L関数の大リーマン予想と、数体上の一般線形群のラングランズ相互律を主張。[MITの検証](https://math.mit.edu/~drew/gln/)は12月30日時点で8件中6件成功、2件は出力サイズの制約で判定なし、棄却なし。37,779行の独自の課題定義が本来の数学的命題を表すかは別途確認が必要。特定AI企業の成果としたり、ラングランズ計画全体を解決したと断定しない。
 - [Clay数学研究所の12月23日声明](https://www.claymath.org/news/millennium-prize-problems-update-2/)は、正しさだけでなく人間の理解・広い受容が重要と強調。形式検証と査読・賞の認定は別。OpenAIの枠組みが絶対数学から直接導かれたとは推測しない。
 
+
+**主な数学的手法（代表的な分類であり、分野は排他的ではない）：**
+
+- **Alpöge＋Claude — 代数・解析・幾何。** 短縮版の形式証明ではエルミート格子のテータリフトを用い、難しい下界評価には保型形式、オイラー系、ガロア表現も登場。[Rubinstein監修の解説](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)の定理A〜Cと格子の構成を参照。解説には概略のみ、または形式証明を前提とする箇所がある。
+- **奇数ゼータ値・シャンエル予想 — 幾何・代数。** 定数を代数的微分形式の積分である周期として扱う。[モノドロミー論文](https://github.com/openai/math/tree/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026)は数論的テンソル幾何学に由来するアデール比較定理を使い、モノドロミーの軌道により多項式関係を制約する。奇数ゼータ値ではモチーフ的多重ゼータ値、シャンエル予想では比較系と固定直線の判定を利用。
+- **拡張RH — 幾何・解析。** [OpenAIのRH解説](https://math.uwaterloo.ca/~mrubinst/openai_erh/)ではチェビシェフの方法をテンソルに拡張する。臨界線外の零点が明示公式を通じて素数の過剰を生む一方、テンソルの幾何的評価がそれと矛盾する。数体での素数の分解を区別するガロア群・フロベニウス共役類も利用。
+- **楕円曲線のRH — 幾何・解析。** フロベニウスのグラフの交点理論を数論に類推し、大域的な高さの下界と局所交点の上界を比較して、フロベニウスのトレース和の相殺を得るという報告。ヴェイユの有限体上の手法との類似を紹介する。
+- **Artin・BSD — 解析・幾何・代数。** Artin論文は零点におけるフーリエ行列の正値補間、BSD論文は新たな合成数論的コホモロジー（synthetic arithmetic cohomology）での体積比較を利用。周期、高さ、セルマー複体とフロベニウスのトレース和の評価も登場する。同日発表でも中心的手法は区別する。
+- **匿名の大RH・ラングランズ — 幾何・解析。** [Rubinstein監修の解説](https://math.uwaterloo.ca/~mrubinst/langlands_gln/)ではRHに数値シュトゥーカ（numerical shtukas）と交点ペアリング（第6節）、相互律に保型・ガロア理論の手法（第8節）が登場。形式証明の暫定的な読み解きで、定義と数学的命題の一致やAI利用の有無は未確認。新しい用語の日本語表記は説明用の仮訳。
+
+英語のつなぎ：「問題は素数についてですが、道具はさまざまな数学分野から来ています。近年の証明は解析だけでなく幾何的な考え方も使っています。」
+
+> The problem is about prime numbers, but the tools come from several different areas of mathematics. Recent proofs use geometric ideas as well as analysis.
+
+
 質問：「AIによって発見された数学的な成果を信頼するには、何が必要でしょうか？」
 
 > What does it take to trust a mathematical result discovered with AI?

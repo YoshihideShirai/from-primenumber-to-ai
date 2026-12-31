@@ -115,12 +115,12 @@ style: |
   section.ai-results h1 { margin-bottom: 13px; }
   section.ai-results h2 { font-size: 32px; margin: 12px 0 5px; }
   section.ai-results p { margin: 5px 0; font-size: 28px; }
-  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 25px; }
+  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 22px; }
   section.ai-results th { background: #183b50; color: #fbfaf6; }
-  section.ai-results th:first-child { width: 13%; }
-  section.ai-results th:nth-child(2) { width: 56%; }
-  section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; line-height: 1.25; }
-  section.ai-results p:last-of-type { font-size: 23px; color: #647781; }
+  section.ai-results th:first-child { width: 35%; }
+  section.ai-results th:nth-child(2) { width: 43%; }
+  section.ai-results th, section.ai-results td { padding: 6px 10px; border-color: #d3dddd; line-height: 1.22; }
+  section.ai-results p:last-of-type { font-size: 20px; color: #647781; }
   section.lean-workflow { padding-top: 45px; padding-bottom: 45px; }
   section.lean-workflow h1 { margin-bottom: 12px; }
   section.lean-workflow p { margin: 5px 0 12px; }
@@ -478,16 +478,16 @@ $A_{n\times n}B_{n\times n}=C_{n\times n}$
 
 # AIと数学研究
 
-| 2026年 | 報告された数学的成果 | 検証状況 |
+| 報告された成果（2026年） | 主な数学分野・手法 | 検証状況 |
 |:---|:---|:---|
-| 11月20日 | **Alpöge + Claude：** リーマン予想・一般RH（Dirichlet） | 独立Lean検証：成功 |
-| 12月11日 | **OpenAI：** 奇数ゼータ値（$\zeta(5)$ の超越性）、シャンエル予想 | プレプリントの主張 |
-| 12月11日 | **OpenAI：** 拡張リーマン予想 $\zeta_K(s)$（任意の数体 $K$） | 独立Lean検証：成功 |
-| 12月19日 | **OpenAI：** 楕円曲線・対称べきのリーマン予想 | 楕円曲線RH：検証成功 |
-| 12月25日 | **OpenAI：** Artinの正則性、BSD予想 | BSD：検証成功（修正適用） |
-| 12月29日 | **constantterm（匿名）：** 大リーマン予想・ラングランズ相互律 | 6/8件成功、2件判定なし |
+| 11/20 · **Alpöge + Claude：** リーマン予想・一般RH（Dirichlet） | **代数＋解析＋幾何：** テータリフト、エルミート格子 | 独立Lean検証：成功 |
+| 12/11 · **OpenAI：** 奇数ゼータ値（$\zeta(5)$ の超越性）、シャンエル予想 | **幾何＋代数：** 周期・モノドロミー、数論的テンソル幾何学 | プレプリントの主張 |
+| 12/11 · **OpenAI：** 拡張RH $\zeta_K(s)$（任意の数体） | **幾何＋解析：** 数論的テンソル幾何学、明示公式 | 独立Lean検証：成功 |
+| 12/19 · **OpenAI：** 楕円曲線・対称べきのRH | **幾何＋解析：** フロベニウスの交点理論、高さの評価 | 楕円曲線RH：検証成功 |
+| 12/25 · **OpenAI：** Artinの正則性、BSD予想 | **解析＋幾何＋代数：** 正値フーリエ補間、合成数論的コホモロジー | BSD：検証成功（修正適用） |
+| 12/29 · **constantterm（匿名）：** 大RH・ラングランズ相互律 | **幾何＋解析：** 数値シュトゥーカ（shtuka）、保型形式 | 6/8件成功、2件判定なし |
 
-*2026年12月31日現在。形式検証は定義の妥当性や人間による理解とは別。*
+*2026年12月31日現在。分野は代表的な分類であり、排他的ではない。形式検証と査読は別。*
 
 <!-- 日付は発表日または論文の日付。独立検証は形式化された命題と確認された範囲に対するもので、査読や賞の認定とは異なる。ここで紹介する検証だけでは対称べき全般・12月25日のArtinの主張は確認できない。匿名の証明についても、独自の定義が意図された命題と一致するかは別の問題。references.mdを参照。 -->
 ---

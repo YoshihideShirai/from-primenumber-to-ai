@@ -65,11 +65,22 @@ The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic
 - OpenAI, [Artin holomorphy and positive interpolation](https://github.com/openai/math/tree/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026) and [BSD for abelian varieties over number fields](https://github.com/openai/math/tree/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026), 25 December 2026. [MIT's full BSD verification](https://math.mit.edu/~drew/full-bsd/), updated 29 December: all 88 checks pass for 11 challenges, nine with two author-provided patches. The separate Artin manuscript and the full scope of each paper are not audited here.
 - Anonymous [constantterm/gln](https://github.com/constantterm/gln), reported 29 December. Claims Grand RH and Langlands reciprocity for general linear groups over number fields. [Sutherland's verification](https://math.mit.edu/~drew/gln/) updated 30 December 15:40 UTC: six of eight checks passed, two inconclusive due to export-size limits, no rejection. The custom challenge definitions (37,779 lines) must still be checked for equivalence to the intended mathematics. AI attribution is not confirmed; no claim of full resolution of the Langlands program is made.
 
+### Main mathematical approaches in the AI research slide
+
+These references support representative classifications of reported proof methods, not independent proofs or exclusive divisions of mathematics.
+
+- Alpöge/Claude: [shortened RH proof reading guide](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), v1.5.15, Theorems A–C (Hermitian lattices, theta lifts and automorphic methods). The guide identifies which steps are outlined and depend on the Lean development.
+- OpenAI: [Monodromy and algebraic relations among periods](https://github.com/openai/math/tree/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026); [odd zeta manuscript source](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/build/main.tex) and [Schanuel manuscript source](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/build/main.tex). Periods, algebraic monodromy and adelic comparison.
+- Extended RH: [Rubinstein-directed OpenAI RH reading guide](https://math.uwaterloo.ca/~mrubinst/openai_erh/) (geometric tensor bounds, explicit formula, and Frobenius classes in the number-field appendix; work in progress).
+- Elliptic RH: the December 19 preprint abstract linked above describes an arithmetic analogue of Frobenius graph intersection theory and global/local bounds.
+- Artin/BSD: [Artin holomorphy and positive interpolation](https://github.com/openai/math/tree/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026); [Synthetic arithmetic cohomology I: Construction and Riemann–Roch](https://github.com/openai/math/tree/main/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026); [OpenAI release overview, result 387](https://github.com/openai/math/blob/main/overview.tex). Positive Fourier interpolation and arithmetic cohomology volume comparison respectively.
+- Anonymous claim: [The Langlands program over number fields: RH, Ramanujan and Selberg](https://math.uwaterloo.ca/~mrubinst/langlands_gln/), v1.2, §§6, 8 (numerical shtukas, intersection pairings and automorphic/Galois methods). [Martin Raum's statement analysis](https://hexagonmath.org/pdf/2612.12112v1) identifies comparisons needed between custom and classical statements. AI attribution is unknown.
+
 ### Verification checklist for the next revision
 
 - [x] Record stated conclusions from the OpenAI preprint summaries.
 - [ ] Audit the full manuscripts and exact hypotheses.
-- [ ] Summarize its method in accessible English, with a precise reference for each technical term.
+- [x] Summarize representative methods in accessible English with references; full manuscript and formal-proof audits remain open.
 - [x] Identify the immediate claimed consequence for odd zeta values: transcendence, hence irrationality.
 - [ ] Verify the underlying proofs and dependencies.
 - [ ] Locate any formal proof repository and exact revision. Check theorem statements, imports, dependencies, axioms, admitted lemmas and reproducible build instructions.
