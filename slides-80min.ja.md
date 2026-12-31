@@ -117,8 +117,9 @@ style: |
   section.ai-results p { margin: 5px 0; font-size: 28px; }
   section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 25px; }
   section.ai-results th { background: #183b50; color: #fbfaf6; }
-  section.ai-results th:first-child { width: 29%; }
-  section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; }
+  section.ai-results th:first-child { width: 13%; }
+  section.ai-results th:nth-child(2) { width: 56%; }
+  section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; line-height: 1.25; }
   section.ai-results p:last-of-type { font-size: 23px; color: #647781; }
   section.lean-workflow { padding-top: 45px; padding-bottom: 45px; }
   section.lean-workflow h1 { margin-bottom: 12px; }
@@ -477,23 +478,18 @@ $A_{n\times n}B_{n\times n}=C_{n\times n}$
 
 # AIと数学研究
 
-## Alpöge + Claude（2026年11月20日）
+| 2026年 | 報告された数学的成果 | 検証状況 |
+|:---|:---|:---|
+| 11月20日 | **Alpöge + Claude：** リーマン予想・一般RH（Dirichlet） | 独立Lean検証：成功 |
+| 12月11日 | **OpenAI：** 奇数ゼータ値（$\zeta(5)$ の超越性）、シャンエル予想 | プレプリントの主張 |
+| 12月11日 | **OpenAI：** 拡張リーマン予想 $\zeta_K(s)$（任意の数体 $K$） | 独立Lean検証：成功 |
+| 12月19日 | **OpenAI：** 楕円曲線・対称べきのリーマン予想 | 楕円曲線RH：検証成功 |
+| 12月25日 | **OpenAI：** Artinの正則性、BSD予想 | BSD：検証成功（修正適用） |
+| 12月29日 | **constantterm（匿名）：** 大リーマン予想・ラングランズ相互律 | 6/8件成功、2件判定なし |
 
-**リーマン予想**：証明・形式検証を報告
+*2026年12月31日現在。形式検証は定義の妥当性や人間による理解とは別。*
 
-一般リーマン予想への拡張を主張
-
-## OpenAI（2026年12月11日、プレプリント）
-
-| 問題 | 報告された数学的成果 |
-|:---|:---|
-| 奇数ゼータ値 | $\zeta(5)$ は超越数；$\pi,\zeta(3),\zeta(5),\ldots$ は代数的独立 |
-| シャンエル予想 | $e,\pi,\log\pi,e^\pi,\pi^e$ は代数的独立 |
-| 拡張リーマン予想 | $\zeta_K(s)=0,\ 0<\operatorname{Re}(s)<1\Rightarrow\operatorname{Re}(s)=\frac12$（任意の数体 $K$） |
-
-*発表・プレプリントにおける主張。本資料では独立検証未確認。*
-
-<!-- Odd zeta value independence would imply transcendence (and hence irrationality) of each odd zeta value. The Schanuel examples are consequences claimed in the paper; the extended RH claim is separate from the Alpöge/Claude announcement. See references.md for sources and review status. -->
+<!-- 日付は発表日または論文の日付。独立検証は形式化された命題と確認された範囲に対するもので、査読や賞の認定とは異なる。ここで紹介する検証だけでは対称べき全般・12月25日のArtinの主張は確認できない。匿名の証明についても、独自の定義が意図された命題と一致するかは別の問題。references.mdを参照。 -->
 ---
 
 # 発見と検証

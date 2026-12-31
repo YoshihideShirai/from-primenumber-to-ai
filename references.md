@@ -46,7 +46,7 @@ The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic
 - Nobushige Kurokawa, Hiroyuki Ochiai and Masato Wakayama, [Absolute Derivations and Zeta Functions](https://ems.press/content/book-chapter-files/27329), Documenta Mathematica, Extra Volume Kato (2003), pp. 565–584. Background on absolute mathematics, the field with one element, arithmetic rings and zeta functions.
 - OpenAI, [Arithmetic tensor geometry (11 December 2026), preprint summary](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md). Describes tensors with indices associated with plane points and a geometric cost based on the convex hull of points sharing an index; the cost is additive under tensor product. The paper applies the framework to arithmetic approximation. See slides 10–12. The preprint summary does not establish independent acceptance of the claims or a direct relationship with absolute mathematics.
 
-## Recent research: distinguish the two announcements
+## Recent research and verification status
 
 - **Levent Alpöge**, [author's announcement](https://alpo.ge/remark.pdf), November 2026. The author reports discovering a proof of the Riemann hypothesis with Claude and formalizing the arguments.
 - **Clay Mathematics Institute**, [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/), 4 December 2026. CMI acknowledges the announcement and emphasizes the continuing process of rigorous human understanding. This is not a statement of prize acceptance.
@@ -56,6 +56,15 @@ The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic
   - [The extended Riemann hypothesis for Dedekind zeta functions](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md). Claims the critical-line property for every number field, including the rational numbers.
   - [Lean comparator challenge for Schanuel's conjecture](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/Schanuel.lean). The displayed challenge contains `sorry`; a challenge statement is not a completed checked proof. The full proof and any separate verification have not been audited here.
 
+### Updates through 31 December 2026 (40-minute slide 12; 80-minute slide 22)
+
+- [Lean/Mathlib community: Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), November 2026. The statement matched the existing Mathlib definition and independent checkers accepted the proof. [Andrew Sutherland's verification log](https://math.mit.edu/~drew/grh/) records the original proof checks; [his extended RH slides](https://math.mit.edu/~drew/RHextended.pdf) compare three proof sizes.
+- [Clay Mathematics Institute, Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update-2/), 23 December 2026. Distinguishes correctness from the mathematical community's understanding and acceptance; does not award a prize.
+- [Sutherland, verification of Dedekind zeta RH](https://math.mit.edu/~drew/erh/), updated 24 December 2026. All checks passed including an isolated-machine re-run; formal statements, not a full human audit of the definitions or proof. [Michael Rubinstein's exposition and verification](https://math.uwaterloo.ca/~mrubinst/openai_erh/) and [Alpöge/Claude proof guide](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) offer reading aids.
+- OpenAI, [RH for elliptic curves over Q and their symmetric powers](https://github.com/openai/math/tree/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026), 19 December 2026. [Sutherland's verification of the BSD family](https://math.mit.edu/~drew/openai-bsd/) includes elliptic RH among six challenges (all 48 checks passed). Do not extend that verdict to all symmetric powers without checking the scope.
+- OpenAI, [Artin holomorphy and positive interpolation](https://github.com/openai/math/tree/main/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026) and [BSD for abelian varieties over number fields](https://github.com/openai/math/tree/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026), 25 December 2026. [MIT's full BSD verification](https://math.mit.edu/~drew/full-bsd/), updated 29 December: all 88 checks pass for 11 challenges, nine with two author-provided patches. The separate Artin manuscript and the full scope of each paper are not audited here.
+- Anonymous [constantterm/gln](https://github.com/constantterm/gln), reported 29 December. Claims Grand RH and Langlands reciprocity for general linear groups over number fields. [Sutherland's verification](https://math.mit.edu/~drew/gln/) updated 30 December 15:40 UTC: six of eight checks passed, two inconclusive due to export-size limits, no rejection. The custom challenge definitions (37,779 lines) must still be checked for equivalence to the intended mathematics. AI attribution is not confirmed; no claim of full resolution of the Langlands program is made.
+
 ### Verification checklist for the next revision
 
 - [x] Record stated conclusions from the OpenAI preprint summaries.
@@ -64,7 +73,8 @@ The graph on slide 4 compares exact counts up to 100 with the simpler asymptotic
 - [x] Identify the immediate claimed consequence for odd zeta values: transcendence, hence irrationality.
 - [ ] Verify the underlying proofs and dependencies.
 - [ ] Locate any formal proof repository and exact revision. Check theorem statements, imports, dependencies, axioms, admitted lemmas and reproducible build instructions.
-- [ ] Record independent review status for each result.
+- [x] Record published independent formal-check status for RH/GRH, ERH, elliptic RH, BSD, and the anonymous claim (see updates above).
+- [ ] Independently audit the odd zeta, Schanuel, all symmetric-power and Artin manuscript claims, and assess mathematical definitions and human review status.
 
 ## From proof assistants to verified software
 

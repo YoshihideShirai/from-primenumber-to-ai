@@ -117,8 +117,9 @@ style: |
   section.ai-results p { margin: 5px 0; font-size: 28px; }
   section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 25px; }
   section.ai-results th { background: #183b50; color: #fbfaf6; }
-  section.ai-results th:first-child { width: 29%; }
-  section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; }
+  section.ai-results th:first-child { width: 13%; }
+  section.ai-results th:nth-child(2) { width: 56%; }
+  section.ai-results th, section.ai-results td { padding: 8px 12px; border-color: #d3dddd; line-height: 1.25; }
   section.ai-results p:last-of-type { font-size: 23px; color: #647781; }
   section.lean-workflow { padding-top: 45px; padding-bottom: 45px; }
   section.lean-workflow h1 { margin-bottom: 12px; }
@@ -479,23 +480,18 @@ $A_{n\times n}B_{n\times n}=C_{n\times n}$
 
 # AI and mathematical research
 
-## Alpöge + Claude (20 November 2026)
+| 2026 | Reported mathematical results | Verification status |
+|:---|:---|:---|
+| Nov 20 | **Alpöge + Claude:** Riemann hypothesis, Dirichlet GRH | Independent Lean checks pass |
+| Dec 11 | **OpenAI:** odd zeta values ($\zeta(5)$ transcendental), Schanuel's conjecture | Preprint claims |
+| Dec 11 | **OpenAI:** extended RH for $\zeta_K(s)$ (all number fields $K$) | Independent Lean checks pass |
+| Dec 19 | **OpenAI:** RH for elliptic curves and symmetric powers | Elliptic-curve RH checks pass |
+| Dec 25 | **OpenAI:** Artin holomorphy, BSD conjecture | BSD checks pass (with patches) |
+| Dec 29 | **constantterm (anonymous):** Grand RH, Langlands reciprocity | 6/8 pass, 2 no verdict |
 
-**Riemann hypothesis**: proof and formal verification reported
+*As of 31 Dec 2026. Formal checks do not settle the validity of definitions or human understanding.*
 
-Generalized Riemann hypothesis: extension claimed
-
-## OpenAI (11 December 2026, preprints)
-
-| Problem | Reported mathematical result |
-|:---|:---|
-| Odd zeta values | $\zeta(5)$ transcendental; $\pi,\zeta(3),\zeta(5),\ldots$ algebraically independent |
-| Schanuel's conjecture | $e,\pi,\log\pi,e^\pi,\pi^e$ algebraically independent |
-| Extended Riemann hypothesis | $\zeta_K(s)=0,\ 0<\operatorname{Re}(s)<1\Rightarrow\operatorname{Re}(s)=\frac12$ for every number field $K$ |
-
-*Announcements and preprint claims, not independently confirmed here.*
-
-<!-- Odd zeta value independence would imply transcendence (and hence irrationality) of each odd zeta value. The Schanuel examples are consequences claimed in the paper; the extended RH claim is separate from the Alpöge/Claude announcement. See references.md for sources and review status. -->
+<!-- Dates refer to the original announcement or dated preprint. Independent verification refers to the formal statements and checked scope, not peer review or prize acceptance. The 19 Dec symmetric-power claim and 25 Dec Artin claim are not established by the specific checks summarized here. For the anonymous claim, the mathematical adequacy of the custom definitions remains a separate question. See references.md. -->
 ---
 
 # Discovery vs. verification
