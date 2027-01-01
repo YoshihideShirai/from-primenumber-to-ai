@@ -111,16 +111,19 @@ style: |
   section.tensor-bridge h1, section.matrix-exponent h1 { margin-bottom: 14px; font-size: 43px; }
   section.tensor-bridge p, section.matrix-exponent p { margin: 9px 0; }
   section.tensor-bridge p:last-of-type, section.matrix-exponent p:last-of-type { font-size: 23px; color: #647781; }
-  section.ai-results { padding-top: 44px; padding-bottom: 44px; }
-  section.ai-results h1 { margin-bottom: 13px; }
-  section.ai-results h2 { font-size: 32px; margin: 12px 0 5px; }
-  section.ai-results p { margin: 5px 0; font-size: 28px; }
-  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 22px; }
-  section.ai-results th { background: #183b50; color: #fbfaf6; }
-  section.ai-results th:first-child { width: 35%; }
-  section.ai-results th:nth-child(2) { width: 43%; }
-  section.ai-results th, section.ai-results td { padding: 6px 10px; border-color: #d3dddd; line-height: 1.22; }
-  section.ai-results p:last-of-type { font-size: 20px; color: #647781; }
+  section.ai-results { padding: 44px 80px; }
+  section.ai-results h1 { margin-bottom: 12px; font-size: 44px; }
+  section.ai-results h2 { font-size: 29px; color: #236e71; margin: 0 0 12px; text-align: center; }
+  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 0 0 16px; font-size: 23px; border-collapse: separate; border-spacing: 0 7px; }
+  section.ai-results th { background: #183b50; color: #fbfaf6; font-size: 23px; }
+  section.ai-results th:first-child { width: 41%; }
+  section.ai-results th:nth-child(2) { width: 5%; }
+  section.ai-results th, section.ai-results td { padding: 10px 13px; border: 0; line-height: 1.22; }
+  section.ai-results td:first-child { background: #e8edf1; }
+  section.ai-results td:last-child { background: #e3f0ec; }
+  section.ai-results th:nth-child(2), section.ai-results td:nth-child(2) { background: transparent; color: #236e71; text-align: center; padding: 0; font-size: 32px; font-weight: bold; }
+  section.ai-results p { text-align: center; margin: 5px 0; font-size: 28px; }
+  section.ai-results p:last-of-type { font-size: 19px; color: #647781; margin-top: 5px; }
   section.lean-workflow { padding-top: 45px; padding-bottom: 45px; }
   section.lean-workflow h1 { margin-bottom: 12px; }
   section.lean-workflow p { margin: 5px 0 12px; }
@@ -476,20 +479,23 @@ $A_{n\times n}B_{n\times n}=C_{n\times n}$
 
 <!-- _class: ai-results -->
 
-# AIと数学研究
+# AIは何世紀にもわたる数学の蓄積の上に成り立つ
 
-| 報告された成果（2026年） | 革新的な鍵となった手法（分野） | 検証状況 |
-|:---|:---|:---|
-| 11/20 · **Alpöge + Claude：** リーマン予想・一般RH（Dirichlet） | **代数：** 保型形式によるグラム行列式の新しい下界評価 | 独立Lean検証：成功 |
-| 12/11 · **OpenAI：** 奇数ゼータ値（$\zeta(5)$ の超越性）、シャンエル予想 | **幾何：** 数論的テンソル幾何学、アデール的周期比較 | プレプリントの主張 |
-| 12/11 · **OpenAI：** 拡張RH $\zeta_K(s)$（任意の数体） | **幾何：** 数論的テンソル幾何学、新しいテンソル評価 | 独立Lean検証：成功 |
-| 12/19 · **OpenAI：** 楕円曲線・対称べきのRH | **幾何：** フロベニウス交点理論の数論的類似 | 楕円曲線RH：検証成功 |
-| 12/25 · **OpenAI：** Artinの正則性、BSD予想 | Artin — **解析：** 正値フーリエ補間；BSD — **幾何：** 合成数論的コホモロジー | BSD：検証成功（修正適用） |
-| 12/29 · **constantterm（匿名）：** 大RH・ラングランズ相互律 | RH — **幾何（暫定）：** 数値シュトゥーカの交点理論 | 6/8件成功、2件判定なし |
+## 代数 · 解析 · 幾何
 
-*2026年12月31日現在。革新性・分野は説明用の評価。形式検証と査読は別。*
+| 人間が発展させてきた数学 | | AIによる新たな展開（2026年の報告） |
+|:---|:---:|:---|
+| **リーマン：** 明示公式 | → | **OpenAI：** 数論的テンソルの評価（拡張RH） |
+| **ヴェイユ：** フロベニウスの交点理論 | → | **OpenAI：** 交点理論の数論的類似（楕円曲線RH） |
+| **保型形式・ガロア理論** | → | **Alpöge + Claude：** グラム行列式の新しい下界（RH） |
+| **周期・モノドロミー** | → | **OpenAI：** テンソル幾何学・アデール比較（奇数ゼータ値） |
+| **コホモロジー・リーマン–ロッホ** | → | **OpenAI：** 合成数論的コホモロジー（BSD） |
 
-<!-- 日付は発表日または論文の日付。独立検証は形式化された命題と確認された範囲に対するもので、査読や賞の認定とは異なる。ここで紹介する検証だけでは対称べき全般・12月25日のArtinの主張は確認できない。匿名の証明についても、独自の定義が意図された命題と一致するかは別の問題。references.mdを参照。 -->
+**長年の難問に対する新しいアプローチ**
+
+*報告された数学的成果。検証状況・留保はスピーカーノートを参照。*
+
+<!-- The arrows indicate mathematical foundations or a documented conceptual analogy, not a claim of direct historical dependence or independent acceptance. See speaker notes and references.md. -->
 ---
 
 # 発見と検証

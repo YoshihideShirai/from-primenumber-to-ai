@@ -111,16 +111,19 @@ style: |
   section.tensor-bridge h1, section.matrix-exponent h1 { margin-bottom: 14px; font-size: 43px; }
   section.tensor-bridge p, section.matrix-exponent p { margin: 9px 0; }
   section.tensor-bridge p:last-of-type, section.matrix-exponent p:last-of-type { font-size: 23px; color: #647781; }
-  section.ai-results { padding-top: 44px; padding-bottom: 44px; }
-  section.ai-results h1 { margin-bottom: 13px; }
-  section.ai-results h2 { font-size: 32px; margin: 12px 0 5px; }
-  section.ai-results p { margin: 5px 0; font-size: 28px; }
-  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 8px 0; font-size: 22px; }
-  section.ai-results th { background: #183b50; color: #fbfaf6; }
-  section.ai-results th:first-child { width: 35%; }
-  section.ai-results th:nth-child(2) { width: 43%; }
-  section.ai-results th, section.ai-results td { padding: 6px 10px; border-color: #d3dddd; line-height: 1.22; }
-  section.ai-results p:last-of-type { font-size: 20px; color: #647781; }
+  section.ai-results { padding: 44px 80px; }
+  section.ai-results h1 { margin-bottom: 12px; font-size: 44px; }
+  section.ai-results h2 { font-size: 29px; color: #236e71; margin: 0 0 12px; text-align: center; }
+  section.ai-results table { display: table; width: 100%; table-layout: fixed; margin: 0 0 16px; font-size: 23px; border-collapse: separate; border-spacing: 0 7px; }
+  section.ai-results th { background: #183b50; color: #fbfaf6; font-size: 23px; }
+  section.ai-results th:first-child { width: 41%; }
+  section.ai-results th:nth-child(2) { width: 5%; }
+  section.ai-results th, section.ai-results td { padding: 10px 13px; border: 0; line-height: 1.22; }
+  section.ai-results td:first-child { background: #e8edf1; }
+  section.ai-results td:last-child { background: #e3f0ec; }
+  section.ai-results th:nth-child(2), section.ai-results td:nth-child(2) { background: transparent; color: #236e71; text-align: center; padding: 0; font-size: 32px; font-weight: bold; }
+  section.ai-results p { text-align: center; margin: 5px 0; font-size: 28px; }
+  section.ai-results p:last-of-type { font-size: 19px; color: #647781; margin-top: 5px; }
   section.lean-workflow { padding-top: 45px; padding-bottom: 45px; }
   section.lean-workflow h1 { margin-bottom: 12px; }
   section.lean-workflow p { margin: 5px 0 12px; }
@@ -478,20 +481,23 @@ $A_{n\times n}B_{n\times n}=C_{n\times n}$
 
 <!-- _class: ai-results -->
 
-# AI and mathematical research
+# AI builds on centuries of mathematics
 
-| Reported result (2026) | Key innovation (field) | Verification |
-|:---|:---|:---|
-| Nov 20 · **Alpöge + Claude:** Riemann hypothesis, Dirichlet GRH | **Algebra:** new Gram determinant bounds via automorphic forms | Lean checks pass |
-| Dec 11 · **OpenAI:** odd zeta values ($\zeta(5)$ transcendental), Schanuel | **Geometry:** arithmetic tensor geometry, adelic period comparison | Preprint claims |
-| Dec 11 · **OpenAI:** extended RH for $\zeta_K(s)$ (all number fields) | **Geometry:** arithmetic tensor geometry, new tensor bounds | Lean checks pass |
-| Dec 19 · **OpenAI:** RH for elliptic curves and symmetric powers | **Geometry:** arithmetic analogue of Frobenius intersection theory | Elliptic RH checks pass |
-| Dec 25 · **OpenAI:** Artin holomorphy, BSD | Artin — **Analysis:** positive Fourier interpolation; BSD — **Geometry:** synthetic arithmetic cohomology | BSD checks pass (patched) |
-| Dec 29 · **constantterm (anon.):** Grand RH, Langlands reciprocity | RH — **Geometry (tentative):** numerical shtuka intersections | 6/8 pass, 2 no verdict |
+## Algebra · Analysis · Geometry
 
-*As of 31 Dec 2026. Key innovations are an editorial assessment. Lean checks are not peer review.*
+| Human mathematical foundations | | AI-assisted extensions (reported, 2026) |
+|:---|:---:|:---|
+| **Riemann:** explicit formula | → | **OpenAI:** arithmetic tensor bounds (extended RH) |
+| **Weil:** Frobenius intersection theory | → | **OpenAI:** arithmetic intersection theory (elliptic RH) |
+| **Automorphic forms and Galois theory** | → | **Alpöge + Claude:** new Gram determinant bounds (RH) |
+| **Periods and monodromy** | → | **OpenAI:** tensor geometry and adelic comparison (odd zeta values) |
+| **Cohomology and Riemann–Roch** | → | **OpenAI:** synthetic arithmetic cohomology (BSD) |
 
-<!-- Dates refer to the original announcement or dated preprint. Independent verification refers to the formal statements and checked scope, not peer review or prize acceptance. The 19 Dec symmetric-power claim and 25 Dec Artin claim are not established by the specific checks summarized here. For the anonymous claim, the mathematical adequacy of the custom definitions remains a separate question. See references.md. -->
+**New approaches to longstanding problems**
+
+*Reported mathematical advances; verification status and qualifications in speaker notes.*
+
+<!-- The arrows indicate mathematical foundations or a documented conceptual analogy, not a claim of direct historical dependence or independent acceptance. See speaker notes and references.md. -->
 ---
 
 # Discovery vs. verification

@@ -301,7 +301,15 @@ OpenAIのプレプリントシリーズには数論的テンソル幾何学と�
 
 > Were you surprised that geometry could help us understand the limits of computation?
 
-## 22. AIと数学研究
+## 22. AIは何世紀にもわたる数学の蓄積の上に成り立つ
+
+**伝えたいメッセージ：** AIはゼロから始めたのではなく、人間が何世紀にもわたり発展させてきた数学的な考え方の上に成り立つ。5本の矢印は既存数学と報告された新手法の関係を示し、時系列や直接的な影響関係を断定するものではない。拡張RHではリーマンの明示公式、楕円曲線RHの論文では有限体上のフロベニウス交点理論の数論的類似が登場する。周期・モノドロミー、コホモロジーの枠組みは新たな比較・コホモロジーの構成に結び付く。Claudeの証明では保型・ガロア理論が難しい下界評価に関わる。絶対数学やIUTは広い研究の歴史に位置づけ、AIの証明が直接これらに由来したとは断定しない。
+
+> AI did not start from scratch. It builds on mathematical ideas developed by humans over centuries.
+>
+> Humans expanded the boundaries of mathematics, and AI is now pushing those boundaries even further.
+
+スライドでは関係を中心に自分の言葉で説明する。以下にはArtinと匿名の成果（AI利用の有無は未確認）を含む従来の報告日・検証状況を残す。
 
 説明のポイント（2026年12月31日現在）：
 

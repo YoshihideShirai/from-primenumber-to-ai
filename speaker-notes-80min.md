@@ -252,7 +252,11 @@ Useful phrase: "Interestingly, the same geometric ideas appear in both computati
 
 Ask: "Were you surprised that geometry could help us understand the limits of computation?"
 
-## 22. AI and mathematical research
+## 22. AI builds on centuries of mathematics
+
+**Main message:** AI did not start from scratch. It builds on mathematical ideas developed by humans over centuries. The five arrows are connections between established mathematics and the reported new approaches, not a timeline or an assertion of direct intellectual dependence. Riemann's explicit formula is used in the extended RH argument; the elliptic-curve paper explicitly develops an arithmetic analogue of finite-field Frobenius intersection theory. Period/monodromy and cohomological frameworks are linked to the reported new comparison and cohomology constructions. For Claude, automorphic and Galois methods support the difficult lower bound. Absolute mathematics and IUT belong to the broader history of attempts; the slide does not claim that either directly supplied an AI proof.
+
+Speaking cue: *Humans expanded the boundaries of mathematics, and AI is now pushing those boundaries even further.* Focus on the visual relationships rather than reading all the results. The following detailed timeline retains the original verification information, including Artin and the anonymous claim (AI attribution unknown).
 
 Speaking cues (status as of 31 December 2026):
 
